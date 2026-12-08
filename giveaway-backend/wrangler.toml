@@ -1,0 +1,16 @@
+name = "aztec-giveaways"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = true
+[vars]
+SITE_URL = "https://aztecyt2022.github.io/aztec-modding/"
+PUBLIC_API_URL = "https://aztec-giveaways.REPLACE-ME.workers.dev"
+DISCORD_CLIENT_ID = ""
+GOOGLE_CLIENT_ID = ""
+FACEBOOK_CLIENT_ID = ""
+FACEBOOK_GRAPH_VERSION = ""
+TURNSTILE_SITE_KEY = ""
+[[d1_databases]]
+binding = "DB"
+database_name = "aztec-giveaways"
+database_id = "REPLACE-WITH-D1-DATABASE-ID"
