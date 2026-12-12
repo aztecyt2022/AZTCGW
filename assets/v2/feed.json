@@ -1,0 +1,19 @@
+{
+  "generated_at": null,
+  "sources": {
+    "development": "Published notes",
+    "github": "Pending first sync",
+    "youtube": "Pending first sync",
+    "facebook": "Approved posts only"
+  },
+  "posts": [
+    {
+      "id": "website-v2",
+      "source": "development",
+      "date": "2026-12-12T00:00:00Z",
+      "title": "Aztec Modding V2.00",
+      "summary": "A redesigned development hub with R3D AC1D application previews and a unified blog for approved development notes, public releases and new YouTube uploads.",
+      "url": "https://github.com/aztecyt2022/AZTCGW"
+    }
+  ]
+}

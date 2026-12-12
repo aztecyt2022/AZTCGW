@@ -1,0 +1,17 @@
+'use strict';
+(() => {
+const $=id=>document.getElementById(id);
+const themes=['red','blue','green','purple','light'];
+let theme='red';try{const t=localStorage.getItem('aztec-theme');if(themes.includes(t))theme=t;}catch{}
+function apply(t){if(!themes.includes(t))return;document.documentElement.dataset.theme=t;$('theme').value=t;try{localStorage.setItem('aztec-theme',t);}catch{}}
+apply(theme);$('theme').addEventListener('change',e=>apply(e.target.value));
+$('menu').addEventListener('click',()=>{const next=$('menu').getAttribute('aria-expanded')!=='true';$('menu').setAttribute('aria-expanded',String(next));$('navlinks').classList.toggle('open',next);});
+$('navlinks').querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{$('menu').setAttribute('aria-expanded','false');$('navlinks').classList.remove('open');}));
+const labels={development:'Dev note',github:'GitHub release',youtube:'YouTube',facebook:'Facebook'};
+let data=[],filter='all';let fetched=false;
+function node(tag,value,cls){const n=document.createElement(tag);if(value!==undefined)n.textContent=value;if(cls)n.className=cls;return n;}
+function safeUrl(raw){try{const u=new URL(raw);return u.protocol==='https:'&&['github.com','www.youtube.com','www.facebook.com'].includes(u.hostname)&&!u.username&&!u.password?u.href:'';}catch{return '';}}
+function render(){const q=$('search').value.trim().toLowerCase();const items=data.filter(p=>(filter==='all'||p.source===filter)&&[p.title,p.summary,labels[p.source]].join(' ').toLowerCase().includes(q));const root=$('posts');root.replaceChildren();for(const p of items){const article=node('article',undefined,'post'),top=node('div',undefined,'post-top'),time=node('time',p.date.slice(0,10));time.dateTime=p.date;top.append(node('span',labels[p.source],'tag'),time);article.append(top,node('h3',p.title),node('p',p.summary||''));const url=safeUrl(p.url);if(url){const a=node('a',p.source==='youtube'?'Watch video ↗':p.source==='facebook'?'Open Facebook post ↗':'Read more ↗');a.href=url;article.append(a);}root.append(article);}if(!items.length)root.append(node('p','No published posts match this filter.','post'));if(fetched)$('feed-status').textContent=items.length+' of '+data.length+' posts';}
+async function load(){const refresh=$('refresh');refresh.disabled=true;try{const response=await fetch('assets/v2/feed.json',{cache:'no-cache',signal:AbortSignal.timeout(10000)});if(!response.ok)throw Error('feed');const f=await response.json();if(!Array.isArray(f.posts))throw Error('format');data=f.posts.filter(p=>p&&Object.hasOwn(labels,p.source)&&typeof p.title==='string'&&typeof p.date==='string'&&Number.isFinite(Date.parse(p.date))).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));const s=$('source-status');s.replaceChildren();for(const [k,v] of Object.entries(f.sources||{})){if(Object.hasOwn(labels,k))s.append(node('span',labels[k]+': '+String(v)));}if(f.generated_at)s.append(node('span','Feed built: '+f.generated_at.slice(0,16).replace('T',' ')+' UTC'));fetched=true;render();}catch{ $('feed-status').textContent='Feed unavailable. Use the official channel links.';if(fetched)render();}finally{refresh.disabled=false;}}
+document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render();}));$('search').addEventListener('input',render);$('refresh').addEventListener('click',load);load();
+})();

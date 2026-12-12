@@ -2,6 +2,8 @@ name: Deploy Aztec Modding
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '17 */3 * * *'
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,15 +18,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - name: Validate and stage static site
+      - name: Validate and stage site
         run: |
-          node --check assets/projects.js
-          node --check assets/app.js
-          node --check assets/gallery.js
-          node --check assets/giveaways.js
-          node --check giveaway-backend/worker.mjs
-          mkdir -p _site
-          cp -r index.html assets .nojekyll _site/
+          node --check assets/v2/site.js
+          python3 -m py_compile scripts/build_blog.py
+          mkdir -p _site/assets/r3d
+          cp index.html .nojekyll _site/
+          cp assets/logo.svg _site/assets/
+          cp -r assets/v2 _site/assets/
+          cp -r assets/r3d/app-previews _site/assets/r3d/
+          python3 scripts/build_blog.py _site/assets/v2/feed.json
+          python3 -m json.tool _site/assets/v2/feed.json > /dev/null
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
