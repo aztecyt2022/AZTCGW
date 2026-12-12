@@ -9,6 +9,7 @@ window.AZTEC = {
     { name: 'Discord', url: 'https://discord.gg/RK2Ba2Mfbj' }
   ],
   updates: [
+    {type:'changelog', date:'2026-12-11', title:'Website V1.32', text:'Refreshed R3D AC1D featured artwork and added three V1.60 interface previews; retained original appearance concepts.'},
     {type:'changelog', date:'2026-12-11', title:'Website V1.31', text:'Removed retired projects from the public catalogue, download centre and release feed.'},
     {type:'changelog', date:'2026-12-08', title:'Website V1.30', text:'Added giveaways, four entry methods, locked server records, numeric IDs and private NameKey receipts.'},
     {type:'announcement', date:'2026-12-08', title:'Welcome to Aztec Modding', text:'One destination for R3D AC1D, PS4 homebrew and project news. Follow the community channels for future releases.', pinned:true},

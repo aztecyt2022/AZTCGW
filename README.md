@@ -1,6 +1,6 @@
-# AZTEC MODDING — Website V1.31
+# AZTEC MODDING — Website V1.32
 
-Static GitHub Pages site, upgraded from V1.30. The main site does not require a backend; secure giveaways require the separately deployed Worker and D1 database.
+Static GitHub Pages site, upgraded from V1.31. The main site does not require a backend; secure giveaways require the separately deployed Worker and D1 database.
 
 ## Publish and automatically deploy
 1. Use the existing public GitHub repository `aztecyt2022/AZTCGW`. The configured release repository is the same repository.
@@ -39,3 +39,6 @@ The supplied R3D AC1D UI concept archive is preserved under `assets/r3d/` in PNG
 
 ## Giveaways (V1.30)
 The website lists published campaigns from a separate Cloudflare Worker. No database credentials or recovery secret belong in GitHub. The entry service is disabled until configured. See [giveaway setup](giveaway-backend/SETUP.md) for all four methods, receipts, deployment, owner commands and tests.
+
+## V1.32 application previews
+Three archived V1.60 / loader V1.24.46 interface previews are stored under `assets/r3d/app-previews/`. These are design previews, not verified current console screenshots. Original appearance concepts remain available.
