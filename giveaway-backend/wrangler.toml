@@ -3,7 +3,7 @@ main = "worker.mjs"
 compatibility_date = "2026-12-01"
 workers_dev = true
 [vars]
-SITE_URL = "https://aztecyt2022.github.io/aztec-modding/"
+SITE_URL = "https://aztecyt2022.github.io/AZTCGW/"
 PUBLIC_API_URL = "https://aztec-giveaways.REPLACE-ME.workers.dev"
 DISCORD_CLIENT_ID = ""
 GOOGLE_CLIENT_ID = ""
