@@ -1,13 +1,13 @@
-# AZTEC MODDING — Website V1.30
+# AZTEC MODDING — Website V1.31
 
-Static GitHub Pages site, upgraded from V1.20. The main site does not require a backend; secure giveaways require the separately deployed Worker and D1 database.
+Static GitHub Pages site, upgraded from V1.30. The main site does not require a backend; secure giveaways require the separately deployed Worker and D1 database.
 
 ## Publish and automatically deploy
-1. Create a public GitHub repository named `aztec-modding` under your account (or use an existing site repository). The configured release repository is `aztecyt2022/aztec-modding`; change `releaseRepo` in `assets/projects.js` if needed.
+1. Use the existing public GitHub repository `aztecyt2022/AZTCGW`. The configured release repository is the same repository.
 2. Extract the ZIP and commit all contents to `main`, including hidden `.github/workflows/pages.yml` and `.nojekyll`. Git command line or GitHub Desktop is recommended so hidden files are included.
 3. In **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**.
 4. Under **Actions**, select **Deploy Aztec Modding → Run workflow**, choosing `main`. Future pushes to `main` automatically deploy. The deployment URL appears in the workflow and Pages settings.
-5. Expected address for the suggested repository: https://aztecyt2022.github.io/aztec-modding/ (not published by this archive).
+5. Expected address for the suggested repository: https://aztecyt2022.github.io/AZTCGW/ (after Pages deployment succeeds).
 
 Docs: https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
 
@@ -22,11 +22,9 @@ In the configured public release repository, open Releases → Draft a new relea
 | bo1-mp | bo1-mp-v0.84 |
 | bo1-zm | bo1-zm-v0.86 |
 | orbiz | orbiz-v1.09 |
-| dexcore | dexcore-v1.0 |
-| binny | binny-v0.0.2 |
 | fan | fan-v1.0 |
 
-Tags are examples, not confirmations of release availability or version numbers. To add a manual download without using GitHub Releases, set the project's `url` and `version` in `assets/projects.js`. Empty URLs deliberately show as unavailable. Where a GitHub release exists, its details are authoritative and a manual link is only used when no matching release exists.
+Only projects in the active catalogue appear in the public release feed and download centre. Tags for removed projects are ignored. Tags are examples, not confirmations of release availability or version numbers. To add a manual download without using GitHub Releases, set the project's `url` and `version` in `assets/projects.js`. Empty URLs deliberately show as unavailable. Where a GitHub release exists, its details are authoritative and a manual link is only used when no matching release exists.
 
 ## News and community
 Edit `updates` in `assets/projects.js`. Each entry has `type` (`announcement`, `changelog` or `development`), ISO `date`, `title`, `text`, and optional `pinned:true`. The first pinned item appears above the news filter. Public release notes also automatically appear under Releases. Notes are rendered as plain text, not executable HTML.
