@@ -15,6 +15,8 @@ $('#menu').addEventListener('click',()=>{const open=$('#menu').getAttribute('ari
 $$('#navlinks a').forEach(a=>a.addEventListener('click',()=>{$('#menu').setAttribute('aria-expanded','false');$('#navlinks').classList.remove('open');}));
 const sections=$$('main section[id]');if('IntersectionObserver' in window){const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){$$('#navlinks a').forEach(a=>{if(a.hash==='#'+e.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}});},{rootMargin:'-15% 0px -55% 0px'});sections.forEach(s=>obs.observe(s));}
 cfg.projects.filter(p=>p.game).forEach(p=>{const c=el('article','version-card');c.append(el('small','muted',p.game),el('strong','',p.mode),el('span','version','V'+p.version));$('#menu-versions').append(c);});
+// Optional catalogue, release and community sections are not rendered on the compact homepage.
+if ($('#project-grid') && $('#download-list') && $('#news-list') && $('#social-links') && $('#year')) {
 cfg.projects.filter(p=>p.category==='homebrew').forEach(p=>{const c=el('article','project');const top=el('div','project-top');top.append(el('span','project-icon',p.icon),el('span','tag',p.kind));c.append(top,el('h3','',p.name),el('p','',p.description));const bottom=el('div','project-bottom');bottom.append(el('span','muted',p.version==='—'?'Version not listed':'V'+p.version));const a=link('View project →','#downloads','textlink');a.addEventListener('click',()=>{setFilter('homebrew');$('#search').value=p.name;render();});bottom.append(a);c.append(bottom);$('#project-grid').append(c);});
 let filter='all';function setFilter(value){filter=value;$('#search').value='';$$('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===filter)));render();}
 function versionOf(p){return releases.get(p.id)?.[0]?.version || p.version;}
@@ -49,3 +51,5 @@ async function sync(){const btn=$('#refresh-releases'),status=$('#sync-status');
 $$('[data-filter]').forEach(b=>b.addEventListener('click',()=>setFilter(b.dataset.filter)));$$('[data-pick]').forEach(a=>a.addEventListener('click',()=>setFilter(a.dataset.pick)));$('#search').addEventListener('input',render);render();
 for(const s of [{name:'GitHub',label:'Source & releases',icon:'⌘'},{name:'YouTube',label:'Videos & demonstrations',icon:'▶'},{name:'Discord',label:'Community & support',icon:'◉'}]){const found=cfg.socials.find(x=>x.name===s.name),url=safeLink(found?.url);const card=el(url?'a':'div','social-card');if(url)card.href=url;card.append(el('span','social-icon',s.icon),el('strong','',s.name),el('small','muted',s.label),el('span','textlink',url?'Open '+s.name+' ↗':'Link pending'));$('#social-links').append(card);}
 $('#year').textContent=new Date().getFullYear();$('#refresh-releases').addEventListener('click',sync);renderNews();sync();
+
+}
