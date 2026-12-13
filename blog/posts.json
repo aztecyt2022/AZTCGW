@@ -1,5 +1,13 @@
 [
   {
+    "id": "website-v214-dropbox",
+    "source": "development",
+    "date": "2026-12-13T00:00:00Z",
+    "title": "Website V2.14 — Dropbox downloads",
+    "summary": "Introduced a Dropbox-only public download catalogue. Packages without approved public sharing links remain unavailable.",
+    "url": "https://github.com/aztecyt2022/AZTCGW"
+  },
+  {
     "id": "website-v213-enhancement",
     "source": "development",
     "date": "2026-12-13T00:00:00Z",

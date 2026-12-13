@@ -24,6 +24,7 @@ jobs:
       - name: Validate and stage site
         run: |
           node --check assets/v2/site.js
+          node --check assets/v2/downloads.js
           node --check assets/account/account.js
           python3 scripts/check_site.py
           python3 -m py_compile scripts/build_blog.py
