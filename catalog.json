@@ -1,0 +1,244 @@
+{
+  "files": [
+    {
+      "id": "r3d_bo1_mp_zm_108",
+      "project": "R3D AC1D — Black Ops I",
+      "filename": "R3D_BO1_MP_ZM_108.prx",
+      "kind": "Combined MP + ZM PRX",
+      "bytes": 398960,
+      "url": "downloads/R3D_AC1D/V1.76/R3D_BO1_MP_ZM_108.prx",
+      "status": "available",
+      "host": "github",
+      "releaseVersion": "1.76",
+      "gameVersion": "1.08",
+      "mpVersion": "0.85.2",
+      "zmVersion": "0.87",
+      "loaderVersion": "1.25B04.2",
+      "versionNote": "V1.76 build report; uploaded binaries not independently matched to report hashes."
+    },
+    {
+      "id": "r3d_bo1_mp_zm_109",
+      "project": "R3D AC1D — Black Ops I",
+      "filename": "R3D_BO1_MP_ZM_109.prx",
+      "kind": "Combined MP + ZM PRX",
+      "bytes": 398960,
+      "url": "downloads/R3D_AC1D/V1.76/R3D_BO1_MP_ZM_109.prx",
+      "status": "available",
+      "host": "github",
+      "releaseVersion": "1.76",
+      "gameVersion": "1.09",
+      "mpVersion": "0.85.2",
+      "zmVersion": "0.87",
+      "loaderVersion": "1.25B04.2",
+      "versionNote": "V1.76 build report; uploaded binaries not independently matched to report hashes."
+    },
+    {
+      "id": "r3d_bo2_mp_zm_110",
+      "project": "R3D AC1D — Black Ops II",
+      "filename": "R3D_BO2_MP_ZM_110.prx",
+      "kind": "Combined MP + ZM PRX",
+      "bytes": 306288,
+      "url": "downloads/R3D_AC1D/V1.76/R3D_BO2_MP_ZM_110.prx",
+      "status": "available",
+      "host": "github",
+      "releaseVersion": "1.76",
+      "gameVersion": "1.10",
+      "mpVersion": "3.56B",
+      "zmVersion": "0.84B2",
+      "loaderVersion": "1.25B04.2",
+      "versionNote": "V1.76 build report; uploaded binaries not independently matched to report hashes."
+    },
+    {
+      "id": "r3d_bo2_mp_zm_111",
+      "project": "R3D AC1D — Black Ops II",
+      "filename": "R3D_BO2_MP_ZM_111.prx",
+      "kind": "Combined MP + ZM PRX",
+      "bytes": 306288,
+      "url": "downloads/R3D_AC1D/V1.76/R3D_BO2_MP_ZM_111.prx",
+      "status": "available",
+      "host": "github",
+      "releaseVersion": "1.76",
+      "gameVersion": "1.11",
+      "mpVersion": "3.56B",
+      "zmVersion": "0.84B2",
+      "loaderVersion": "1.25B04.2",
+      "versionNote": "V1.76 build report; uploaded binaries not independently matched to report hashes."
+    },
+    {
+      "id": "r3d-v183",
+      "project": "R3D AC1D",
+      "filename": "R3D_V183.pkg",
+      "kind": "PS4 package",
+      "bytes": 234618880,
+      "url": "",
+      "status": "pending",
+      "host": "dropbox",
+      "appVersion": "1.83",
+      "releaseVersion": "1.83",
+      "releaseNote": "Publisher verification console test; actual bundled menu versions not established by this report."
+    },
+    {
+      "id": "r3d-v177",
+      "project": "R3D AC1D",
+      "filename": "R3D177.pkg",
+      "kind": "PS4 package",
+      "bytes": 234553344,
+      "url": "",
+      "status": "pending",
+      "host": "dropbox",
+      "appVersion": "1.77",
+      "releaseVersion": "1.77",
+      "releaseNote": "Music and Website navigation correction; four menu files reported unchanged from V1.76."
+    }
+  ],
+  "history": [
+    {
+      "version": "1.83",
+      "title": "Publisher verification console test",
+      "summary": "Signed update metadata verification; package download and installation remained disabled. Physical console testing pending."
+    },
+    {
+      "version": "1.82",
+      "title": "Public version status",
+      "summary": "Improved installed-versus-public version messages. Menu files unchanged from V1.81."
+    },
+    {
+      "version": "1.81",
+      "title": "Direct-content connection test",
+      "summary": "Update-check connection and redirect diagnostics revised; menu files unchanged from V1.80."
+    },
+    {
+      "version": "1.80",
+      "title": "Dropbox redirect compatibility test",
+      "summary": "Update-check redirect handling revised; menu files unchanged from V1.79."
+    },
+    {
+      "version": "1.77",
+      "title": "Music and website navigation",
+      "summary": "Corrected a screen ID conflict and restored five audio tracks. Four PRXs reported unchanged from V1.76."
+    },
+    {
+      "version": "1.76",
+      "title": "BO1 Active Mods HUD console test",
+      "summary": "Loader 1.25B04.2. BO1 MP 0.85.2 / ZM 0.87; BO2 MP 3.56B / ZM 0.84B2. Physical console stability not verified."
+    },
+    {
+      "version": "1.75",
+      "title": "BO2 MP rollback console test",
+      "summary": "BO2 MP rolled back to 3.56B while ZM retained its prior build. Console stability not verified."
+    }
+  ],
+  "posts": [
+    {
+      "id": "website-v400-ribbon",
+      "source": "development",
+      "date": "2026-12-13T20:37:00Z",
+      "title": "Website V4.00 — PS4-style ribbon interface",
+      "summary": "Adopted the owner-supplied console-inspired interface with horizontal navigation, animated theme waves and nested categories. Existing release metadata, journal and local cache profiles retained.",
+      "url": "https://github.com/aztecyt2022/AZTCGW"
+    },
+    {
+      "id": "website-v310-cache-profile",
+      "source": "development",
+      "date": "2026-12-13T20:00:00Z",
+      "title": "Website V3.10 — Browser cache profiles",
+      "summary": "Introduced generated aliases, required local-storage acknowledgement, persistent browser-local profiles and clearer data deletion controls. No personal information or credentials requested.",
+      "url": "https://github.com/aztecyt2022/AZTCGW"
+    },
+    {
+      "id": "website-v300-editorial",
+      "source": "development",
+      "date": "2026-12-13T19:30:00Z",
+      "title": "Website V3.00 — Editorial redesign",
+      "summary": "Replaced the dashboard layout with an independent development publication, compact file listings, a journal-style feed and a simpler mobile experience.",
+      "url": "https://github.com/aztecyt2022/AZTCGW"
+    },
+    {
+      "id": "website-v221-social-embeds",
+      "source": "development",
+      "date": "2026-12-13T18:00:00Z",
+      "title": "Website V2.21 — Social post embeds",
+      "summary": "Added click-to-load video and supported Facebook post players, public GitHub commit cards and official channel shortcuts when individual posts are not available.",
+      "url": "https://github.com/aztecyt2022/AZTCGW"
+    },
+    {
+      "id": "website-v2201-download-history",
+      "source": "development",
+      "date": "2026-12-13T17:00:00Z",
+      "title": "Download version history correction",
+      "summary": "Separated app release, game compatibility and MP/ZM menu version labels using archived build reports. Added documented release history and retained existing download availability.",
+      "url": "https://github.com/aztecyt2022/AZTCGW"
+    },
+    {
+      "id": "website-v220-hub",
+      "source": "development",
+      "date": "2026-12-13T16:00:00Z",
+      "title": "Website V2.20 — Development hub refresh",
+      "summary": "New homepage overview, latest-news panel, refined navigation, a more readable download library with file-type filters and sorting, and responsive layout improvements.",
+      "url": "https://github.com/aztecyt2022/AZTCGW"
+    },
+    {
+      "id": "website-v215-github-files",
+      "source": "development",
+      "date": "2026-12-13T00:00:00Z",
+      "title": "Website V2.15 — GitHub downloads",
+      "summary": "Added four user-uploaded R3D AC1D V1.76 project files to the public download catalogue. Larger packages remain pending Dropbox links.",
+      "url": "https://github.com/aztecyt2022/AZTCGW"
+    },
+    {
+      "id": "website-v214-dropbox",
+      "source": "development",
+      "date": "2026-12-13T00:00:00Z",
+      "title": "Website V2.14 — Dropbox downloads",
+      "summary": "Introduced a Dropbox-only public download catalogue. Packages without approved public sharing links remain unavailable.",
+      "url": "https://github.com/aztecyt2022/AZTCGW"
+    },
+    {
+      "id": "website-v213-enhancement",
+      "source": "development",
+      "date": "2026-12-13T00:00:00Z",
+      "title": "Website V2.13 — Personalization update",
+      "summary": "Expanded local profiles, three new themes, saved blog updates, compact reading mode and an interactive R3D AC1D preview gallery. No real account credentials or access keys are collected.",
+      "url": "https://github.com/aztecyt2022/AZTCGW"
+    },
+    {
+      "id": "website-v212-local-profile",
+      "source": "development",
+      "date": "2026-12-13T00:00:00Z",
+      "title": "Website V2.12 — Local profiles",
+      "summary": "Replaced the planned account service with an optional browser-local demo profile. No real authentication or application key generation is provided.",
+      "url": "https://github.com/aztecyt2022/AZTCGW"
+    },
+    {
+      "id": "website-v2",
+      "source": "development",
+      "date": "2026-12-12T00:00:00Z",
+      "title": "Aztec Modding V2.00",
+      "summary": "A redesigned development hub with R3D AC1D application previews and a unified blog for approved development notes, public releases and new YouTube uploads.",
+      "url": "https://github.com/aztecyt2022/AZTCGW"
+    }
+  ],
+  "previews": [
+    {
+      "title": "Mod Manager",
+      "img": "assets/r3d/app-previews/mod-manager-thumb.webp",
+      "note": "Archived V1.60 interface concept; not a verified console screenshot."
+    },
+    {
+      "title": "Theme Selector",
+      "img": "assets/r3d/app-previews/theme-selector-thumb.webp",
+      "note": "Archived V1.60 theme interface concept."
+    },
+    {
+      "title": "AC1D Toxic",
+      "img": "assets/r3d/app-previews/ac1d-toxic-thumb.webp",
+      "note": "Archived V1.60 theme artwork."
+    }
+  ],
+  "sources": {
+    "development": "Published notes",
+    "github": "Refresh at deployment",
+    "youtube": "Refresh at deployment",
+    "facebook": "Selected direct links"
+  }
+}

@@ -18,7 +18,7 @@ s.feed(Path('index.html').read_text())
 for link in s.links:
     if link.startswith('#'): assert link[1:] in s.ids, link
     if link.startswith('assets/'): assert Path(link.split('?',1)[0]).is_file(), link
-for file in ('assets/v2/site.js','assets/account/account.js','assets/v2/downloads.js','assets/v2/hub.js'):
+for file in ('assets/v2/site.js','assets/account/account.js','assets/v2/downloads.js','assets/v2/ribbon.js'):
     for id in re.findall(r"\$\('([^']+)'\)",Path(file).read_text()):
         assert id in s.ids,(file,id)
 posts=json.loads(Path('blog/posts.json').read_text())
@@ -49,3 +49,10 @@ for p in files:
         assert all(p.get(k) for k in ('gameVersion','mpVersion','zmVersion','loaderVersion','versionNote'))
     else: assert p['appVersion']==p['releaseVersion']
 print('Separate app, game and menu version labels validated.')
+
+cat=json.loads(Path('catalog.json').read_text())
+assert cat['files']==files
+assert len(cat['previews'])==3
+assert all(Path(p['img']).is_file() for p in cat['previews'])
+assert cat['posts']==posts
+print('Ribbon catalogue and preview metadata validated.')

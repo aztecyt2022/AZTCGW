@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'catalog.json'
+      - 'scripts/build_catalog.py'
       - '.nojekyll'
       - 'assets/**'
       - 'downloads/**'
@@ -30,7 +32,7 @@ jobs:
       - name: Validate and stage site
         run: |
           node --check assets/v2/site.js
-          node --check assets/v2/hub.js
+          node --check assets/v2/ribbon.js
           node --check assets/v2/downloads.js
           node --check assets/account/account.js
           python3 scripts/check_site.py
@@ -45,6 +47,8 @@ jobs:
           cp -r assets/r3d/app-previews _site/assets/r3d/
           python3 scripts/build_blog.py _site/assets/v2/feed.json
           python3 -m json.tool _site/assets/v2/feed.json > /dev/null
+          python3 scripts/build_catalog.py _site/catalog.json _site/assets/v2/feed.json
+          python3 -m json.tool _site/catalog.json > /dev/null
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

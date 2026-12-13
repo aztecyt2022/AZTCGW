@@ -1,5 +1,13 @@
 [
   {
+    "id": "website-v400-ribbon",
+    "source": "development",
+    "date": "2026-12-13T20:37:00Z",
+    "title": "Website V4.00 — PS4-style ribbon interface",
+    "summary": "Adopted the owner-supplied console-inspired interface with horizontal navigation, animated theme waves and nested categories. Existing release metadata, journal and local cache profiles retained.",
+    "url": "https://github.com/aztecyt2022/AZTCGW"
+  },
+  {
     "id": "website-v310-cache-profile",
     "source": "development",
     "date": "2026-12-13T20:00:00Z",
