@@ -1,6 +1,19 @@
 {
   "files": [
     {
+      "id": "orbiz-osm-v028",
+      "project": "ORBIZ OSM",
+      "filename": "R3D_ORB1S_V0.28_Display_Shutdown.pkg",
+      "kind": "PS4 package · public prerelease",
+      "bytes": 126681088,
+      "url": "https://github.com/aztecyt2022/ORBIZ-OSM/releases/download/LOADERDL/R3D_ORB1S_V0.28_Display_Shutdown.pkg",
+      "status": "available",
+      "host": "github-release",
+      "appVersion": "0.28",
+      "releaseVersion": "0.28",
+      "releaseNote": "Existing public GitHub prerelease, labelled V0.28 Display / Shutdown. Physical console compatibility is not independently verified."
+    },
+    {
       "id": "r3d_bo1_mp_zm_108",
       "project": "R3D AC1D — Black Ops I",
       "filename": "R3D_BO1_MP_ZM_108.prx",
@@ -113,6 +126,16 @@
       "version": "1.80",
       "title": "Dropbox redirect compatibility test",
       "summary": "Update-check redirect handling revised; menu files unchanged from V1.79."
+    },
+    {
+      "version": "1.79",
+      "title": "Private built-in update server test",
+      "summary": "Built-in read-only manifest checks and optional local override; unsigned results informational. Package download and installation disabled."
+    },
+    {
+      "version": "1.78",
+      "title": "Private Update Center test",
+      "summary": "Read-only HTTPS version checks with bounded manifests and redirect allowlist. Package download and installation disabled; console network testing pending."
     },
     {
       "version": "1.77",
