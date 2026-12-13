@@ -18,11 +18,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - name: Validate and stage site
         run: |
           node --check assets/v2/site.js
           node --check assets/account/account.js
           node --check assets/account/config.js
+          node --check account-backend/worker.mjs
+          node --experimental-sqlite account-backend/tests/worker.test.mjs
           python3 -m py_compile scripts/build_blog.py
           mkdir -p _site/assets/r3d
           cp index.html .nojekyll _site/
