@@ -32,8 +32,8 @@ jobs:
           node-version: '22'
       - name: Validate and stage site
         run: |
-          node --check assets/v2/boot-423.js
-          node --check assets/v2/console-423.js
+          node --check assets/v2/boot-426.js
+          node --check assets/v2/console-426.js
           node --check assets/v2/site.js
           node --check assets/v2/ribbon.js
           node --check assets/v2/downloads.js

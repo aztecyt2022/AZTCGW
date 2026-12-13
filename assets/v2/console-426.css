@@ -1,0 +1,133 @@
+/* Old browser fallback: literal colors, flex/block layout and static sprite coordinates. */
+.console-compat body{background:#211820;color:#f4f4f6;font-family:Arial,sans-serif;position:relative;display:block;min-height:100vh;overflow-x:hidden}.console-compat body:before{display:none}.console-compat #wave{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none}.console-compat header,.console-compat main,.console-compat footer{position:relative;z-index:1}.console-compat [hidden]{display:none!important}.console-compat .ribbon-header{display:flex;display:-webkit-flex;justify-content:space-between;padding:18px 24px;background:transparent}.console-compat .ribbon-main{display:block;width:94%;max-width:1280px;margin:0 auto;padding:24px 0}.console-compat .ribbon{display:flex;display:-webkit-flex;position:relative;overflow-x:auto;padding:12px 4px;min-height:0}.console-compat .tile{display:inline-block;width:110px;min-width:110px;flex:0 0 110px;margin-right:8px;padding:0;vertical-align:top;background:none;border:0;color:inherit}.console-compat .tile .icon{display:block;width:88px;height:88px;margin:auto;border:1px solid #77818d;border-radius:14px;background:#161b26;overflow:hidden}.console-compat .tile.active .icon{width:100px;height:100px;border:2px solid #ff7698;box-shadow:0 0 12px #ff7698}.console-compat .tile .meta{display:block;width:110px;opacity:1;color:inherit;text-align:center}.console-compat .orbis-icon{display:inline-block;width:34px;height:34px;background-image:url("orbis-atlas-compat.png");background-size:800% 400%;background-repeat:no-repeat;vertical-align:middle}.console-compat .tile .orbis-icon{width:100%;height:100%}.console-compat .ribbon-controls{display:flex;display:-webkit-flex;align-items:center;margin:8px 0}.console-compat #ribbon-position{flex:1;text-align:center;margin:0 10px}.console-compat button,.console-compat select,.console-compat input,.console-compat .button{color:inherit;background:#222a39;border:1px solid #8792a2;border-radius:8px;padding:9px 12px;min-height:36px}.console-compat button:disabled{opacity:.55}.console-compat .panel{display:block;background:#141923;background:rgba(15,20,31,.8);border:1px solid #697480;border-radius:14px;max-width:1050px;padding:20px;color:#f4f4f6;backdrop-filter:none;-webkit-backdrop-filter:none}.console-compat .panel .section{padding:0}.console-compat .panel h1{font-size:42px;line-height:1.1}.console-compat .panel h2{font-size:26px}.console-compat .panel p,.console-compat .fine,.console-compat .caption{color:#c4c8d4}.console-compat .accent,.console-compat .eyebrow{color:#ff9cb6}.console-compat .section-heading,.console-compat .feature,.console-compat .member-grid,.console-compat .file-row,.console-compat .posts .journal-entry{display:block}.console-compat .file-row,.console-compat .post,.console-compat .settings-block{border-bottom:1px solid #59616f;padding:14px 0}.console-compat .download-details div{display:inline-block;margin:7px 16px 7px 0}.console-compat .download-details dd{margin:0}.console-compat .file-action{display:block}.console-compat .file-action .fine{max-width:none}.console-compat .previews,.console-compat .orbis-theme-grid{display:block}.console-compat .preview{display:inline-block;width:30%;margin:1%;vertical-align:top}.console-compat .preview img,.console-compat .feature-img img{max-width:100%;height:auto}.console-compat .theme-card{display:inline-block;width:105px;margin:5px;vertical-align:top}.console-compat .theme-card .orbis-icon{display:block;width:64px;height:64px;margin:0 auto 7px}.console-compat .theme-card[aria-pressed=true]{border-color:#ff7698}.console-compat .member-card{padding:12px 0}.console-compat .profile-consent{display:block}.console-compat .profile-consent input{width:20px;height:20px}.console-compat .tag,.console-compat .download-state{border:1px solid #89929f;padding:3px 7px;color:inherit}.console-compat #preview-dialog{display:none}.console-compat .ribbon-footer{padding:18px 24px}.console-compat .key-hint{display:none}.console-compat[data-theme=light] body{color:#111827}.console-compat[data-theme=light] .panel{background:#f4f5f7;color:#111827}.console-compat[data-theme=light] .panel p{color:#374151}.console-compat[data-theme=light] .panel button,.console-compat[data-theme=light] .panel input,.console-compat[data-theme=light] .panel select,.console-compat[data-theme=light] .panel .button{background:#e5e7eb;color:#111827}
+.console-compat .orbis-home{background-position:0% 0%}
+.console-compat .orbis-apps{background-position:14.285714285714286% 0%}
+.console-compat .orbis-download{background-position:28.571428571428573% 0%}
+.console-compat .orbis-journal{background-position:42.857142857142854% 0%}
+.console-compat .orbis-user{background-position:57.142857142857146% 0%}
+.console-compat .orbis-settings{background-position:71.42857142857143% 0%}
+.console-compat .orbis-github{background-position:85.71428571428571% 0%}
+.console-compat .orbis-youtube{background-position:100% 0%}
+.console-compat .orbis-facebook{background-position:0% 33.333333333333336%}
+.console-compat .orbis-dropbox{background-position:14.285714285714286% 33.333333333333336%}
+.console-compat .orbis-prx{background-position:28.571428571428573% 33.333333333333336%}
+.console-compat .orbis-pkg{background-position:42.857142857142854% 33.333333333333336%}
+.console-compat .orbis-lock{background-position:57.142857142857146% 33.333333333333336%}
+.console-compat .orbis-history{background-position:71.42857142857143% 33.333333333333336%}
+.console-compat .orbis-favorites{background-position:85.71428571428571% 33.333333333333336%}
+.console-compat .orbis-search{background-position:100% 33.333333333333336%}
+.console-compat .orbis-themes{background-position:0% 66.66666666666667%}
+.console-compat .orbis-brightness{background-position:14.285714285714286% 66.66666666666667%}
+.console-compat .orbis-audio{background-position:28.571428571428573% 66.66666666666667%}
+.console-compat .orbis-delete{background-position:42.857142857142854% 66.66666666666667%}
+.console-compat .orbis-error{background-position:57.142857142857146% 66.66666666666667%}
+.console-compat .orbis-ok{background-position:71.42857142857143% 66.66666666666667%}
+.console-compat .orbis-play{background-position:85.71428571428571% 66.66666666666667%}
+.console-compat .orbis-pause{background-position:100% 66.66666666666667%}
+.console-compat .orbis-red{background-position:0% 100%}
+.console-compat .orbis-blue{background-position:14.285714285714286% 100%}
+.console-compat .orbis-green{background-position:28.571428571428573% 100%}
+.console-compat .orbis-purple{background-position:42.857142857142854% 100%}
+.console-compat .orbis-gold{background-position:57.142857142857146% 100%}
+.console-compat .orbis-ice{background-position:71.42857142857143% 100%}
+.console-compat .orbis-midnight{background-position:85.71428571428571% 100%}
+.console-compat .orbis-light{background-position:100% 100%}
+/* Console background is static: no canvas rendering or animation. */
+.console-compat #wave{display:none!important}
+
+/* V4.25: align actual ORBIS art (96x84 crop of each 96x96 cell).
+   Identical active/inactive geometry, one visual frame, no sprite scaling. */
+.console-compat .ribbon .tile{box-sizing:border-box;-webkit-box-sizing:border-box;-webkit-appearance:none;appearance:none;padding:0;border:0;border-radius:0;background:transparent;line-height:normal;text-align:center;overflow:visible}
+.console-compat .ribbon .tile .icon,.console-compat .ribbon .tile.active .icon{display:block;position:relative;box-sizing:border-box;-webkit-box-sizing:border-box;width:100px;height:88px;margin:0 auto;padding:0;line-height:0;background:transparent;border:2px solid transparent;border-radius:14px;overflow:hidden;transition:none;-webkit-transition:none;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none}
+.console-compat .ribbon .tile.active .icon{border-color:#ff7698;box-shadow:0 0 12px rgba(255,118,152,.55)}
+.console-compat .ribbon .tile .icon .orbis-icon,.console-compat .ribbon .tile.active .icon .orbis-icon{position:absolute;display:block;box-sizing:content-box;-webkit-box-sizing:content-box;width:96px;height:84px;left:50%;top:50%;right:auto;bottom:auto;margin:-42px 0 0 -48px;padding:0;border:0;border-radius:10px;background-image:url("orbis-atlas-compat.png");background-size:768px 384px;-webkit-background-size:768px 384px;background-repeat:no-repeat;background-origin:content-box;background-clip:content-box;line-height:0;overflow:hidden;transform:none;-webkit-transform:none}
+.console-compat .ribbon .tile .meta{display:block;width:110px;margin:8px auto 0;text-align:center;line-height:1.3}
+.console-compat .ribbon .tile .meta strong{font-size:14px;line-height:1.3}
+.console-compat .ribbon .tile .icon .orbis-home,.console-compat .ribbon .tile.active .icon .orbis-home{background-position:0px -6px}
+.console-compat .ribbon .tile .icon .orbis-apps,.console-compat .ribbon .tile.active .icon .orbis-apps{background-position:-96px -6px}
+.console-compat .ribbon .tile .icon .orbis-download,.console-compat .ribbon .tile.active .icon .orbis-download{background-position:-192px -6px}
+.console-compat .ribbon .tile .icon .orbis-journal,.console-compat .ribbon .tile.active .icon .orbis-journal{background-position:-288px -6px}
+.console-compat .ribbon .tile .icon .orbis-user,.console-compat .ribbon .tile.active .icon .orbis-user{background-position:-384px -6px}
+.console-compat .ribbon .tile .icon .orbis-settings,.console-compat .ribbon .tile.active .icon .orbis-settings{background-position:-480px -6px}
+.console-compat .ribbon .tile .icon .orbis-github,.console-compat .ribbon .tile.active .icon .orbis-github{background-position:-576px -6px}
+.console-compat .ribbon .tile .icon .orbis-youtube,.console-compat .ribbon .tile.active .icon .orbis-youtube{background-position:-672px -6px}
+.console-compat .ribbon .tile .icon .orbis-facebook,.console-compat .ribbon .tile.active .icon .orbis-facebook{background-position:0px -102px}
+.console-compat .ribbon .tile .icon .orbis-dropbox,.console-compat .ribbon .tile.active .icon .orbis-dropbox{background-position:-96px -102px}
+.console-compat .ribbon .tile .icon .orbis-prx,.console-compat .ribbon .tile.active .icon .orbis-prx{background-position:-192px -102px}
+.console-compat .ribbon .tile .icon .orbis-pkg,.console-compat .ribbon .tile.active .icon .orbis-pkg{background-position:-288px -102px}
+.console-compat .ribbon .tile .icon .orbis-lock,.console-compat .ribbon .tile.active .icon .orbis-lock{background-position:-384px -102px}
+.console-compat .ribbon .tile .icon .orbis-history,.console-compat .ribbon .tile.active .icon .orbis-history{background-position:-480px -102px}
+.console-compat .ribbon .tile .icon .orbis-favorites,.console-compat .ribbon .tile.active .icon .orbis-favorites{background-position:-576px -102px}
+.console-compat .ribbon .tile .icon .orbis-search,.console-compat .ribbon .tile.active .icon .orbis-search{background-position:-672px -102px}
+.console-compat .ribbon .tile .icon .orbis-themes,.console-compat .ribbon .tile.active .icon .orbis-themes{background-position:0px -198px}
+.console-compat .ribbon .tile .icon .orbis-brightness,.console-compat .ribbon .tile.active .icon .orbis-brightness{background-position:-96px -198px}
+.console-compat .ribbon .tile .icon .orbis-audio,.console-compat .ribbon .tile.active .icon .orbis-audio{background-position:-192px -198px}
+.console-compat .ribbon .tile .icon .orbis-delete,.console-compat .ribbon .tile.active .icon .orbis-delete{background-position:-288px -198px}
+.console-compat .ribbon .tile .icon .orbis-error,.console-compat .ribbon .tile.active .icon .orbis-error{background-position:-384px -198px}
+.console-compat .ribbon .tile .icon .orbis-ok,.console-compat .ribbon .tile.active .icon .orbis-ok{background-position:-480px -198px}
+.console-compat .ribbon .tile .icon .orbis-play,.console-compat .ribbon .tile.active .icon .orbis-play{background-position:-576px -198px}
+.console-compat .ribbon .tile .icon .orbis-pause,.console-compat .ribbon .tile.active .icon .orbis-pause{background-position:-672px -198px}
+.console-compat .ribbon .tile .icon .orbis-red,.console-compat .ribbon .tile.active .icon .orbis-red{background-position:0px -294px}
+.console-compat .ribbon .tile .icon .orbis-blue,.console-compat .ribbon .tile.active .icon .orbis-blue{background-position:-96px -294px}
+.console-compat .ribbon .tile .icon .orbis-green,.console-compat .ribbon .tile.active .icon .orbis-green{background-position:-192px -294px}
+.console-compat .ribbon .tile .icon .orbis-purple,.console-compat .ribbon .tile.active .icon .orbis-purple{background-position:-288px -294px}
+.console-compat .ribbon .tile .icon .orbis-gold,.console-compat .ribbon .tile.active .icon .orbis-gold{background-position:-384px -294px}
+.console-compat .ribbon .tile .icon .orbis-ice,.console-compat .ribbon .tile.active .icon .orbis-ice{background-position:-480px -294px}
+.console-compat .ribbon .tile .icon .orbis-midnight,.console-compat .ribbon .tile.active .icon .orbis-midnight{background-position:-576px -294px}
+.console-compat .ribbon .tile .icon .orbis-light,.console-compat .ribbon .tile.active .icon .orbis-light{background-position:-672px -294px}
+
+/* V4.26: explicit theme accents for browsers lacking CSS custom properties. */
+.console-compat[data-theme="red"] .accent,.console-compat[data-theme="red"] .eyebrow{color:#ff7698}
+.console-compat[data-theme="red"] .ribbon .tile.active .icon{border-color:#ff7698;box-shadow:0 0 12px #ff7698}
+.console-compat[data-theme="red"] .theme-card[aria-pressed=true],.console-compat[data-theme="red"] #ribbon-open,.console-compat[data-theme="red"] .button.primary{border-color:#ff7698}
+.console-compat[data-theme="red"] .dot{background:#ff7698;box-shadow:0 0 8px #ff7698}
+.console-compat[data-theme="red"] a:focus,.console-compat[data-theme="red"] button:focus,.console-compat[data-theme="red"] select:focus,.console-compat[data-theme="red"] input:focus{outline:2px solid #ff7698;outline-offset:2px}
+.console-compat[data-theme="blue"] .accent,.console-compat[data-theme="blue"] .eyebrow{color:#79c7ff}
+.console-compat[data-theme="blue"] .ribbon .tile.active .icon{border-color:#79c7ff;box-shadow:0 0 12px #79c7ff}
+.console-compat[data-theme="blue"] .theme-card[aria-pressed=true],.console-compat[data-theme="blue"] #ribbon-open,.console-compat[data-theme="blue"] .button.primary{border-color:#79c7ff}
+.console-compat[data-theme="blue"] .dot{background:#79c7ff;box-shadow:0 0 8px #79c7ff}
+.console-compat[data-theme="blue"] a:focus,.console-compat[data-theme="blue"] button:focus,.console-compat[data-theme="blue"] select:focus,.console-compat[data-theme="blue"] input:focus{outline:2px solid #79c7ff;outline-offset:2px}
+.console-compat[data-theme="green"] .accent,.console-compat[data-theme="green"] .eyebrow{color:#79eda6}
+.console-compat[data-theme="green"] .ribbon .tile.active .icon{border-color:#79eda6;box-shadow:0 0 12px #79eda6}
+.console-compat[data-theme="green"] .theme-card[aria-pressed=true],.console-compat[data-theme="green"] #ribbon-open,.console-compat[data-theme="green"] .button.primary{border-color:#79eda6}
+.console-compat[data-theme="green"] .dot{background:#79eda6;box-shadow:0 0 8px #79eda6}
+.console-compat[data-theme="green"] a:focus,.console-compat[data-theme="green"] button:focus,.console-compat[data-theme="green"] select:focus,.console-compat[data-theme="green"] input:focus{outline:2px solid #79eda6;outline-offset:2px}
+.console-compat[data-theme="purple"] .accent,.console-compat[data-theme="purple"] .eyebrow{color:#d0a5ff}
+.console-compat[data-theme="purple"] .ribbon .tile.active .icon{border-color:#d0a5ff;box-shadow:0 0 12px #d0a5ff}
+.console-compat[data-theme="purple"] .theme-card[aria-pressed=true],.console-compat[data-theme="purple"] #ribbon-open,.console-compat[data-theme="purple"] .button.primary{border-color:#d0a5ff}
+.console-compat[data-theme="purple"] .dot{background:#d0a5ff;box-shadow:0 0 8px #d0a5ff}
+.console-compat[data-theme="purple"] a:focus,.console-compat[data-theme="purple"] button:focus,.console-compat[data-theme="purple"] select:focus,.console-compat[data-theme="purple"] input:focus{outline:2px solid #d0a5ff;outline-offset:2px}
+.console-compat[data-theme="gold"] .accent,.console-compat[data-theme="gold"] .eyebrow{color:#ffd180}
+.console-compat[data-theme="gold"] .ribbon .tile.active .icon{border-color:#ffd180;box-shadow:0 0 12px #ffd180}
+.console-compat[data-theme="gold"] .theme-card[aria-pressed=true],.console-compat[data-theme="gold"] #ribbon-open,.console-compat[data-theme="gold"] .button.primary{border-color:#ffd180}
+.console-compat[data-theme="gold"] .dot{background:#ffd180;box-shadow:0 0 8px #ffd180}
+.console-compat[data-theme="gold"] a:focus,.console-compat[data-theme="gold"] button:focus,.console-compat[data-theme="gold"] select:focus,.console-compat[data-theme="gold"] input:focus{outline:2px solid #ffd180;outline-offset:2px}
+.console-compat[data-theme="ice"] .accent,.console-compat[data-theme="ice"] .eyebrow{color:#a4ecff}
+.console-compat[data-theme="ice"] .ribbon .tile.active .icon{border-color:#a4ecff;box-shadow:0 0 12px #a4ecff}
+.console-compat[data-theme="ice"] .theme-card[aria-pressed=true],.console-compat[data-theme="ice"] #ribbon-open,.console-compat[data-theme="ice"] .button.primary{border-color:#a4ecff}
+.console-compat[data-theme="ice"] .dot{background:#a4ecff;box-shadow:0 0 8px #a4ecff}
+.console-compat[data-theme="ice"] a:focus,.console-compat[data-theme="ice"] button:focus,.console-compat[data-theme="ice"] select:focus,.console-compat[data-theme="ice"] input:focus{outline:2px solid #a4ecff;outline-offset:2px}
+.console-compat[data-theme="midnight"] .accent,.console-compat[data-theme="midnight"] .eyebrow{color:#b0b8ff}
+.console-compat[data-theme="midnight"] .ribbon .tile.active .icon{border-color:#b0b8ff;box-shadow:0 0 12px #b0b8ff}
+.console-compat[data-theme="midnight"] .theme-card[aria-pressed=true],.console-compat[data-theme="midnight"] #ribbon-open,.console-compat[data-theme="midnight"] .button.primary{border-color:#b0b8ff}
+.console-compat[data-theme="midnight"] .dot{background:#b0b8ff;box-shadow:0 0 8px #b0b8ff}
+.console-compat[data-theme="midnight"] a:focus,.console-compat[data-theme="midnight"] button:focus,.console-compat[data-theme="midnight"] select:focus,.console-compat[data-theme="midnight"] input:focus{outline:2px solid #b0b8ff;outline-offset:2px}
+.console-compat[data-theme="light"] .accent,.console-compat[data-theme="light"] .eyebrow{color:#b72951}
+.console-compat[data-theme="light"] .ribbon .tile.active .icon{border-color:#b72951;box-shadow:0 0 12px #b72951}
+.console-compat[data-theme="light"] .theme-card[aria-pressed=true],.console-compat[data-theme="light"] #ribbon-open,.console-compat[data-theme="light"] .button.primary{border-color:#b72951}
+.console-compat[data-theme="light"] .dot{background:#b72951;box-shadow:0 0 8px #b72951}
+.console-compat[data-theme="light"] a:focus,.console-compat[data-theme="light"] button:focus,.console-compat[data-theme="light"] select:focus,.console-compat[data-theme="light"] input:focus{outline:2px solid #b72951;outline-offset:2px}
+.console-compat .theme-card{box-sizing:border-box;-webkit-box-sizing:border-box;-webkit-appearance:none;appearance:none;width:105px;min-height:105px;padding:8px 5px;text-align:center;border:2px solid #77818d}
+.console-compat .theme-card .orbis-icon{display:block;width:64px;height:64px;box-sizing:content-box;margin:0 auto 6px;padding:0;border:0;border-radius:8px;background-size:512px 256px;-webkit-background-size:512px 256px;background-repeat:no-repeat}
+.console-compat .theme-card .orbis-red{background-position:0px -192px}
+.console-compat .theme-card .orbis-blue{background-position:-64px -192px}
+.console-compat .theme-card .orbis-green{background-position:-128px -192px}
+.console-compat .theme-card .orbis-purple{background-position:-192px -192px}
+.console-compat .theme-card .orbis-gold{background-position:-256px -192px}
+.console-compat .theme-card .orbis-ice{background-position:-320px -192px}
+.console-compat .theme-card .orbis-midnight{background-position:-384px -192px}
+.console-compat .theme-card .orbis-light{background-position:-448px -192px}
+.console-compat .theme-card[aria-pressed=true]{font-weight:bold}
+.console-compat[data-theme="light"] .panel .fine,.console-compat[data-theme="light"] .panel .caption{color:#374151}
+.console-compat[data-theme="light"] .theme-card[aria-pressed=true]{background:#f9e0e9}
+.console-compat #wave{display:none!important}
