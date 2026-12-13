@@ -18,7 +18,7 @@ s.feed(Path('index.html').read_text())
 for link in s.links:
     if link.startswith('#'): assert link[1:] in s.ids, link
     if link.startswith('assets/'): assert Path(link.split('?',1)[0]).is_file(), link
-for file in ('assets/v2/site.js','assets/account/account.js','assets/v2/downloads.js'):
+for file in ('assets/v2/site.js','assets/account/account.js','assets/v2/downloads.js','assets/v2/hub.js'):
     for id in re.findall(r"\$\('([^']+)'\)",Path(file).read_text()):
         assert id in s.ids,(file,id)
 posts=json.loads(Path('blog/posts.json').read_text())

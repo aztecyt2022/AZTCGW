@@ -1,5 +1,13 @@
 [
   {
+    "id": "website-v220-hub",
+    "source": "development",
+    "date": "2026-12-13T16:00:00Z",
+    "title": "Website V2.20 — Development hub refresh",
+    "summary": "New homepage overview, latest-news panel, refined navigation, a more readable download library with file-type filters and sorting, and responsive layout improvements.",
+    "url": "https://github.com/aztecyt2022/AZTCGW"
+  },
+  {
     "id": "website-v215-github-files",
     "source": "development",
     "date": "2026-12-13T00:00:00Z",
