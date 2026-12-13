@@ -3,68 +3,129 @@
     {
       "id": "r3d_bo1_mp_zm_108",
       "project": "R3D AC1D — Black Ops I",
-      "version": "1.76",
       "filename": "R3D_BO1_MP_ZM_108.prx",
-      "kind": "PRX · game 1.08",
+      "kind": "Combined MP + ZM PRX",
       "bytes": 398960,
       "url": "downloads/R3D_AC1D/V1.76/R3D_BO1_MP_ZM_108.prx",
       "status": "available",
-      "host": "github"
+      "host": "github",
+      "releaseVersion": "1.76",
+      "gameVersion": "1.08",
+      "mpVersion": "0.85.2",
+      "zmVersion": "0.87",
+      "loaderVersion": "1.25B04.2",
+      "versionNote": "V1.76 build report; uploaded binaries not independently matched to report hashes."
     },
     {
       "id": "r3d_bo1_mp_zm_109",
       "project": "R3D AC1D — Black Ops I",
-      "version": "1.76",
       "filename": "R3D_BO1_MP_ZM_109.prx",
-      "kind": "PRX · game 1.09",
+      "kind": "Combined MP + ZM PRX",
       "bytes": 398960,
       "url": "downloads/R3D_AC1D/V1.76/R3D_BO1_MP_ZM_109.prx",
       "status": "available",
-      "host": "github"
+      "host": "github",
+      "releaseVersion": "1.76",
+      "gameVersion": "1.09",
+      "mpVersion": "0.85.2",
+      "zmVersion": "0.87",
+      "loaderVersion": "1.25B04.2",
+      "versionNote": "V1.76 build report; uploaded binaries not independently matched to report hashes."
     },
     {
       "id": "r3d_bo2_mp_zm_110",
       "project": "R3D AC1D — Black Ops II",
-      "version": "1.76",
       "filename": "R3D_BO2_MP_ZM_110.prx",
-      "kind": "PRX · game 1.10",
+      "kind": "Combined MP + ZM PRX",
       "bytes": 306288,
       "url": "downloads/R3D_AC1D/V1.76/R3D_BO2_MP_ZM_110.prx",
       "status": "available",
-      "host": "github"
+      "host": "github",
+      "releaseVersion": "1.76",
+      "gameVersion": "1.10",
+      "mpVersion": "3.56B",
+      "zmVersion": "0.84B2",
+      "loaderVersion": "1.25B04.2",
+      "versionNote": "V1.76 build report; uploaded binaries not independently matched to report hashes."
     },
     {
       "id": "r3d_bo2_mp_zm_111",
       "project": "R3D AC1D — Black Ops II",
-      "version": "1.76",
       "filename": "R3D_BO2_MP_ZM_111.prx",
-      "kind": "PRX · game 1.11",
+      "kind": "Combined MP + ZM PRX",
       "bytes": 306288,
       "url": "downloads/R3D_AC1D/V1.76/R3D_BO2_MP_ZM_111.prx",
       "status": "available",
-      "host": "github"
+      "host": "github",
+      "releaseVersion": "1.76",
+      "gameVersion": "1.11",
+      "mpVersion": "3.56B",
+      "zmVersion": "0.84B2",
+      "loaderVersion": "1.25B04.2",
+      "versionNote": "V1.76 build report; uploaded binaries not independently matched to report hashes."
     },
     {
       "id": "r3d-v183",
       "project": "R3D AC1D",
-      "version": "1.83",
       "filename": "R3D_V183.pkg",
       "kind": "PS4 package",
       "bytes": 234618880,
       "url": "",
       "status": "pending",
-      "host": "dropbox"
+      "host": "dropbox",
+      "appVersion": "1.83",
+      "releaseVersion": "1.83",
+      "releaseNote": "Publisher verification console test; actual bundled menu versions not established by this report."
     },
     {
       "id": "r3d-v177",
       "project": "R3D AC1D",
-      "version": "1.77",
       "filename": "R3D177.pkg",
       "kind": "PS4 package",
       "bytes": 234553344,
       "url": "",
       "status": "pending",
-      "host": "dropbox"
+      "host": "dropbox",
+      "appVersion": "1.77",
+      "releaseVersion": "1.77",
+      "releaseNote": "Music and Website navigation correction; four menu files reported unchanged from V1.76."
+    }
+  ],
+  "history": [
+    {
+      "version": "1.83",
+      "title": "Publisher verification console test",
+      "summary": "Signed update metadata verification; package download and installation remained disabled. Physical console testing pending."
+    },
+    {
+      "version": "1.82",
+      "title": "Public version status",
+      "summary": "Improved installed-versus-public version messages. Menu files unchanged from V1.81."
+    },
+    {
+      "version": "1.81",
+      "title": "Direct-content connection test",
+      "summary": "Update-check connection and redirect diagnostics revised; menu files unchanged from V1.80."
+    },
+    {
+      "version": "1.80",
+      "title": "Dropbox redirect compatibility test",
+      "summary": "Update-check redirect handling revised; menu files unchanged from V1.79."
+    },
+    {
+      "version": "1.77",
+      "title": "Music and website navigation",
+      "summary": "Corrected a screen ID conflict and restored five audio tracks. Four PRXs reported unchanged from V1.76."
+    },
+    {
+      "version": "1.76",
+      "title": "BO1 Active Mods HUD console test",
+      "summary": "Loader 1.25B04.2. BO1 MP 0.85.2 / ZM 0.87; BO2 MP 3.56B / ZM 0.84B2. Physical console stability not verified."
+    },
+    {
+      "version": "1.75",
+      "title": "BO2 MP rollback console test",
+      "summary": "BO2 MP rolled back to 3.56B while ZM retained its prior build. Console stability not verified."
     }
   ]
 }

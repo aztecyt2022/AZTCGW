@@ -42,3 +42,10 @@ for p in files:
             assert u.scheme=='https' and u.hostname=='www.dropbox.com' and not u.username and not u.password and re.fullmatch(r'/(?:scl/fi|s)/[^/]+/[^/]+',u.path)
     else: assert not p['url']
 print('GitHub assets and Dropbox manifest validated.')
+
+for p in files:
+    assert p['releaseVersion'] and 'version' not in p
+    if p['filename'].endswith('.prx'):
+        assert all(p.get(k) for k in ('gameVersion','mpVersion','zmVersion','loaderVersion','versionNote'))
+    else: assert p['appVersion']==p['releaseVersion']
+print('Separate app, game and menu version labels validated.')
