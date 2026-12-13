@@ -1,5 +1,13 @@
 [
   {
+    "id": "website-v213-enhancement",
+    "source": "development",
+    "date": "2026-12-13T00:00:00Z",
+    "title": "Website V2.13 — Personalization update",
+    "summary": "Expanded local profiles, three new themes, saved blog updates, compact reading mode and an interactive R3D AC1D preview gallery. No real account credentials or access keys are collected.",
+    "url": "https://github.com/aztecyt2022/AZTCGW"
+  },
+  {
     "id": "website-v212-local-profile",
     "source": "development",
     "date": "2026-12-13T00:00:00Z",
