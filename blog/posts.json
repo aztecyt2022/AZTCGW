@@ -1,5 +1,13 @@
 [
   {
+    "id": "website-v300-editorial",
+    "source": "development",
+    "date": "2026-12-13T19:30:00Z",
+    "title": "Website V3.00 — Editorial redesign",
+    "summary": "Replaced the dashboard layout with an independent development publication, compact file listings, a journal-style feed and a simpler mobile experience.",
+    "url": "https://github.com/aztecyt2022/AZTCGW"
+  },
+  {
     "id": "website-v221-social-embeds",
     "source": "development",
     "date": "2026-12-13T18:00:00Z",
