@@ -1,18 +1,10 @@
 [
   {
-    "id": "website-v211-cloudflare",
+    "id": "website-v212-local-profile",
     "source": "development",
     "date": "2026-12-13T00:00:00Z",
-    "title": "Website V2.11 — Cloudflare member portal",
-    "summary": "Account-service source migrated to Cloudflare Workers and D1, with GitHub sign-in and private account-bound key management. Registration remains closed pending deployment and testing.",
-    "url": "https://github.com/aztecyt2022/AZTCGW"
-  },
-  {
-    "id": "website-v210-accounts",
-    "source": "development",
-    "date": "2026-12-13T00:00:00Z",
-    "title": "Website V2.10 — Member portal",
-    "summary": "New account dashboard and private application access-key management interface. Account registration will open after backend configuration and verification.",
+    "title": "Website V2.12 — Local profiles",
+    "summary": "Replaced the planned account service with an optional browser-local demo profile. No real authentication or application key generation is provided.",
     "url": "https://github.com/aztecyt2022/AZTCGW"
   },
   {
