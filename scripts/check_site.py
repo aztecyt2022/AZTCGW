@@ -61,3 +61,10 @@ for p in files:
     if p['id'] in ('r3d-v183','r3d-v177'):
         assert p['status']=='locked' and p['url']=='' and p.get('lockReason')
 print('Two R3D package downloads remain locked.')
+
+asset=Path('assets/v2/orbis-atlas.webp').read_bytes()
+assert asset[:4]==b'RIFF' and asset[8:12]==b'WEBP'
+assert len(asset)==12842
+assert 'id="settings"' in Path('index.html').read_text()
+assert len(re.findall(r'data-preset="[^"]+"',Path('index.html').read_text()))==8
+print('ORBIS icon asset and eight theme presets validated.')
