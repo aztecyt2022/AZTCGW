@@ -1,0 +1,109 @@
+/* Old browser fallback: literal colors, flex/block layout and static sprite coordinates. */
+.console-compat body{background:#211820;color:#f4f4f6;font-family:Arial,sans-serif;position:relative;display:block;min-height:100vh;overflow-x:hidden}.console-compat body:before{display:none}.console-compat #wave{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none}.console-compat header,.console-compat main,.console-compat footer{position:relative;z-index:1}.console-compat [hidden]{display:none!important}.console-compat .ribbon-header{display:flex;display:-webkit-flex;justify-content:space-between;padding:18px 24px;background:transparent}.console-compat .ribbon-main{display:block;width:94%;max-width:1280px;margin:0 auto;padding:24px 0}.console-compat .ribbon{display:flex;display:-webkit-flex;position:relative;overflow-x:auto;padding:12px 4px;min-height:0}.console-compat .tile{display:inline-block;width:110px;min-width:110px;flex:0 0 110px;margin-right:8px;padding:0;vertical-align:top;background:none;border:0;color:inherit}.console-compat .tile .icon{display:block;width:88px;height:88px;margin:auto;border:1px solid #77818d;border-radius:14px;background:#161b26;overflow:hidden}.console-compat .tile.active .icon{width:100px;height:100px;border:2px solid #ff7698;box-shadow:0 0 12px #ff7698}.console-compat .tile .meta{display:block;width:110px;opacity:1;color:inherit;text-align:center}.console-compat .orbis-icon{display:inline-block;width:34px;height:34px;background-image:url("orbis-atlas-compat.png");background-size:800% 400%;background-repeat:no-repeat;vertical-align:middle}.console-compat .tile .orbis-icon{width:100%;height:100%}.console-compat .ribbon-controls{display:flex;display:-webkit-flex;align-items:center;margin:8px 0}.console-compat #ribbon-position{flex:1;text-align:center;margin:0 10px}.console-compat button,.console-compat select,.console-compat input,.console-compat .button{color:inherit;background:#222a39;border:1px solid #8792a2;border-radius:8px;padding:9px 12px;min-height:36px}.console-compat button:disabled{opacity:.55}.console-compat .panel{display:block;background:#141923;background:rgba(15,20,31,.8);border:1px solid #697480;border-radius:14px;max-width:1050px;padding:20px;color:#f4f4f6;backdrop-filter:none;-webkit-backdrop-filter:none}.console-compat .panel .section{padding:0}.console-compat .panel h1{font-size:42px;line-height:1.1}.console-compat .panel h2{font-size:26px}.console-compat .panel p,.console-compat .fine,.console-compat .caption{color:#c4c8d4}.console-compat .accent,.console-compat .eyebrow{color:#ff9cb6}.console-compat .section-heading,.console-compat .feature,.console-compat .member-grid,.console-compat .file-row,.console-compat .posts .journal-entry{display:block}.console-compat .file-row,.console-compat .post,.console-compat .settings-block{border-bottom:1px solid #59616f;padding:14px 0}.console-compat .download-details div{display:inline-block;margin:7px 16px 7px 0}.console-compat .download-details dd{margin:0}.console-compat .file-action{display:block}.console-compat .file-action .fine{max-width:none}.console-compat .previews,.console-compat .orbis-theme-grid{display:block}.console-compat .preview{display:inline-block;width:30%;margin:1%;vertical-align:top}.console-compat .preview img,.console-compat .feature-img img{max-width:100%;height:auto}.console-compat .theme-card{display:inline-block;width:105px;margin:5px;vertical-align:top}.console-compat .theme-card .orbis-icon{display:block;width:64px;height:64px;margin:0 auto 7px}.console-compat .theme-card[aria-pressed=true]{border-color:#ff7698}.console-compat .member-card{padding:12px 0}.console-compat .profile-consent{display:block}.console-compat .profile-consent input{width:20px;height:20px}.console-compat .tag,.console-compat .download-state{border:1px solid #89929f;padding:3px 7px;color:inherit}.console-compat #preview-dialog{display:none}.console-compat .ribbon-footer{padding:18px 24px}.console-compat .key-hint{display:none}.console-compat[data-theme=light] body{color:#111827}.console-compat[data-theme=light] .panel{background:#f4f5f7;color:#111827}.console-compat[data-theme=light] .panel p{color:#374151}.console-compat[data-theme=light] .panel button,.console-compat[data-theme=light] .panel input,.console-compat[data-theme=light] .panel select,.console-compat[data-theme=light] .panel .button{background:#e5e7eb;color:#111827}
+.console-compat .orbis-home{background-position:0% 0%}
+.console-compat .orbis-apps{background-position:14.285714285714286% 0%}
+.console-compat .orbis-download{background-position:28.571428571428573% 0%}
+.console-compat .orbis-journal{background-position:42.857142857142854% 0%}
+.console-compat .orbis-user{background-position:57.142857142857146% 0%}
+.console-compat .orbis-settings{background-position:71.42857142857143% 0%}
+.console-compat .orbis-github{background-position:85.71428571428571% 0%}
+.console-compat .orbis-youtube{background-position:100% 0%}
+.console-compat .orbis-facebook{background-position:0% 33.333333333333336%}
+.console-compat .orbis-dropbox{background-position:14.285714285714286% 33.333333333333336%}
+.console-compat .orbis-prx{background-position:28.571428571428573% 33.333333333333336%}
+.console-compat .orbis-pkg{background-position:42.857142857142854% 33.333333333333336%}
+.console-compat .orbis-lock{background-position:57.142857142857146% 33.333333333333336%}
+.console-compat .orbis-history{background-position:71.42857142857143% 33.333333333333336%}
+.console-compat .orbis-favorites{background-position:85.71428571428571% 33.333333333333336%}
+.console-compat .orbis-search{background-position:100% 33.333333333333336%}
+.console-compat .orbis-themes{background-position:0% 66.66666666666667%}
+.console-compat .orbis-brightness{background-position:14.285714285714286% 66.66666666666667%}
+.console-compat .orbis-audio{background-position:28.571428571428573% 66.66666666666667%}
+.console-compat .orbis-delete{background-position:42.857142857142854% 66.66666666666667%}
+.console-compat .orbis-error{background-position:57.142857142857146% 66.66666666666667%}
+.console-compat .orbis-ok{background-position:71.42857142857143% 66.66666666666667%}
+.console-compat .orbis-play{background-position:85.71428571428571% 66.66666666666667%}
+.console-compat .orbis-pause{background-position:100% 66.66666666666667%}
+.console-compat .orbis-red{background-position:0% 100%}
+.console-compat .orbis-blue{background-position:14.285714285714286% 100%}
+.console-compat .orbis-green{background-position:28.571428571428573% 100%}
+.console-compat .orbis-purple{background-position:42.857142857142854% 100%}
+.console-compat .orbis-gold{background-position:57.142857142857146% 100%}
+.console-compat .orbis-ice{background-position:71.42857142857143% 100%}
+.console-compat .orbis-midnight{background-position:85.71428571428571% 100%}
+.console-compat .orbis-light{background-position:100% 100%}
+/* Console background is static: no canvas rendering or animation. */
+.console-compat #wave{display:none!important}
+
+/* V4.24: center artwork inside existing PS4 tile boxes. */
+.console-compat .ribbon .tile{box-sizing:border-box;-webkit-box-sizing:border-box;-webkit-appearance:none;appearance:none;padding:0;border:0;border-radius:0;background:transparent;line-height:normal;text-align:center;overflow:visible}
+.console-compat .ribbon .tile .icon,.console-compat .ribbon .tile.active .icon{position:relative;display:block;box-sizing:border-box;-webkit-box-sizing:border-box;padding:0;margin:0 auto;line-height:0;overflow:hidden;transition:none;-webkit-transition:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.console-compat .ribbon .tile .icon{width:88px;height:88px;border:1px solid #77818d}
+.console-compat .ribbon .tile.active .icon{width:100px;height:100px;border:2px solid #ff7698}
+.console-compat .ribbon .tile .icon .orbis-icon{position:absolute;display:block;box-sizing:content-box;-webkit-box-sizing:content-box;width:80px;height:80px;left:50%;top:50%;right:auto;bottom:auto;margin:-40px 0 0 -40px;padding:0;border:0;border-radius:0;background-image:url("orbis-atlas-compat.png");background-size:640px 320px;-webkit-background-size:640px 320px;background-repeat:no-repeat;background-origin:content-box;background-clip:content-box;line-height:0;overflow:hidden;transform:none;-webkit-transform:none}
+.console-compat .ribbon .tile.active .icon .orbis-icon{width:92px;height:92px;margin:-46px 0 0 -46px;background-size:736px 368px;-webkit-background-size:736px 368px}
+.console-compat .ribbon .tile .meta{margin:8px auto 0;text-align:center}
+.console-compat .ribbon .tile .icon .orbis-home{background-position:0px 0px}
+.console-compat .ribbon .tile.active .icon .orbis-home{background-position:0px 0px}
+.console-compat .ribbon .tile .icon .orbis-apps{background-position:-80px 0px}
+.console-compat .ribbon .tile.active .icon .orbis-apps{background-position:-92px 0px}
+.console-compat .ribbon .tile .icon .orbis-download{background-position:-160px 0px}
+.console-compat .ribbon .tile.active .icon .orbis-download{background-position:-184px 0px}
+.console-compat .ribbon .tile .icon .orbis-journal{background-position:-240px 0px}
+.console-compat .ribbon .tile.active .icon .orbis-journal{background-position:-276px 0px}
+.console-compat .ribbon .tile .icon .orbis-user{background-position:-320px 0px}
+.console-compat .ribbon .tile.active .icon .orbis-user{background-position:-368px 0px}
+.console-compat .ribbon .tile .icon .orbis-settings{background-position:-400px 0px}
+.console-compat .ribbon .tile.active .icon .orbis-settings{background-position:-460px 0px}
+.console-compat .ribbon .tile .icon .orbis-github{background-position:-480px 0px}
+.console-compat .ribbon .tile.active .icon .orbis-github{background-position:-552px 0px}
+.console-compat .ribbon .tile .icon .orbis-youtube{background-position:-560px 0px}
+.console-compat .ribbon .tile.active .icon .orbis-youtube{background-position:-644px 0px}
+.console-compat .ribbon .tile .icon .orbis-facebook{background-position:0px -80px}
+.console-compat .ribbon .tile.active .icon .orbis-facebook{background-position:0px -92px}
+.console-compat .ribbon .tile .icon .orbis-dropbox{background-position:-80px -80px}
+.console-compat .ribbon .tile.active .icon .orbis-dropbox{background-position:-92px -92px}
+.console-compat .ribbon .tile .icon .orbis-prx{background-position:-160px -80px}
+.console-compat .ribbon .tile.active .icon .orbis-prx{background-position:-184px -92px}
+.console-compat .ribbon .tile .icon .orbis-pkg{background-position:-240px -80px}
+.console-compat .ribbon .tile.active .icon .orbis-pkg{background-position:-276px -92px}
+.console-compat .ribbon .tile .icon .orbis-lock{background-position:-320px -80px}
+.console-compat .ribbon .tile.active .icon .orbis-lock{background-position:-368px -92px}
+.console-compat .ribbon .tile .icon .orbis-history{background-position:-400px -80px}
+.console-compat .ribbon .tile.active .icon .orbis-history{background-position:-460px -92px}
+.console-compat .ribbon .tile .icon .orbis-favorites{background-position:-480px -80px}
+.console-compat .ribbon .tile.active .icon .orbis-favorites{background-position:-552px -92px}
+.console-compat .ribbon .tile .icon .orbis-search{background-position:-560px -80px}
+.console-compat .ribbon .tile.active .icon .orbis-search{background-position:-644px -92px}
+.console-compat .ribbon .tile .icon .orbis-themes{background-position:0px -160px}
+.console-compat .ribbon .tile.active .icon .orbis-themes{background-position:0px -184px}
+.console-compat .ribbon .tile .icon .orbis-brightness{background-position:-80px -160px}
+.console-compat .ribbon .tile.active .icon .orbis-brightness{background-position:-92px -184px}
+.console-compat .ribbon .tile .icon .orbis-audio{background-position:-160px -160px}
+.console-compat .ribbon .tile.active .icon .orbis-audio{background-position:-184px -184px}
+.console-compat .ribbon .tile .icon .orbis-delete{background-position:-240px -160px}
+.console-compat .ribbon .tile.active .icon .orbis-delete{background-position:-276px -184px}
+.console-compat .ribbon .tile .icon .orbis-error{background-position:-320px -160px}
+.console-compat .ribbon .tile.active .icon .orbis-error{background-position:-368px -184px}
+.console-compat .ribbon .tile .icon .orbis-ok{background-position:-400px -160px}
+.console-compat .ribbon .tile.active .icon .orbis-ok{background-position:-460px -184px}
+.console-compat .ribbon .tile .icon .orbis-play{background-position:-480px -160px}
+.console-compat .ribbon .tile.active .icon .orbis-play{background-position:-552px -184px}
+.console-compat .ribbon .tile .icon .orbis-pause{background-position:-560px -160px}
+.console-compat .ribbon .tile.active .icon .orbis-pause{background-position:-644px -184px}
+.console-compat .ribbon .tile .icon .orbis-red{background-position:0px -240px}
+.console-compat .ribbon .tile.active .icon .orbis-red{background-position:0px -276px}
+.console-compat .ribbon .tile .icon .orbis-blue{background-position:-80px -240px}
+.console-compat .ribbon .tile.active .icon .orbis-blue{background-position:-92px -276px}
+.console-compat .ribbon .tile .icon .orbis-green{background-position:-160px -240px}
+.console-compat .ribbon .tile.active .icon .orbis-green{background-position:-184px -276px}
+.console-compat .ribbon .tile .icon .orbis-purple{background-position:-240px -240px}
+.console-compat .ribbon .tile.active .icon .orbis-purple{background-position:-276px -276px}
+.console-compat .ribbon .tile .icon .orbis-gold{background-position:-320px -240px}
+.console-compat .ribbon .tile.active .icon .orbis-gold{background-position:-368px -276px}
+.console-compat .ribbon .tile .icon .orbis-ice{background-position:-400px -240px}
+.console-compat .ribbon .tile.active .icon .orbis-ice{background-position:-460px -276px}
+.console-compat .ribbon .tile .icon .orbis-midnight{background-position:-480px -240px}
+.console-compat .ribbon .tile.active .icon .orbis-midnight{background-position:-552px -276px}
+.console-compat .ribbon .tile .icon .orbis-light{background-position:-560px -240px}
+.console-compat .ribbon .tile.active .icon .orbis-light{background-position:-644px -276px}
