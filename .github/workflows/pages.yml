@@ -6,6 +6,7 @@ on:
       - 'index.html'
       - 'catalog.json'
       - 'scripts/build_catalog.py'
+      - 'scripts/build_console_previews.py'
       - '.nojekyll'
       - 'assets/**'
       - 'downloads/**'
@@ -31,8 +32,8 @@ jobs:
           node-version: '22'
       - name: Validate and stage site
         run: |
-          node --check assets/v2/boot-422.js
-          node --check assets/v2/console-422.js
+          node --check assets/v2/boot-423.js
+          node --check assets/v2/console-423.js
           node --check assets/v2/site.js
           node --check assets/v2/ribbon.js
           node --check assets/v2/downloads.js
@@ -49,6 +50,7 @@ jobs:
           cp downloads/R3D_AC1D/V1.76/*.prx _site/downloads/R3D_AC1D/V1.76/
           python3 -c "import json,pathlib; files=json.loads(pathlib.Path('assets/v2/downloads.json').read_text())['files']; assert all((pathlib.Path('_site') / p['url']).stat().st_size == p['bytes'] for p in files if p['host']=='github' and p['status']=='available')"
           cp -r assets/r3d/app-previews _site/assets/r3d/
+          python3 scripts/build_console_previews.py _site/assets/r3d/app-previews
           python3 scripts/build_blog.py _site/assets/v2/feed.json
           python3 -m json.tool _site/assets/v2/feed.json > /dev/null
           python3 scripts/build_catalog.py _site/catalog.json _site/assets/v2/feed.json

@@ -72,6 +72,13 @@ assert 'id="settings"' in Path('index.html').read_text()
 assert len(re.findall(r'data-preset="[^"]+"',Path('index.html').read_text()))==8
 print('ORBIS icon asset and eight theme presets validated.')
 
-for id in re.findall(r"\$\('([^']+)'\)",Path('assets/v2/console-422.js').read_text()):
+for id in re.findall(r"\$\('([^']+)'\)",Path('assets/v2/console-423.js').read_text()):
     assert id in s.ids, ('console',id)
 print('Console compatibility script identifiers validated.')
+
+html=Path('index.html').read_text()
+for image in re.findall(r'data-src="([^"]+)"',html):
+    assert Path(image).is_file(),image
+assert len(re.findall(r'data-src="assets/r3d/app-previews/[^"]+"',html))==4
+assert not re.search(r'<img[^>]+\ssrc="assets/r3d/app-previews/',html)
+print('Preview images deferred until showcase navigation.')
