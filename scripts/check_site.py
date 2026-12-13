@@ -30,7 +30,7 @@ from urllib.parse import urlsplit
 files=json.loads(Path('assets/v2/downloads.json').read_text())['files']
 assert len({p['id'] for p in files})==len(files)
 for p in files:
-    assert p['status'] in ('available','pending')
+    assert p['status'] in ('available','pending','locked')
     assert p['host'] in ('github','dropbox')
     if p['status']=='available':
         if p['host']=='github':
@@ -56,3 +56,8 @@ assert len(cat['previews'])==3
 assert all(Path(p['img']).is_file() for p in cat['previews'])
 assert cat['posts']==posts
 print('Ribbon catalogue and preview metadata validated.')
+
+for p in files:
+    if p['id'] in ('r3d-v183','r3d-v177'):
+        assert p['status']=='locked' and p['url']=='' and p.get('lockReason')
+print('Two R3D package downloads remain locked.')

@@ -71,11 +71,12 @@
       "kind": "PS4 package",
       "bytes": 234618880,
       "url": "",
-      "status": "pending",
+      "status": "locked",
       "host": "dropbox",
       "appVersion": "1.83",
       "releaseVersion": "1.83",
-      "releaseNote": "Publisher verification console test; actual bundled menu versions not established by this report."
+      "releaseNote": "Publisher verification test build. Added signed update-metadata verification; automatic package download and installation remain disabled. Console runtime and real publisher signature testing are pending. Bundled PRX and audio assets were unchanged from the preceding build.",
+      "lockReason": "Not released for public download."
     },
     {
       "id": "r3d-v177",
@@ -84,11 +85,12 @@
       "kind": "PS4 package",
       "bytes": 234553344,
       "url": "",
-      "status": "pending",
+      "status": "locked",
       "host": "dropbox",
       "appVersion": "1.77",
       "releaseVersion": "1.77",
-      "releaseNote": "Music and Website navigation correction; four menu files reported unchanged from V1.76."
+      "releaseNote": "Music and website navigation update. Fixed a conflicting screen ID and restored five audio tracks. All four V1.76 PRXs remained unchanged. Public package distribution is not enabled.",
+      "lockReason": "Not released for public download."
     }
   ],
   "history": [
