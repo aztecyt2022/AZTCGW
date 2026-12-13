@@ -71,3 +71,7 @@ assert int.from_bytes(asset[28:30],'little') & 0x3fff == 384
 assert 'id="settings"' in Path('index.html').read_text()
 assert len(re.findall(r'data-preset="[^"]+"',Path('index.html').read_text()))==8
 print('ORBIS icon asset and eight theme presets validated.')
+
+for id in re.findall(r"\$\('([^']+)'\)",Path('assets/v2/console-420.js').read_text()):
+    assert id in s.ids, ('console',id)
+print('Console compatibility script identifiers validated.')

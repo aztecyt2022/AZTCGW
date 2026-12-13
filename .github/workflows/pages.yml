@@ -31,6 +31,8 @@ jobs:
           node-version: '22'
       - name: Validate and stage site
         run: |
+          node --check assets/v2/boot-420.js
+          node --check assets/v2/console-420.js
           node --check assets/v2/site.js
           node --check assets/v2/ribbon.js
           node --check assets/v2/downloads.js
@@ -41,6 +43,8 @@ jobs:
           cp index.html .nojekyll _site/
           cp assets/logo.svg _site/assets/
           cp -r assets/v2 assets/account _site/assets/
+          python3 -m pip install --disable-pip-version-check Pillow==11.3.0
+          python3 -c "from PIL import Image; Image.open('assets/v2/orbis-atlas-hd.webp').convert('RGB').save('_site/assets/v2/orbis-atlas-compat.png',optimize=True)"
           mkdir -p _site/downloads/R3D_AC1D/V1.76
           cp downloads/R3D_AC1D/V1.76/*.prx _site/downloads/R3D_AC1D/V1.76/
           python3 -c "import json,pathlib; files=json.loads(pathlib.Path('assets/v2/downloads.json').read_text())['files']; assert all((pathlib.Path('_site') / p['url']).stat().st_size == p['bytes'] for p in files if p['host']=='github' and p['status']=='available')"
