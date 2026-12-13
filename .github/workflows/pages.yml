@@ -7,6 +7,7 @@ on:
       - 'catalog.json'
       - 'scripts/build_catalog.py'
       - 'scripts/build_console_previews.py'
+      - 'scripts/test_browser_mode.js'
       - '.nojekyll'
       - 'assets/**'
       - 'downloads/**'
@@ -32,7 +33,8 @@ jobs:
           node-version: '22'
       - name: Validate and stage site
         run: |
-          node --check assets/v2/boot-428.js
+          node --check assets/v2/boot-429.js
+          node scripts/test_browser_mode.js
           node --check assets/v2/console-428.js
           node --check assets/v2/site.js
           node --check assets/v2/ribbon.js
