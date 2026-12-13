@@ -1,5 +1,13 @@
 [
   {
+    "id": "website-v310-cache-profile",
+    "source": "development",
+    "date": "2026-12-13T20:00:00Z",
+    "title": "Website V3.10 — Browser cache profiles",
+    "summary": "Introduced generated aliases, required local-storage acknowledgement, persistent browser-local profiles and clearer data deletion controls. No personal information or credentials requested.",
+    "url": "https://github.com/aztecyt2022/AZTCGW"
+  },
+  {
     "id": "website-v300-editorial",
     "source": "development",
     "date": "2026-12-13T19:30:00Z",
