@@ -1,5 +1,13 @@
 [
   {
+    "id": "website-v210-accounts",
+    "source": "development",
+    "date": "2026-12-13T00:00:00Z",
+    "title": "Website V2.10 — Member portal",
+    "summary": "New account dashboard and private application access-key management interface. Account registration will open after backend configuration and verification.",
+    "url": "https://github.com/aztecyt2022/AZTCGW"
+  },
+  {
     "id": "website-v2",
     "source": "development",
     "date": "2026-12-12T00:00:00Z",

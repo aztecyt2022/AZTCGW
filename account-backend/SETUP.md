@@ -1,0 +1,11 @@
+# V2.10 account service
+
+The public site remains on GitHub Pages. This release implements a private account dashboard and backend SQL, but the service starts disabled. Create a dedicated Supabase project and run schema.sql in its SQL Editor. Verify pgcrypto is in the extensions schema. Enable Email authentication and confirmation. Set the site URL to https://aztecyt2022.github.io/AZTCGW/. Configure the Magic Link email template to contain {{ .Token }} for one-time email code sign-in. Configure production SMTP, OTP expiry, rate limits and abuse monitoring before opening registration.
+
+In assets/account/config.js set the HTTPS Supabase project URL and the sb_publishable_ key only. Never use a secret/service_role key. Commit changes to deploy. The UI keeps access tokens in memory, expires sessions after at most one hour, and requires sign-in again after reload. No browser database stores key secrets.
+
+## Acceptance tests before activation
+Use a disposable project and two verified test accounts. Confirm anonymous calls are denied, both can create profiles, each gets a different key, duplicate issuance (including concurrent calls) fails, status never returns a secret/hash, account B cannot validate account A's key even if B knows it, revoke rejects the old key, replacement works, profile updates cannot change identity, and direct table access fails for anonymous/authenticated roles. Confirm sign-out and expiry clear secrets and email delivery works. Do not launch registration before these tests pass.
+
+## Scope
+Key.txt contains a high-entropy access token, key ID, and immutable account ID. It is not a cryptographic private signing key and is not a giveaway receipt. The backend stores only a SHA-256 hash. One active key per verified account. Ownership uses the server-verified auth.uid(), not an ID supplied by the client. A copied text file cannot itself prove ownership; verification requires an authenticated session belonging to the same account. This does not enforce one account per person or one device per key. The existing PS4 application has not been modified and must not be represented as accepting these credentials. No access to private conversations, PSN accounts, or game services is provided. Keep user records out of Dropbox and GitHub.

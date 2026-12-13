@@ -21,11 +21,13 @@ jobs:
       - name: Validate and stage site
         run: |
           node --check assets/v2/site.js
+          node --check assets/account/account.js
+          node --check assets/account/config.js
           python3 -m py_compile scripts/build_blog.py
           mkdir -p _site/assets/r3d
           cp index.html .nojekyll _site/
           cp assets/logo.svg _site/assets/
-          cp -r assets/v2 _site/assets/
+          cp -r assets/v2 assets/account _site/assets/
           cp -r assets/r3d/app-previews _site/assets/r3d/
           python3 scripts/build_blog.py _site/assets/v2/feed.json
           python3 -m json.tool _site/assets/v2/feed.json > /dev/null
