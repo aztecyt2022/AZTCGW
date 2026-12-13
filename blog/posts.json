@@ -1,5 +1,13 @@
 [
   {
+    "id": "website-v221-social-embeds",
+    "source": "development",
+    "date": "2026-12-13T18:00:00Z",
+    "title": "Website V2.21 — Social post embeds",
+    "summary": "Added click-to-load video and supported Facebook post players, public GitHub commit cards and official channel shortcuts when individual posts are not available.",
+    "url": "https://github.com/aztecyt2022/AZTCGW"
+  },
+  {
     "id": "website-v2201-download-history",
     "source": "development",
     "date": "2026-12-13T17:00:00Z",

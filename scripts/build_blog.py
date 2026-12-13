@@ -44,13 +44,15 @@ def approved():
     items = json.loads((ROOT / "blog/posts.json").read_text())
     result = []
     for p in items:
-        if p.get("source") not in ("development", "facebook"):
-            raise ValueError("Manual posts must be development or facebook")
+        if p.get("source") not in ("development", "facebook", "youtube"):
+            raise ValueError("Manual posts must be development, facebook or youtube")
         url = p.get("url", "")
         if url:
             safe_url(url, {"github.com", "www.youtube.com", "www.facebook.com"})
         if p["source"] == "facebook" and not url.startswith(CONFIG["facebook_group"].rstrip("/") + "/"):
             raise ValueError("Facebook posts must link to the configured group")
+        if p["source"] == "youtube" and not re.fullmatch(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}", url):
+            raise ValueError("Manual YouTube posts require a public video URL")
         result.append(post(p["id"],p["source"],p["date"],p["title"],p.get("summary",""),url))
     return result
 
@@ -72,6 +74,29 @@ def releases(repo):
             continue
         label = "Pre-release" if r.get("prerelease") else "Public release"
         result.append(post("gh-"+str(r["id"]), "github", r["published_at"], repo.split("/")[1]+" · "+(r.get("name") or tag), label+". View the original release for details.", url))
+    return result
+
+def website_changes():
+    repo = "aztecyt2022/AZTCGW"
+    items = json.loads(fetch("https://api.github.com/repos/" + repo + "/commits?sha=main&per_page=20"))
+    if not isinstance(items, list):
+        raise ValueError("Invalid commit list")
+    result = []
+    for item in items:
+        sha = item.get("sha", "")
+        if not re.fullmatch(r"[0-9a-f]{40}", sha):
+            continue
+        url = safe_url(item["html_url"], {"github.com"})
+        if url != "https://github.com/" + repo + "/commit/" + sha:
+            continue
+        commit = item.get("commit", {})
+        title = str(commit.get("message", "")).split("\n", 1)[0].strip()
+        date = commit.get("committer", {}).get("date")
+        if not title or not date:
+            continue
+        if not re.match(r"^(?:V\d+\.\d+(?:\.\d+)?:|Update homepage slogan|Refresh Dropbox package catalogue)", title):
+            continue
+        result.append(post("gh-commit-"+sha, "github", date, "Website · "+title, "Public website development commit. View the original change on GitHub.", url))
     return result
 
 def youtube():
@@ -102,7 +127,7 @@ def youtube():
 
 def main():
     result = approved()
-    status = {"development":"Published notes", "facebook":"Approved posts only"}
+    status = {"development":"Published notes", "facebook":f"{sum(p['source']=='facebook' for p in result)} approved group posts"}
     good = 0
     for repo in CONFIG["github_repositories"]:
         try:
@@ -110,13 +135,21 @@ def main():
             good += 1
         except Exception as e:
             print("GitHub source unavailable:", repo, type(e).__name__, file=sys.stderr)
-    status["github"] = f"{good}/{len(CONFIG['github_repositories'])} repositories checked"
     try:
-        result.extend(youtube())
-        status["youtube"] = "Synced"
+        result.extend(website_changes())
+        commits_ok = True
+    except Exception as e:
+        print("Website commit feed unavailable:", type(e).__name__, file=sys.stderr)
+        commits_ok = False
+    github_count = sum(p["source"] == "github" for p in result)
+    status["github"] = f"{github_count} entries; {good}/{len(CONFIG['github_repositories'])} release sources checked; website changes {'checked' if commits_ok else 'unavailable'}"
+    try:
+        videos = youtube()
+        result.extend(videos)
+        status["youtube"] = f"{len(videos)} channel uploads retrieved"
     except Exception as e:
         print("YouTube source unavailable:", type(e).__name__, file=sys.stderr)
-        status["youtube"] = "Unavailable; visit channel"
+        status["youtube"] = "Automatic imports unavailable; approved videos can still be embedded"
     unique = {p["id"]:p for p in result}
     output = {"generated_at":dt.datetime.now(dt.timezone.utc).isoformat().replace("+00:00","Z"), "sources":status,"posts":sorted(unique.values(),key=lambda p:p["date"],reverse=True)}
     target = Path(sys.argv[1]) if len(sys.argv)>1 else ROOT / "assets/v2/feed.json"
