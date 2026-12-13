@@ -1,5 +1,13 @@
 [
   {
+    "id": "website-v215-github-files",
+    "source": "development",
+    "date": "2026-12-13T00:00:00Z",
+    "title": "Website V2.15 — GitHub downloads",
+    "summary": "Added four user-uploaded R3D AC1D V1.76 project files to the public download catalogue. Larger packages remain pending Dropbox links.",
+    "url": "https://github.com/aztecyt2022/AZTCGW"
+  },
+  {
     "id": "website-v214-dropbox",
     "source": "development",
     "date": "2026-12-13T00:00:00Z",

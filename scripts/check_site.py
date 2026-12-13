@@ -31,8 +31,14 @@ files=json.loads(Path('assets/v2/downloads.json').read_text())['files']
 assert len({p['id'] for p in files})==len(files)
 for p in files:
     assert p['status'] in ('available','pending')
+    assert p['host'] in ('github','dropbox')
     if p['status']=='available':
-        u=urlsplit(p['url'])
-        assert u.scheme=='https' and u.hostname=='www.dropbox.com' and not u.username and not u.password and re.fullmatch(r'/(?:scl/fi|s)/[^/]+/[^/]+',u.path)
+        if p['host']=='github':
+            assert re.fullmatch(r'downloads/R3D_AC1D/V1\.76/R3D_BO[12]_MP_ZM_\d{3}\.prx',p['url'])
+            file=Path(p['url'])
+            assert file.is_file() and file.name==p['filename'] and file.stat().st_size==p['bytes']
+        else:
+            u=urlsplit(p['url'])
+            assert u.scheme=='https' and u.hostname=='www.dropbox.com' and not u.username and not u.password and re.fullmatch(r'/(?:scl/fi|s)/[^/]+/[^/]+',u.path)
     else: assert not p['url']
-print('Dropbox-only manifest validated.')
+print('GitHub assets and Dropbox manifest validated.')

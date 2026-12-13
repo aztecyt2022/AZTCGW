@@ -1,6 +1,50 @@
 {
   "files": [
     {
+      "id": "r3d_bo1_mp_zm_108",
+      "project": "R3D AC1D — Black Ops I",
+      "version": "1.76",
+      "filename": "R3D_BO1_MP_ZM_108.prx",
+      "kind": "PRX · game 1.08",
+      "bytes": 398960,
+      "url": "downloads/R3D_AC1D/V1.76/R3D_BO1_MP_ZM_108.prx",
+      "status": "available",
+      "host": "github"
+    },
+    {
+      "id": "r3d_bo1_mp_zm_109",
+      "project": "R3D AC1D — Black Ops I",
+      "version": "1.76",
+      "filename": "R3D_BO1_MP_ZM_109.prx",
+      "kind": "PRX · game 1.09",
+      "bytes": 398960,
+      "url": "downloads/R3D_AC1D/V1.76/R3D_BO1_MP_ZM_109.prx",
+      "status": "available",
+      "host": "github"
+    },
+    {
+      "id": "r3d_bo2_mp_zm_110",
+      "project": "R3D AC1D — Black Ops II",
+      "version": "1.76",
+      "filename": "R3D_BO2_MP_ZM_110.prx",
+      "kind": "PRX · game 1.10",
+      "bytes": 306288,
+      "url": "downloads/R3D_AC1D/V1.76/R3D_BO2_MP_ZM_110.prx",
+      "status": "available",
+      "host": "github"
+    },
+    {
+      "id": "r3d_bo2_mp_zm_111",
+      "project": "R3D AC1D — Black Ops II",
+      "version": "1.76",
+      "filename": "R3D_BO2_MP_ZM_111.prx",
+      "kind": "PRX · game 1.11",
+      "bytes": 306288,
+      "url": "downloads/R3D_AC1D/V1.76/R3D_BO2_MP_ZM_111.prx",
+      "status": "available",
+      "host": "github"
+    },
+    {
       "id": "r3d-v183",
       "project": "R3D AC1D",
       "version": "1.83",
@@ -8,7 +52,8 @@
       "kind": "PS4 package",
       "bytes": 234618880,
       "url": "",
-      "status": "pending"
+      "status": "pending",
+      "host": "dropbox"
     },
     {
       "id": "r3d-v177",
@@ -18,7 +63,8 @@
       "kind": "PS4 package",
       "bytes": 234553344,
       "url": "",
-      "status": "pending"
+      "status": "pending",
+      "host": "dropbox"
     }
   ]
 }
