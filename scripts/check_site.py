@@ -75,7 +75,7 @@ assert 'id="settings"' in Path('index.html').read_text()
 assert len(re.findall(r'data-preset="[^"]+"',Path('index.html').read_text()))==8
 print('ORBIS icon asset and eight theme presets validated.')
 
-for id in re.findall(r"\$\('([^']+)'\)",Path('assets/v2/console-450.js').read_text()):
+for id in re.findall(r"\$\('([^']+)'\)",Path('assets/v2/console-451.js').read_text()):
     assert id in s.ids, ('console',id)
 print('Console compatibility script identifiers validated.')
 
@@ -86,7 +86,7 @@ assert len(re.findall(r'data-src="assets/r3d/app-previews/[^"]+"',html))==4
 assert not re.search(r'<img[^>]+\ssrc="assets/r3d/app-previews/',html)
 print('Preview images deferred until showcase navigation.')
 
-console=Path('assets/v2/console-450.js').read_text()
+console=Path('assets/v2/console-451.js').read_text()
 assert "canvas.getContext" not in console
 assert "function shade(hex,percent)" in console
 assert "D.body.style.backgroundColor=a" in console
@@ -113,7 +113,7 @@ for source in [Path('assets/account/account.js').read_text(),console]:
     assert 'localStorage.clear()' not in source
 print('Editorial articles and scoped cache reset validated.')
 
-for p in ['index.html','blog/posts.json','blog/sources.json','catalog.json','assets/v2/feed.json','assets/v2/site.js','assets/v2/ribbon.js','assets/v2/console-450.js','scripts/build_blog.py']:
+for p in ['index.html','blog/posts.json','blog/sources.json','catalog.json','assets/v2/feed.json','assets/v2/site.js','assets/v2/ribbon.js','assets/v2/console-451.js','scripts/build_blog.py']:
     assert 'facebook' not in Path(p).read_text().lower(), p
 print('Disconnected social-source links and feed records removed.')
 
@@ -126,3 +126,8 @@ for js in [Path('assets/v2/ribbon.js').read_text(),console]:
     assert 'data-text-size' in js and 'data-panel-density' in js
 assert "$('wave-speed').disabled=true" in console
 print('Hub sections, download filters, public release checksum and appearance settings validated.')
+
+assert 'support-known-bugs' in s.ids
+assert "title:'Known Bugs'" in Path('assets/v2/ribbon.js').read_text()
+assert "['Known Bugs','error','support-known-bugs']" in console
+print('Known Bugs panel and both browser navigation entries validated.')
