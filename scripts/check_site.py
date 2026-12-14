@@ -59,7 +59,6 @@ assert all(Path(p['img']).is_file() for p in cat['previews'])
 assert cat['posts']==posts
 print('Ribbon catalogue and preview metadata validated.')
 
-for p in files:
 assert not any(p['id'] in ('r3d-v183','r3d-v177') for p in files)
 k1t=next(p for p in files if p['id']=='r3d-k1t-v21')
 assert k1t['status']=='locked' and k1t['url']=='' and k1t['lockReason']
@@ -76,7 +75,7 @@ assert 'id="settings"' in Path('index.html').read_text()
 assert len(re.findall(r'data-preset="[^"]+"',Path('index.html').read_text()))==8
 print('ORBIS icon asset and eight theme presets validated.')
 
-for id in re.findall(r"\$\('([^']+)'\)",Path('assets/v2/console-435.js').read_text()):
+for id in re.findall(r"\$\('([^']+)'\)",Path('assets/v2/console-436.js').read_text()):
     assert id in s.ids, ('console',id)
 print('Console compatibility script identifiers validated.')
 
@@ -87,7 +86,7 @@ assert len(re.findall(r'data-src="assets/r3d/app-previews/[^"]+"',html))==4
 assert not re.search(r'<img[^>]+\ssrc="assets/r3d/app-previews/',html)
 print('Preview images deferred until showcase navigation.')
 
-console=Path('assets/v2/console-435.js').read_text()
+console=Path('assets/v2/console-436.js').read_text()
 assert "canvas.getContext" not in console
 assert "function shade(hex,percent)" in console
 assert "D.body.style.backgroundColor=a" in console
@@ -99,3 +98,8 @@ assert "title:'R3D AC1D',sub:'Loader UI'" not in Path('assets/v2/ribbon.js').rea
 assert "views=['home','downloads','blog','account','settings']" in console
 assert "['R3D AC1D','apps','r3d']" not in console
 print('Five-tab navigation and synchronized release history validated.')
+
+assert 'id="download-files-view"' in html and 'id="download-history-view" hidden' in html
+assert '#downloads-history' in console and '#downloads-history' in Path('assets/v2/ribbon.js').read_text()
+assert set(p['project'] for p in cat['history'])==set(["R3D ORB1S OS+","R3D K1T / R3D AC1D","R3D AC1D — Black Ops I","R3D AC1D — Black Ops II"])
+print('Separate history view and project changelog groups validated.')

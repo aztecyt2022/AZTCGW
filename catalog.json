@@ -96,62 +96,92 @@
     {
       "version": "2.1",
       "title": "R3D K1T — Current private package",
-      "summary": "Formerly R3D AC1D. V2.1 package present in private project archive; public download remains locked. Detailed version-specific changes not independently verified."
+      "summary": "Formerly R3D AC1D. V2.1 package present in private project archive; public download remains locked. Detailed version-specific changes not independently verified.",
+      "project": "R3D K1T / R3D AC1D"
     },
     {
       "version": "0.32",
       "title": "R3D ORB1S OS+ — Storage cleanup",
-      "summary": "Public release: disabled persistent diagnostics and exit traces; retained live notices, existing user features and title ID. Console runtime not independently verified."
+      "summary": "Public release: disabled persistent diagnostics and exit traces; retained live notices, existing user features and title ID. Console runtime not independently verified.",
+      "project": "R3D ORB1S OS+"
     },
     {
       "version": "0.31",
       "title": "R3D ORB1S OS+ — Rebrand",
-      "summary": "Renamed ORBIZ OSM, updated app branding, retained five tabs, categorized websites, music and themes. Library and native Discord integration remain removed."
+      "summary": "Renamed ORBIZ OSM, updated app branding, retained five tabs, categorized websites, music and themes. Library and native Discord integration remain removed.",
+      "project": "R3D ORB1S OS+"
     },
     {
       "version": "1.83",
       "title": "R3D AC1D — Publisher verification console test",
-      "summary": "Signed update metadata verification; package download and installation remained disabled. Physical console testing pending."
+      "summary": "Signed update metadata verification; package download and installation remained disabled. Physical console testing pending.",
+      "project": "R3D K1T / R3D AC1D"
     },
     {
       "version": "1.82",
       "title": "R3D AC1D — Public version status",
-      "summary": "Improved installed-versus-public version messages. Menu files unchanged from V1.81."
+      "summary": "Improved installed-versus-public version messages. Menu files unchanged from V1.81.",
+      "project": "R3D K1T / R3D AC1D"
     },
     {
       "version": "1.81",
       "title": "R3D AC1D — Direct-content connection test",
-      "summary": "Update-check connection and redirect diagnostics revised; menu files unchanged from V1.80."
+      "summary": "Update-check connection and redirect diagnostics revised; menu files unchanged from V1.80.",
+      "project": "R3D K1T / R3D AC1D"
     },
     {
       "version": "1.80",
       "title": "R3D AC1D — Dropbox redirect compatibility test",
-      "summary": "Update-check redirect handling revised; menu files unchanged from V1.79."
+      "summary": "Update-check redirect handling revised; menu files unchanged from V1.79.",
+      "project": "R3D K1T / R3D AC1D"
     },
     {
       "version": "1.79",
       "title": "R3D AC1D — Private built-in update server test",
-      "summary": "Built-in read-only manifest checks and optional local override; unsigned results informational. Package download and installation disabled."
+      "summary": "Built-in read-only manifest checks and optional local override; unsigned results informational. Package download and installation disabled.",
+      "project": "R3D K1T / R3D AC1D"
     },
     {
       "version": "1.78",
       "title": "R3D AC1D — Private Update Center test",
-      "summary": "Read-only HTTPS version checks with bounded manifests and redirect allowlist. Package download and installation disabled; console network testing pending."
+      "summary": "Read-only HTTPS version checks with bounded manifests and redirect allowlist. Package download and installation disabled; console network testing pending.",
+      "project": "R3D K1T / R3D AC1D"
     },
     {
       "version": "1.77",
       "title": "R3D AC1D — Music and website navigation",
-      "summary": "Corrected a screen ID conflict and restored five audio tracks. Four PRXs reported unchanged from V1.76."
+      "summary": "Corrected a screen ID conflict and restored five audio tracks. Four PRXs reported unchanged from V1.76.",
+      "project": "R3D K1T / R3D AC1D"
     },
     {
       "version": "1.76",
       "title": "R3D AC1D — BO1 Active Mods HUD console test",
-      "summary": "Loader 1.25B04.2. BO1 MP 0.85.2 / ZM 0.87; BO2 MP 3.56B / ZM 0.84B2. Physical console stability not verified."
+      "summary": "Loader 1.25B04.2. BO1 MP 0.85.2 / ZM 0.87; BO2 MP 3.56B / ZM 0.84B2. Physical console stability not verified.",
+      "project": "R3D K1T / R3D AC1D"
     },
     {
       "version": "1.75",
       "title": "R3D AC1D — BO2 MP rollback console test",
-      "summary": "BO2 MP rolled back to 3.56B while ZM retained its prior build. Console stability not verified."
+      "summary": "BO2 MP rolled back to 3.56B while ZM retained its prior build. Console stability not verified.",
+      "project": "R3D K1T / R3D AC1D"
+    },
+    {
+      "project": "R3D AC1D — Black Ops I",
+      "version": "1.76",
+      "title": "MP V0.85.2 / ZM V0.87",
+      "summary": "Active Mods HUD layout revised in the documented V1.76 release set. Game versions 1.08 and 1.09; loader V1.25B04.2. Physical console stability not independently verified."
+    },
+    {
+      "project": "R3D AC1D — Black Ops II",
+      "version": "1.76",
+      "title": "MP V3.56B / ZM V0.84B2",
+      "summary": "Both BO2 PRXs retained from V1.75 in the V1.76 release set. Game versions 1.10 and 1.11; loader V1.25B04.2. Physical console stability not independently verified."
+    },
+    {
+      "project": "R3D AC1D — Black Ops II",
+      "version": "1.75",
+      "title": "Multiplayer rollback",
+      "summary": "MP rolled back to V3.56B; Zombies retained V0.84B2 in the documented build. Console stability not independently verified."
     }
   ],
   "posts": [
