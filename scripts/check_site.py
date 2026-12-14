@@ -60,9 +60,11 @@ assert cat['posts']==posts
 print('Ribbon catalogue and preview metadata validated.')
 
 for p in files:
-    if p['id'] in ('r3d-v183','r3d-v177'):
-        assert p['status']=='locked' and p['url']=='' and p.get('lockReason')
-print('Two R3D package downloads remain locked.')
+assert not any(p['id'] in ('r3d-v183','r3d-v177') for p in files)
+k1t=next(p for p in files if p['id']=='r3d-k1t-v21')
+assert k1t['status']=='locked' and k1t['url']=='' and k1t['lockReason']
+assert k1t['appVersion']=='2.1' and k1t['filename']=='R3D_K1T_V2.1.pkg' and k1t['bytes']==204668928
+print('Current R3D K1T package remains locked; obsolete package listings removed.')
 
 asset=Path('assets/v2/orbis-atlas-hd.webp').read_bytes()
 assert asset[:4]==b'RIFF' and asset[8:12]==b'WEBP'
@@ -74,7 +76,7 @@ assert 'id="settings"' in Path('index.html').read_text()
 assert len(re.findall(r'data-preset="[^"]+"',Path('index.html').read_text()))==8
 print('ORBIS icon asset and eight theme presets validated.')
 
-for id in re.findall(r"\$\('([^']+)'\)",Path('assets/v2/console-434.js').read_text()):
+for id in re.findall(r"\$\('([^']+)'\)",Path('assets/v2/console-435.js').read_text()):
     assert id in s.ids, ('console',id)
 print('Console compatibility script identifiers validated.')
 
@@ -85,7 +87,7 @@ assert len(re.findall(r'data-src="assets/r3d/app-previews/[^"]+"',html))==4
 assert not re.search(r'<img[^>]+\ssrc="assets/r3d/app-previews/',html)
 print('Preview images deferred until showcase navigation.')
 
-console=Path('assets/v2/console-434.js').read_text()
+console=Path('assets/v2/console-435.js').read_text()
 assert "canvas.getContext" not in console
 assert "function shade(hex,percent)" in console
 assert "D.body.style.backgroundColor=a" in console

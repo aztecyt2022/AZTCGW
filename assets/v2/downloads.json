@@ -78,35 +78,26 @@
       "versionNote": "Game V1.11 · MP V3.56B · Zombies V0.84B2. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified."
     },
     {
-      "id": "r3d-v183",
-      "project": "R3D AC1D",
-      "filename": "R3D_V183.pkg",
-      "kind": "PS4 mod loader package · private test",
-      "bytes": 234618880,
+      "id": "r3d-k1t-v21",
+      "project": "R3D K1T",
+      "filename": "R3D_K1T_V2.1.pkg",
+      "kind": "PS4 mod loader / homebrew package · private build",
+      "bytes": 204668928,
       "url": "",
       "status": "locked",
       "host": "dropbox",
-      "appVersion": "1.83",
-      "releaseVersion": "1.83",
-      "releaseNote": "V1.83 — Publisher verification test. Signed update metadata checks added; automatic package download and installation remain disabled. Existing menu and music assets unchanged. Physical console testing pending.",
-      "lockReason": "Not released for public download."
-    },
-    {
-      "id": "r3d-v177",
-      "project": "R3D AC1D",
-      "filename": "R3D177.pkg",
-      "kind": "PS4 mod loader package · archived private test",
-      "bytes": 234553344,
-      "url": "",
-      "status": "locked",
-      "host": "dropbox",
-      "appVersion": "1.77",
-      "releaseVersion": "1.77",
-      "releaseNote": "V1.77 — Music and website navigation correction. Fixed conflicting screen IDs and restored five tracks. Existing V1.76 menu files retained. Not a public release.",
-      "lockReason": "Not released for public download."
+      "appVersion": "2.1",
+      "releaseVersion": "2.1",
+      "releaseNote": "Successor to R3D AC1D. V2.1 package confirmed in the private project archive. The exact V2.1 change list and physical console validation have not been independently verified. No public package link.",
+      "lockReason": "Private build — not released for public download."
     }
   ],
   "history": [
+    {
+      "version": "2.1",
+      "title": "R3D K1T — Current private package",
+      "summary": "Formerly R3D AC1D. V2.1 package present in private project archive; public download remains locked. Detailed version-specific changes not independently verified."
+    },
     {
       "version": "0.32",
       "title": "R3D ORB1S OS+ — Storage cleanup",
