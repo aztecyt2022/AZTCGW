@@ -1,17 +1,17 @@
 {
   "files": [
     {
-      "id": "r3d-orb1s-os-plus-v032",
+      "id": "r3d-orb1s-os-plus-v033",
       "project": "R3D ORB1S OS+",
-      "filename": "R3D_ORB1S.V0.32.pkg",
+      "filename": "R3D_ORB1S.V0.33.pkg",
       "kind": "PS4 homebrew package · public release",
       "bytes": 125960192,
-      "url": "https://github.com/aztecyt2022/R3D-ORB1S-OS-/releases/download/LOADERDL/R3D_ORB1S.V0.32.pkg",
+      "url": "https://github.com/aztecyt2022/R3D-ORB1S-OS-/releases/download/R3D0RB1S0S%2B/R3D_ORB1S.V0.33.pkg",
       "status": "available",
       "host": "github-release",
-      "appVersion": "0.32",
-      "releaseVersion": "0.32",
-      "releaseNote": "V0.32 — Storage cleanup. Persistent diagnostic snapshots and exit traces removed; live notices retained. Existing themes, music controls and website categories retained. Formerly ORBIZ OSM. Console runtime not independently verified."
+      "appVersion": "0.33",
+      "releaseVersion": "0.33",
+      "releaseNote": "V0.33 — Unified app storage. App-owned package copies are stored in /data/R3DOS+/pkg/. Media and package directories are prepared centrally. Shared /data/pkg/ is retained for explicit native installer handoff; existing shared files remain untouched. Console runtime not independently verified."
     },
     {
       "id": "r3d_bo1_mp_zm_108",
@@ -98,6 +98,12 @@
       "title": "R3D K1T — Current private package",
       "summary": "Formerly R3D AC1D. V2.1 package present in private project archive; public download remains locked. Detailed version-specific changes not independently verified.",
       "project": "R3D K1T / R3D AC1D"
+    },
+    {
+      "project": "R3D ORB1S OS+",
+      "version": "0.33",
+      "title": "R3D ORB1S OS+ — Unified app storage",
+      "summary": "App-owned package copies are stored in /data/R3DOS+/pkg/. Media and package directories are prepared centrally. Shared /data/pkg/ is retained for explicit native installer handoff; existing shared files remain untouched. Console runtime not independently verified."
     },
     {
       "version": "0.32",
