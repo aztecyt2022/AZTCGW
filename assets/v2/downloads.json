@@ -1,17 +1,17 @@
 {
   "files": [
     {
-      "id": "r3d-orb1s-os-plus-v030",
+      "id": "r3d-orb1s-os-plus-v032",
       "project": "R3D ORB1S OS+",
-      "filename": "R3D_ORB1S_V0.30_K1T_Exit.pkg",
+      "filename": "R3D_ORB1S.V0.32.pkg",
       "kind": "PS4 package · public prerelease",
       "bytes": 125960192,
-      "url": "https://github.com/aztecyt2022/ORBIZ-OSM/releases/download/LOADERDL/R3D_ORB1S_V0.30_K1T_Exit.pkg",
+      "url": "https://github.com/aztecyt2022/ORBIZ-OSM/releases/download/LOADERDL/R3D_ORB1S.V0.32.pkg",
       "status": "available",
       "host": "github-release",
-      "appVersion": "0.30",
-      "releaseVersion": "0.30",
-      "releaseNote": "Formerly ORBIZ OSM. Public GitHub V0.30 K1T Exit prerelease. Physical console compatibility has not been independently verified."
+      "appVersion": "0.32",
+      "releaseVersion": "0.32",
+      "releaseNote": "Formerly ORBIZ OSM. Public GitHub V0.32 prerelease. Physical console compatibility has not been independently verified."
     },
     {
       "id": "r3d_bo1_mp_zm_108",
