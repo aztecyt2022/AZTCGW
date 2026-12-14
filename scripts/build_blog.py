@@ -53,50 +53,13 @@ def approved():
             raise ValueError("Facebook posts must link to the configured group")
         if p["source"] == "youtube" and not re.fullmatch(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}", url):
             raise ValueError("Manual YouTube posts require a public video URL")
-        result.append(post(p["id"],p["source"],p["date"],p["title"],p.get("summary",""),url))
-    return result
-
-def releases(repo):
-    if not re.fullmatch(r"aztecyt2022/[A-Za-z0-9_.-]+", repo):
-        raise ValueError("Unexpected release repository")
-    data = json.loads(fetch("https://api.github.com/repos/" + repo + "/releases?per_page=15"))
-    if not isinstance(data, list):
-        raise ValueError("Invalid releases")
-    result = []
-    for r in data:
-        if r.get("draft") or not r.get("published_at"):
-            continue
-        tag = r.get("tag_name", "")
-        if repo.endswith("/AZTCGW") and not tag.lower().startswith(("r3d-loader-v","bo1-mp-v","bo1-zm-v","bo2-mp-v","bo2-zm-v","orbiz-v","fan-v","website-v")):
-            continue
-        url = safe_url(r["html_url"], {"github.com"})
-        if not url.startswith("https://github.com/" + repo + "/releases/"):
-            continue
-        label = "Pre-release" if r.get("prerelease") else "Public release"
-        result.append(post("gh-"+str(r["id"]), "github", r["published_at"], repo.split("/")[1]+" · "+(r.get("name") or tag), label+". View the original release for details.", url))
-    return result
-
-def website_changes():
-    repo = "aztecyt2022/AZTCGW"
-    items = json.loads(fetch("https://api.github.com/repos/" + repo + "/commits?sha=main&per_page=20"))
-    if not isinstance(items, list):
-        raise ValueError("Invalid commit list")
-    result = []
-    for item in items:
-        sha = item.get("sha", "")
-        if not re.fullmatch(r"[0-9a-f]{40}", sha):
-            continue
-        url = safe_url(item["html_url"], {"github.com"})
-        if url != "https://github.com/" + repo + "/commit/" + sha:
-            continue
-        commit = item.get("commit", {})
-        title = str(commit.get("message", "")).split("\n", 1)[0].strip()
-        date = commit.get("committer", {}).get("date")
-        if not title or not date:
-            continue
-        if not re.match(r"^(?:V\d+\.\d+(?:\.\d+)?:|Update homepage slogan|Refresh Dropbox package catalogue)", title):
-            continue
-        result.append(post("gh-commit-"+sha, "github", date, "Website · "+title, "Public website development commit. View the original change on GitHub.", url))
+        entry=post(p["id"],p["source"],p["date"],p["title"],p.get("summary",""),url)
+        if p["source"] == "development":
+            body=p.get("body")
+            if not isinstance(body,list) or len(body)<2 or len(body)>20 or any(not isinstance(x,str) or not x.strip() or len(x)>4000 for x in body):
+                raise ValueError("Editorial articles need readable body paragraphs")
+            entry["body"]=body
+        result.append(entry)
     return result
 
 def youtube():
@@ -127,22 +90,7 @@ def youtube():
 
 def main():
     result = approved()
-    status = {"development":"Published notes", "facebook":f"{sum(p['source']=='facebook' for p in result)} approved group posts"}
-    good = 0
-    for repo in CONFIG["github_repositories"]:
-        try:
-            result.extend(releases(repo))
-            good += 1
-        except Exception as e:
-            print("GitHub source unavailable:", repo, type(e).__name__, file=sys.stderr)
-    try:
-        result.extend(website_changes())
-        commits_ok = True
-    except Exception as e:
-        print("Website commit feed unavailable:", type(e).__name__, file=sys.stderr)
-        commits_ok = False
-    github_count = sum(p["source"] == "github" for p in result)
-    status["github"] = f"{github_count} entries; {good}/{len(CONFIG['github_repositories'])} release sources checked; website changes {'checked' if commits_ok else 'unavailable'}"
+    status = {"development":"Editorial articles", "facebook":f"{sum(p['source']=='facebook' for p in result)} approved group posts"}
     try:
         videos = youtube()
         result.extend(videos)

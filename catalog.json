@@ -192,92 +192,56 @@
   ],
   "posts": [
     {
-      "id": "website-v400-ribbon",
+      "id": "editorial-osplus-homebrew",
       "source": "development",
-      "date": "2026-12-13T20:37:00Z",
-      "title": "Website V4.00 — PS4-style ribbon interface",
-      "summary": "Adopted the owner-supplied console-inspired interface with horizontal navigation, animated theme waves and nested categories. Existing release metadata, journal and local cache profiles retained.",
+      "date": "2026-12-14T01:33:00Z",
+      "title": "Building a homebrew home for the PS4",
+      "summary": "R3D ORB1S OS+ is about bringing everyday console utilities together in one place.",
+      "body": [
+        "A console utility should be easy to return to. R3D ORB1S OS+ brings categorized websites, music controls, themes and application settings into a single PS4 homebrew interface. The project grew out of ORBIZ OSM, with a new name and a more focused identity.",
+        "The public project is intentionally separate from R3D K1T. Keeping the scope focused makes it easier to explain what the application does, what is still being developed and where users should look for support.",
+        "Storage organization is part of that design. Keeping application-owned media and package copies together avoids treating shared folders as disposable application data. For exact release changes, use Downloads → History."
+      ],
+      "url": "https://github.com/aztecyt2022/R3D-ORB1S-OS-"
+    },
+    {
+      "id": "editorial-console-design",
+      "source": "development",
+      "date": "2026-12-14T01:33:00Z",
+      "title": "Designing for the controller, not just the mouse",
+      "summary": "Why the Aztec Modding website uses console-inspired navigation and readable, focused screens.",
+      "body": [
+        "A website viewed from a television needs a different rhythm from a desktop dashboard. Large recognizable icons, a horizontal ribbon and clear selection states help visitors find their way without relying on a mouse.",
+        "The same design needs to remain usable on a phone or PC. Keyboard navigation, touch controls and a consistent set of categories allow the site to adapt without changing its identity.",
+        "The PS4 browser has more limited rendering capabilities than contemporary desktop browsers. A simpler background and direct video links are practical fallbacks, not different project content."
+      ],
       "url": "https://github.com/aztecyt2022/AZTCGW"
     },
     {
-      "id": "website-v310-cache-profile",
+      "id": "editorial-testing",
       "source": "development",
-      "date": "2026-12-13T20:00:00Z",
-      "title": "Website V3.10 — Browser cache profiles",
-      "summary": "Introduced generated aliases, required local-storage acknowledgement, persistent browser-local profiles and clearer data deletion controls. No personal information or credentials requested.",
-      "url": "https://github.com/aztecyt2022/AZTCGW"
+      "date": "2026-12-14T01:33:00Z",
+      "title": "What makes useful homebrew feedback?",
+      "summary": "A few details can make the difference between a vague bug report and a reproducible problem.",
+      "body": [
+        "When reporting a problem, include the application name, exact version, console model and firmware. Describe what you expected, what happened and whether the issue happens again after a restart.",
+        "If an error message appears, record it accurately. Avoid posting passwords, account information, private files or unrelated personal details. A short description of the steps that reproduce an issue is often more helpful than a long list of guesses.",
+        "Build checks and console tests answer different questions. A package can pass structural validation yet behave differently on physical hardware. The download catalogue distinguishes published files from private tests, and the history section holds release-specific notes."
+      ],
+      "url": "https://www.facebook.com/groups/aztecyt25"
     },
     {
-      "id": "website-v300-editorial",
+      "id": "editorial-community",
       "source": "development",
-      "date": "2026-12-13T19:30:00Z",
-      "title": "Website V3.00 — Editorial redesign",
-      "summary": "Replaced the dashboard layout with an independent development publication, compact file listings, a journal-style feed and a simpler mobile experience.",
-      "url": "https://github.com/aztecyt2022/AZTCGW"
-    },
-    {
-      "id": "website-v221-social-embeds",
-      "source": "development",
-      "date": "2026-12-13T18:00:00Z",
-      "title": "Website V2.21 — Social post embeds",
-      "summary": "Added click-to-load video and supported Facebook post players, public GitHub commit cards and official channel shortcuts when individual posts are not available.",
-      "url": "https://github.com/aztecyt2022/AZTCGW"
-    },
-    {
-      "id": "website-v2201-download-history",
-      "source": "development",
-      "date": "2026-12-13T17:00:00Z",
-      "title": "Download version history correction",
-      "summary": "Separated app release, game compatibility and MP/ZM menu version labels using archived build reports. Added documented release history and retained existing download availability.",
-      "url": "https://github.com/aztecyt2022/AZTCGW"
-    },
-    {
-      "id": "website-v220-hub",
-      "source": "development",
-      "date": "2026-12-13T16:00:00Z",
-      "title": "Website V2.20 — Development hub refresh",
-      "summary": "New homepage overview, latest-news panel, refined navigation, a more readable download library with file-type filters and sorting, and responsive layout improvements.",
-      "url": "https://github.com/aztecyt2022/AZTCGW"
-    },
-    {
-      "id": "website-v215-github-files",
-      "source": "development",
-      "date": "2026-12-13T00:00:00Z",
-      "title": "Website V2.15 — GitHub downloads",
-      "summary": "Added four user-uploaded R3D AC1D V1.76 project files to the public download catalogue. Larger packages remain pending Dropbox links.",
-      "url": "https://github.com/aztecyt2022/AZTCGW"
-    },
-    {
-      "id": "website-v214-dropbox",
-      "source": "development",
-      "date": "2026-12-13T00:00:00Z",
-      "title": "Website V2.14 — Dropbox downloads",
-      "summary": "Introduced a Dropbox-only public download catalogue. Packages without approved public sharing links remain unavailable.",
-      "url": "https://github.com/aztecyt2022/AZTCGW"
-    },
-    {
-      "id": "website-v213-enhancement",
-      "source": "development",
-      "date": "2026-12-13T00:00:00Z",
-      "title": "Website V2.13 — Personalization update",
-      "summary": "Expanded local profiles, three new themes, saved blog updates, compact reading mode and an interactive R3D AC1D preview gallery. No real account credentials or access keys are collected.",
-      "url": "https://github.com/aztecyt2022/AZTCGW"
-    },
-    {
-      "id": "website-v212-local-profile",
-      "source": "development",
-      "date": "2026-12-13T00:00:00Z",
-      "title": "Website V2.12 — Local profiles",
-      "summary": "Replaced the planned account service with an optional browser-local demo profile. No real authentication or application key generation is provided.",
-      "url": "https://github.com/aztecyt2022/AZTCGW"
-    },
-    {
-      "id": "website-v2",
-      "source": "development",
-      "date": "2026-12-12T00:00:00Z",
-      "title": "Aztec Modding V2.00",
-      "summary": "A redesigned development hub with R3D AC1D application previews and a unified blog for approved development notes, public releases and new YouTube uploads.",
-      "url": "https://github.com/aztecyt2022/AZTCGW"
+      "date": "2026-12-14T01:33:00Z",
+      "title": "More than a download page",
+      "summary": "A place for project stories, design discussions, video demonstrations and the community around independent PS4 development.",
+      "body": [
+        "The Aztec Modding blog is a space for articles and project discussions rather than a duplicate changelog. Development decisions, interface ideas and demonstrations belong here; exact version numbers and release notes belong in Downloads → History.",
+        "The official video channel is a place to see demonstrations and project updates. The Facebook group provides a separate community space for discussion and feedback.",
+        "Use the saved-post feature to keep articles handy on the browser you use. The optional cache profile is local to that browser and does not provide access to private downloads or a server account."
+      ],
+      "url": "https://www.facebook.com/groups/aztecyt25"
     }
   ],
   "previews": [
@@ -298,8 +262,7 @@
     }
   ],
   "sources": {
-    "development": "Published notes",
-    "github": "Refresh at deployment",
+    "development": "Editorial articles",
     "youtube": "Refresh at deployment",
     "facebook": "Selected direct links"
   }

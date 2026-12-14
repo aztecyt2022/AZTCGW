@@ -75,7 +75,7 @@ assert 'id="settings"' in Path('index.html').read_text()
 assert len(re.findall(r'data-preset="[^"]+"',Path('index.html').read_text()))==8
 print('ORBIS icon asset and eight theme presets validated.')
 
-for id in re.findall(r"\$\('([^']+)'\)",Path('assets/v2/console-438.js').read_text()):
+for id in re.findall(r"\$\('([^']+)'\)",Path('assets/v2/console-439.js').read_text()):
     assert id in s.ids, ('console',id)
 print('Console compatibility script identifiers validated.')
 
@@ -86,7 +86,7 @@ assert len(re.findall(r'data-src="assets/r3d/app-previews/[^"]+"',html))==4
 assert not re.search(r'<img[^>]+\ssrc="assets/r3d/app-previews/',html)
 print('Preview images deferred until showcase navigation.')
 
-console=Path('assets/v2/console-438.js').read_text()
+console=Path('assets/v2/console-439.js').read_text()
 assert "canvas.getContext" not in console
 assert "function shade(hex,percent)" in console
 assert "D.body.style.backgroundColor=a" in console
@@ -103,3 +103,12 @@ assert 'id="download-files-view"' in html and 'id="download-history-view" hidden
 assert '#downloads-history' in console and '#downloads-history' in Path('assets/v2/ribbon.js').read_text()
 assert set(p['project'] for p in cat['history'])==set(["R3D ORB1S OS+","R3D K1T / R3D AC1D","R3D AC1D — Black Ops I","R3D AC1D — Black Ops II"])
 print('Separate history view and project changelog groups validated.')
+
+assert all(p['source']!='github' and (p['source']!='development' or len(p.get('body',[]))>=2) for p in posts)
+blog_builder=Path('scripts/build_blog.py').read_text()
+assert 'def releases(' not in blog_builder and 'def website_changes(' not in blog_builder
+assert 'id="clear-cache"' in html and 'clearing this will delete your account' in html
+for source in [Path('assets/account/account.js').read_text(),console]:
+    assert 'clearing this will delete your account' in source and 'location.reload()' in source
+    assert 'localStorage.clear()' not in source
+print('Editorial articles and scoped cache reset validated.')
