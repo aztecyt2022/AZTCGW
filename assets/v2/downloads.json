@@ -11,7 +11,9 @@
       "host": "github-release",
       "appVersion": "0.33",
       "releaseVersion": "0.33",
-      "releaseNote": "V0.33 — Unified app storage. App-owned package copies are stored in /data/R3DOS+/pkg/. Media and package directories are prepared centrally. Shared /data/pkg/ is retained for explicit native installer handoff; existing shared files remain untouched. Console runtime not independently verified."
+      "releaseNote": "V0.33 — Unified app storage. App-owned package copies are stored in /data/R3DOS+/pkg/. Media and package directories are prepared centrally. Shared /data/pkg/ is retained for explicit native installer handoff; existing shared files remain untouched. Console runtime not independently verified.",
+      "channel": "Public release",
+      "sha256": "b0aeb16f6b1ca9e28ea855689f0193807650f407f1a7b6080e18a4b2e2d549d3"
     },
     {
       "id": "r3d_bo1_mp_zm_108",
@@ -27,7 +29,8 @@
       "mpVersion": "0.85.2",
       "zmVersion": "0.87",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "Game V1.08 · MP V0.85.2 · Zombies V0.87. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified."
+      "versionNote": "Game V1.08 · MP V0.85.2 · Zombies V0.87. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified.",
+      "channel": "Archived release set"
     },
     {
       "id": "r3d_bo1_mp_zm_109",
@@ -43,7 +46,8 @@
       "mpVersion": "0.85.2",
       "zmVersion": "0.87",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "Game V1.09 · MP V0.85.2 · Zombies V0.87. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified."
+      "versionNote": "Game V1.09 · MP V0.85.2 · Zombies V0.87. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified.",
+      "channel": "Archived release set"
     },
     {
       "id": "r3d_bo2_mp_zm_110",
@@ -59,7 +63,8 @@
       "mpVersion": "3.56B",
       "zmVersion": "0.84B2",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "Game V1.10 · MP V3.56B · Zombies V0.84B2. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified."
+      "versionNote": "Game V1.10 · MP V3.56B · Zombies V0.84B2. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified.",
+      "channel": "Archived release set"
     },
     {
       "id": "r3d_bo2_mp_zm_111",
@@ -75,7 +80,8 @@
       "mpVersion": "3.56B",
       "zmVersion": "0.84B2",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "Game V1.11 · MP V3.56B · Zombies V0.84B2. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified."
+      "versionNote": "Game V1.11 · MP V3.56B · Zombies V0.84B2. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified.",
+      "channel": "Archived release set"
     },
     {
       "id": "r3d-k1t-v21",
@@ -89,7 +95,8 @@
       "appVersion": "2.1",
       "releaseVersion": "2.1",
       "releaseNote": "Successor to R3D AC1D. V2.1 package confirmed in the private project archive. The exact V2.1 change list and physical console validation have not been independently verified. No public package link.",
-      "lockReason": "Private build — not released for public download."
+      "lockReason": "Private build — not released for public download.",
+      "channel": "Private test"
     }
   ],
   "history": [

@@ -75,7 +75,7 @@ assert 'id="settings"' in Path('index.html').read_text()
 assert len(re.findall(r'data-preset="[^"]+"',Path('index.html').read_text()))==8
 print('ORBIS icon asset and eight theme presets validated.')
 
-for id in re.findall(r"\$\('([^']+)'\)",Path('assets/v2/console-440.js').read_text()):
+for id in re.findall(r"\$\('([^']+)'\)",Path('assets/v2/console-450.js').read_text()):
     assert id in s.ids, ('console',id)
 print('Console compatibility script identifiers validated.')
 
@@ -86,7 +86,7 @@ assert len(re.findall(r'data-src="assets/r3d/app-previews/[^"]+"',html))==4
 assert not re.search(r'<img[^>]+\ssrc="assets/r3d/app-previews/',html)
 print('Preview images deferred until showcase navigation.')
 
-console=Path('assets/v2/console-440.js').read_text()
+console=Path('assets/v2/console-450.js').read_text()
 assert "canvas.getContext" not in console
 assert "function shade(hex,percent)" in console
 assert "D.body.style.backgroundColor=a" in console
@@ -95,9 +95,9 @@ print('Console theme and static background configuration validated.')
 
 assert cat['history']==json.loads(Path('assets/v2/downloads.json').read_text())['history']
 assert "title:'R3D AC1D',sub:'Loader UI'" not in Path('assets/v2/ribbon.js').read_text()
-assert "views=['home','downloads','blog','account','settings']" in console
+assert "views=['home','projects','downloads','blog','lab','support','account','settings']" in console
 assert "['R3D AC1D','apps','r3d']" not in console
-print('Five-tab navigation and synchronized release history validated.')
+print('Eight-tab navigation and synchronized release history validated.')
 
 assert 'id="download-files-view"' in html and 'id="download-history-view" hidden' in html
 assert '#downloads-history' in console and '#downloads-history' in Path('assets/v2/ribbon.js').read_text()
@@ -113,6 +113,16 @@ for source in [Path('assets/account/account.js').read_text(),console]:
     assert 'localStorage.clear()' not in source
 print('Editorial articles and scoped cache reset validated.')
 
-for p in ['index.html','blog/posts.json','blog/sources.json','catalog.json','assets/v2/feed.json','assets/v2/site.js','assets/v2/ribbon.js','assets/v2/console-440.js','scripts/build_blog.py']:
+for p in ['index.html','blog/posts.json','blog/sources.json','catalog.json','assets/v2/feed.json','assets/v2/site.js','assets/v2/ribbon.js','assets/v2/console-450.js','scripts/build_blog.py']:
     assert 'facebook' not in Path(p).read_text().lower(), p
 print('Disconnected social-source links and feed records removed.')
+
+assert all(p.get('channel') in ('Public release','Archived release set','Private test') for p in files)
+orb=next(p for p in files if p['id']=='r3d-orb1s-os-plus-v033')
+assert orb['sha256']=='b0aeb16f6b1ca9e28ea855689f0193807650f407f1a7b6080e18a4b2e2d549d3'
+for id in ['projects','compatibility-centre','lab','support','home-announcements','settings-advanced','download-project','download-channel','text-size','panel-density','wave-speed']:
+    assert id in s.ids,id
+for js in [Path('assets/v2/ribbon.js').read_text(),console]:
+    assert 'data-text-size' in js and 'data-panel-density' in js
+assert "$('wave-speed').disabled=true" in console
+print('Hub sections, download filters, public release checksum and appearance settings validated.')

@@ -1,0 +1,26 @@
+/* V4.50: scoped hub components; original ribbon atlas unchanged. */
+.hub-block{margin:22px 0;padding:0 0 16px;border-bottom:1px solid #777;border-bottom-color:var(--line)}
+.hub-block h3{margin:0 0 14px}
+.hub-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.hub-card{padding:18px;border:1px solid #777;border-color:var(--line);border-radius:12px;background:rgba(0,0,0,.06);min-width:0}
+.hub-card h3{margin:12px 0 8px;font-size:1.25rem}
+.hub-card p{line-height:1.6;margin-bottom:14px}
+.hub-card .button,.hub-block>.button{margin:5px 8px 5px 0;display:inline-block}
+.hub-table-wrap{overflow-x:auto;margin:14px 0}
+.hub-table{border-collapse:collapse;width:100%;min-width:470px;font-size:.9rem}
+.hub-table th,.hub-table td{text-align:left;vertical-align:top;border-bottom:1px solid #777;border-color:var(--line);padding:12px}
+.hub-table th{font-weight:700}
+.checksum-info{max-width:100%;word-break:break-all;font-size:.76rem}
+.checksum-info code{display:block;word-break:break-all;margin:8px 0}
+html[data-text-size="small"]{font-size:90%}
+html[data-text-size="normal"]{font-size:100%}
+html[data-text-size="large"]{font-size:115%}
+html[data-panel-density="compact"] .panel{padding:16px}
+html[data-panel-density="compact"] .hub-card,html[data-panel-density="compact"] .file-row{padding:12px}
+html[data-panel-density="spacious"] .panel{padding:32px}
+html[data-panel-density="spacious"] .hub-card,html[data-panel-density="spacious"] .file-row{padding:22px}
+#download-files-view[hidden],#download-history-view[hidden],.panel .section[hidden]{display:none!important}
+.console-compat .hub-grid{display:block}
+.console-compat .hub-card{margin:0 0 12px}
+.console-compat .hub-table{font-size:14px}
+@media(max-width:600px){.hub-grid{grid-template-columns:1fr}.hub-card{padding:14px}html[data-panel-density="spacious"] .panel{padding:20px}}
