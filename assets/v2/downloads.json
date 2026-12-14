@@ -4,20 +4,20 @@
       "id": "r3d-orb1s-os-plus-v032",
       "project": "R3D ORB1S OS+",
       "filename": "R3D_ORB1S.V0.32.pkg",
-      "kind": "PS4 package · public prerelease",
+      "kind": "PS4 homebrew package · public release",
       "bytes": 125960192,
       "url": "https://github.com/aztecyt2022/ORBIZ-OSM/releases/download/LOADERDL/R3D_ORB1S.V0.32.pkg",
       "status": "available",
       "host": "github-release",
       "appVersion": "0.32",
       "releaseVersion": "0.32",
-      "releaseNote": "Formerly ORBIZ OSM. Public GitHub V0.32 prerelease. Physical console compatibility has not been independently verified."
+      "releaseNote": "V0.32 — Storage cleanup. Persistent diagnostic snapshots and exit traces removed; live notices retained. Existing themes, music controls and website categories retained. Formerly ORBIZ OSM. Console runtime not independently verified."
     },
     {
       "id": "r3d_bo1_mp_zm_108",
       "project": "R3D AC1D — Black Ops I",
       "filename": "R3D_BO1_MP_ZM_108.prx",
-      "kind": "Combined MP + ZM PRX",
+      "kind": "PS4 combined Multiplayer + Zombies PRX",
       "bytes": 398960,
       "url": "downloads/R3D_AC1D/V1.76/R3D_BO1_MP_ZM_108.prx",
       "status": "available",
@@ -27,13 +27,13 @@
       "mpVersion": "0.85.2",
       "zmVersion": "0.87",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "V1.76 build report; uploaded binaries not independently matched to report hashes."
+      "versionNote": "Game V1.08 · MP V0.85.2 · Zombies V0.87. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified."
     },
     {
       "id": "r3d_bo1_mp_zm_109",
       "project": "R3D AC1D — Black Ops I",
       "filename": "R3D_BO1_MP_ZM_109.prx",
-      "kind": "Combined MP + ZM PRX",
+      "kind": "PS4 combined Multiplayer + Zombies PRX",
       "bytes": 398960,
       "url": "downloads/R3D_AC1D/V1.76/R3D_BO1_MP_ZM_109.prx",
       "status": "available",
@@ -43,13 +43,13 @@
       "mpVersion": "0.85.2",
       "zmVersion": "0.87",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "V1.76 build report; uploaded binaries not independently matched to report hashes."
+      "versionNote": "Game V1.09 · MP V0.85.2 · Zombies V0.87. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified."
     },
     {
       "id": "r3d_bo2_mp_zm_110",
       "project": "R3D AC1D — Black Ops II",
       "filename": "R3D_BO2_MP_ZM_110.prx",
-      "kind": "Combined MP + ZM PRX",
+      "kind": "PS4 combined Multiplayer + Zombies PRX",
       "bytes": 306288,
       "url": "downloads/R3D_AC1D/V1.76/R3D_BO2_MP_ZM_110.prx",
       "status": "available",
@@ -59,13 +59,13 @@
       "mpVersion": "3.56B",
       "zmVersion": "0.84B2",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "V1.76 build report; uploaded binaries not independently matched to report hashes."
+      "versionNote": "Game V1.10 · MP V3.56B · Zombies V0.84B2. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified."
     },
     {
       "id": "r3d_bo2_mp_zm_111",
       "project": "R3D AC1D — Black Ops II",
       "filename": "R3D_BO2_MP_ZM_111.prx",
-      "kind": "Combined MP + ZM PRX",
+      "kind": "PS4 combined Multiplayer + Zombies PRX",
       "bytes": 306288,
       "url": "downloads/R3D_AC1D/V1.76/R3D_BO2_MP_ZM_111.prx",
       "status": "available",
@@ -75,81 +75,91 @@
       "mpVersion": "3.56B",
       "zmVersion": "0.84B2",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "V1.76 build report; uploaded binaries not independently matched to report hashes."
+      "versionNote": "Game V1.11 · MP V3.56B · Zombies V0.84B2. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified."
     },
     {
       "id": "r3d-v183",
       "project": "R3D AC1D",
       "filename": "R3D_V183.pkg",
-      "kind": "PS4 package",
+      "kind": "PS4 mod loader package · private test",
       "bytes": 234618880,
       "url": "",
       "status": "locked",
       "host": "dropbox",
       "appVersion": "1.83",
       "releaseVersion": "1.83",
-      "releaseNote": "Publisher verification test build. Added signed update-metadata verification; automatic package download and installation remain disabled. Console runtime and real publisher signature testing are pending. Bundled PRX and audio assets were unchanged from the preceding build.",
+      "releaseNote": "V1.83 — Publisher verification test. Signed update metadata checks added; automatic package download and installation remain disabled. Existing menu and music assets unchanged. Physical console testing pending.",
       "lockReason": "Not released for public download."
     },
     {
       "id": "r3d-v177",
       "project": "R3D AC1D",
       "filename": "R3D177.pkg",
-      "kind": "PS4 package",
+      "kind": "PS4 mod loader package · archived private test",
       "bytes": 234553344,
       "url": "",
       "status": "locked",
       "host": "dropbox",
       "appVersion": "1.77",
       "releaseVersion": "1.77",
-      "releaseNote": "Music and website navigation update. Fixed a conflicting screen ID and restored five audio tracks. All four V1.76 PRXs remained unchanged. Public package distribution is not enabled.",
+      "releaseNote": "V1.77 — Music and website navigation correction. Fixed conflicting screen IDs and restored five tracks. Existing V1.76 menu files retained. Not a public release.",
       "lockReason": "Not released for public download."
     }
   ],
   "history": [
     {
+      "version": "0.32",
+      "title": "R3D ORB1S OS+ — Storage cleanup",
+      "summary": "Public release: disabled persistent diagnostics and exit traces; retained live notices, existing user features and title ID. Console runtime not independently verified."
+    },
+    {
+      "version": "0.31",
+      "title": "R3D ORB1S OS+ — Rebrand",
+      "summary": "Renamed ORBIZ OSM, updated app branding, retained five tabs, categorized websites, music and themes. Library and native Discord integration remain removed."
+    },
+    {
       "version": "1.83",
-      "title": "Publisher verification console test",
+      "title": "R3D AC1D — Publisher verification console test",
       "summary": "Signed update metadata verification; package download and installation remained disabled. Physical console testing pending."
     },
     {
       "version": "1.82",
-      "title": "Public version status",
+      "title": "R3D AC1D — Public version status",
       "summary": "Improved installed-versus-public version messages. Menu files unchanged from V1.81."
     },
     {
       "version": "1.81",
-      "title": "Direct-content connection test",
+      "title": "R3D AC1D — Direct-content connection test",
       "summary": "Update-check connection and redirect diagnostics revised; menu files unchanged from V1.80."
     },
     {
       "version": "1.80",
-      "title": "Dropbox redirect compatibility test",
+      "title": "R3D AC1D — Dropbox redirect compatibility test",
       "summary": "Update-check redirect handling revised; menu files unchanged from V1.79."
     },
     {
       "version": "1.79",
-      "title": "Private built-in update server test",
+      "title": "R3D AC1D — Private built-in update server test",
       "summary": "Built-in read-only manifest checks and optional local override; unsigned results informational. Package download and installation disabled."
     },
     {
       "version": "1.78",
-      "title": "Private Update Center test",
+      "title": "R3D AC1D — Private Update Center test",
       "summary": "Read-only HTTPS version checks with bounded manifests and redirect allowlist. Package download and installation disabled; console network testing pending."
     },
     {
       "version": "1.77",
-      "title": "Music and website navigation",
+      "title": "R3D AC1D — Music and website navigation",
       "summary": "Corrected a screen ID conflict and restored five audio tracks. Four PRXs reported unchanged from V1.76."
     },
     {
       "version": "1.76",
-      "title": "BO1 Active Mods HUD console test",
+      "title": "R3D AC1D — BO1 Active Mods HUD console test",
       "summary": "Loader 1.25B04.2. BO1 MP 0.85.2 / ZM 0.87; BO2 MP 3.56B / ZM 0.84B2. Physical console stability not verified."
     },
     {
       "version": "1.75",
-      "title": "BO2 MP rollback console test",
+      "title": "R3D AC1D — BO2 MP rollback console test",
       "summary": "BO2 MP rolled back to 3.56B while ZM retained its prior build. Console stability not verified."
     }
   ]

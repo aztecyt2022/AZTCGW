@@ -74,7 +74,7 @@ assert 'id="settings"' in Path('index.html').read_text()
 assert len(re.findall(r'data-preset="[^"]+"',Path('index.html').read_text()))==8
 print('ORBIS icon asset and eight theme presets validated.')
 
-for id in re.findall(r"\$\('([^']+)'\)",Path('assets/v2/console-433.js').read_text()):
+for id in re.findall(r"\$\('([^']+)'\)",Path('assets/v2/console-434.js').read_text()):
     assert id in s.ids, ('console',id)
 print('Console compatibility script identifiers validated.')
 
@@ -85,9 +85,15 @@ assert len(re.findall(r'data-src="assets/r3d/app-previews/[^"]+"',html))==4
 assert not re.search(r'<img[^>]+\ssrc="assets/r3d/app-previews/',html)
 print('Preview images deferred until showcase navigation.')
 
-console=Path('assets/v2/console-433.js').read_text()
+console=Path('assets/v2/console-434.js').read_text()
 assert "canvas.getContext" not in console
 assert "function shade(hex,percent)" in console
 assert "D.body.style.backgroundColor=a" in console
 assert "write('aztec-theme',theme)" in console
 print('Console theme and static background configuration validated.')
+
+assert cat['history']==json.loads(Path('assets/v2/downloads.json').read_text())['history']
+assert "title:'R3D AC1D',sub:'Loader UI'" not in Path('assets/v2/ribbon.js').read_text()
+assert "views=['home','downloads','blog','account','settings']" in console
+assert "['R3D AC1D','apps','r3d']" not in console
+print('Five-tab navigation and synchronized release history validated.')
