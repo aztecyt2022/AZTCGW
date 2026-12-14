@@ -1,19 +1,61 @@
 {
   "generated_at": null,
   "sources": {
-    "development": "Published notes",
-    "github": "Pending first sync",
-    "youtube": "Pending first sync",
-    "facebook": "Approved posts only"
+    "development": "Editorial articles",
+    "youtube": "Refresh at deployment"
   },
   "posts": [
     {
-      "id": "website-v2",
+      "id": "editorial-osplus-homebrew",
       "source": "development",
-      "date": "2026-12-12T00:00:00Z",
-      "title": "Aztec Modding V2.00",
-      "summary": "A redesigned development hub with R3D AC1D application previews and a unified blog for approved development notes, public releases and new YouTube uploads.",
+      "date": "2026-12-14T01:33:00Z",
+      "title": "Building a homebrew home for the PS4",
+      "summary": "R3D ORB1S OS+ is about bringing everyday console utilities together in one place.",
+      "body": [
+        "A console utility should be easy to return to. R3D ORB1S OS+ brings categorized websites, music controls, themes and application settings into a single PS4 homebrew interface. The project grew out of ORBIZ OSM, with a new name and a more focused identity.",
+        "The public project is intentionally separate from R3D K1T. Keeping the scope focused makes it easier to explain what the application does, what is still being developed and where users should look for support.",
+        "Storage organization is part of that design. Keeping application-owned media and package copies together avoids treating shared folders as disposable application data. For exact release changes, use Downloads → History."
+      ],
+      "url": "https://github.com/aztecyt2022/R3D-ORB1S-OS-"
+    },
+    {
+      "id": "editorial-console-design",
+      "source": "development",
+      "date": "2026-12-14T01:33:00Z",
+      "title": "Designing for the controller, not just the mouse",
+      "summary": "Why the Aztec Modding website uses console-inspired navigation and readable, focused screens.",
+      "body": [
+        "A website viewed from a television needs a different rhythm from a desktop dashboard. Large recognizable icons, a horizontal ribbon and clear selection states help visitors find their way without relying on a mouse.",
+        "The same design needs to remain usable on a phone or PC. Keyboard navigation, touch controls and a consistent set of categories allow the site to adapt without changing its identity.",
+        "The PS4 browser has more limited rendering capabilities than contemporary desktop browsers. A simpler background and direct video links are practical fallbacks, not different project content."
+      ],
       "url": "https://github.com/aztecyt2022/AZTCGW"
+    },
+    {
+      "id": "editorial-testing",
+      "source": "development",
+      "date": "2026-12-14T01:33:00Z",
+      "title": "What makes useful homebrew feedback?",
+      "summary": "A few details can make the difference between a vague bug report and a reproducible problem.",
+      "body": [
+        "When reporting a problem, include the application name, exact version, console model and firmware. Describe what you expected, what happened and whether the issue happens again after a restart.",
+        "If an error message appears, record it accurately. Avoid posting passwords, account information, private files or unrelated personal details. A short description of the steps that reproduce an issue is often more helpful than a long list of guesses.",
+        "Build checks and console tests answer different questions. A package can pass structural validation yet behave differently on physical hardware. The download catalogue distinguishes published files from private tests, and the history section holds release-specific notes."
+      ],
+      "url": "https://www.youtube.com/@AztecModding2026/videos"
+    },
+    {
+      "id": "editorial-community",
+      "source": "development",
+      "date": "2026-12-14T01:33:00Z",
+      "title": "More than a download page",
+      "summary": "A place for project stories, design discussions, video demonstrations and the community around independent PS4 development.",
+      "body": [
+        "The Aztec Modding blog is a space for articles and project discussions rather than a duplicate changelog. Development decisions, interface ideas and demonstrations belong here; exact version numbers and release notes belong in Downloads → History.",
+        "The official video channel is a place to see demonstrations and project updates.",
+        "Use the saved-post feature to keep articles handy on the browser you use. The optional cache profile is local to that browser and does not provide access to private downloads or a server account."
+      ],
+      "url": "https://www.youtube.com/@AztecModding2026/videos"
     }
   ]
 }

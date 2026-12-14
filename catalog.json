@@ -228,7 +228,7 @@
         "If an error message appears, record it accurately. Avoid posting passwords, account information, private files or unrelated personal details. A short description of the steps that reproduce an issue is often more helpful than a long list of guesses.",
         "Build checks and console tests answer different questions. A package can pass structural validation yet behave differently on physical hardware. The download catalogue distinguishes published files from private tests, and the history section holds release-specific notes."
       ],
-      "url": "https://www.facebook.com/groups/aztecyt25"
+      "url": "https://www.youtube.com/@AztecModding2026/videos"
     },
     {
       "id": "editorial-community",
@@ -238,10 +238,10 @@
       "summary": "A place for project stories, design discussions, video demonstrations and the community around independent PS4 development.",
       "body": [
         "The Aztec Modding blog is a space for articles and project discussions rather than a duplicate changelog. Development decisions, interface ideas and demonstrations belong here; exact version numbers and release notes belong in Downloads → History.",
-        "The official video channel is a place to see demonstrations and project updates. The Facebook group provides a separate community space for discussion and feedback.",
+        "The official video channel is a place to see demonstrations and project updates.",
         "Use the saved-post feature to keep articles handy on the browser you use. The optional cache profile is local to that browser and does not provide access to private downloads or a server account."
       ],
-      "url": "https://www.facebook.com/groups/aztecyt25"
+      "url": "https://www.youtube.com/@AztecModding2026/videos"
     }
   ],
   "previews": [
@@ -263,7 +263,6 @@
   ],
   "sources": {
     "development": "Editorial articles",
-    "youtube": "Refresh at deployment",
-    "facebook": "Selected direct links"
+    "youtube": "Refresh at deployment"
   }
 }

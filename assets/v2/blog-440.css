@@ -1,0 +1,20 @@
+/* Editorial blog and local-cache controls: scoped to their own panels. */
+#blog .section-heading{margin-bottom:24px}
+#blog .posts{display:block}
+#blog .posts .journal-entry{display:block;margin:0 0 16px;padding:22px;border:1px solid var(--line);border-radius:12px}
+#blog .post-top{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+#blog .journal-body{min-width:0}
+#blog .journal-body h3{font-size:1.4rem;line-height:1.3;margin:0 0 10px}
+#blog .article-deck{font-size:1rem;line-height:1.65;margin-bottom:14px}
+#blog .article-reading{max-width:76ch;margin:18px 0 10px}
+#blog .article-reading p{font-size:1rem;line-height:1.75;margin:0 0 1em}
+#blog .post-actions{margin-top:16px}
+#blog .posts[data-layout="list"] .journal-entry{padding:14px}
+#blog .posts[data-layout="list"] .journal-body h3{font-size:1.12rem}
+#blog [hidden],#account [hidden]{display:none!important}
+#account .cache-clear-box{margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+#account .cache-clear-box strong{color:inherit}
+#account .cache-clear-box button{margin:8px 0}
+@media(max-width:540px){#blog .posts .journal-entry{padding:15px}#blog .journal-body h3{font-size:1.2rem}}
+.console-compat #blog .posts .journal-entry{display:block;border:1px solid #888;padding:16px;margin-bottom:12px}
+.console-compat #blog .article-reading{max-width:760px}

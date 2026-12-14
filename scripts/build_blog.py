@@ -44,13 +44,11 @@ def approved():
     items = json.loads((ROOT / "blog/posts.json").read_text())
     result = []
     for p in items:
-        if p.get("source") not in ("development", "facebook", "youtube"):
-            raise ValueError("Manual posts must be development, facebook or youtube")
+        if p.get("source") not in ("development", "youtube"):
+            raise ValueError("Manual posts must be development or youtube")
         url = p.get("url", "")
         if url:
-            safe_url(url, {"github.com", "www.youtube.com", "www.facebook.com"})
-        if p["source"] == "facebook" and not url.startswith(CONFIG["facebook_group"].rstrip("/") + "/"):
-            raise ValueError("Facebook posts must link to the configured group")
+            safe_url(url, {"github.com", "www.youtube.com"})
         if p["source"] == "youtube" and not re.fullmatch(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}", url):
             raise ValueError("Manual YouTube posts require a public video URL")
         entry=post(p["id"],p["source"],p["date"],p["title"],p.get("summary",""),url)
@@ -90,7 +88,7 @@ def youtube():
 
 def main():
     result = approved()
-    status = {"development":"Editorial articles", "facebook":f"{sum(p['source']=='facebook' for p in result)} approved group posts"}
+    status = {"development":"Editorial articles"}
     try:
         videos = youtube()
         result.extend(videos)
