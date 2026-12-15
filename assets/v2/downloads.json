@@ -1,19 +1,19 @@
 {
   "files": [
     {
-      "id": "r3d-orb1s-os-plus-v033",
+      "id": "r3d-orb1s-os-plus-v100",
       "project": "R3D ORB1S OS+",
-      "filename": "R3D_ORB1S.V0.33.pkg",
+      "filename": "R3D_ORB1S.V1.00.pkg",
       "kind": "PS4 homebrew package · public release",
       "bytes": 125960192,
-      "url": "https://github.com/aztecyt2022/R3D-ORB1S-OS-/releases/download/R3D0RB1S0S%2B/R3D_ORB1S.V0.33.pkg",
+      "url": "https://github.com/aztecyt2022/R3D-ORB1S-OS-/releases/download/R3D0RB1S0S%2B/R3D_ORB1S.V1.00.pkg",
       "status": "available",
       "host": "github-release",
-      "appVersion": "0.33",
-      "releaseVersion": "0.33",
-      "releaseNote": "V0.33 — Unified app storage. App-owned package copies are stored in /data/R3DOS+/pkg/. Media and package directories are prepared centrally. Shared /data/pkg/ is retained for explicit native installer handoff; existing shared files remain untouched. Console runtime not independently verified.",
+      "appVersion": "1.00",
+      "releaseVersion": "1.00",
+      "releaseNote": "V1.00 — Release candidate. Layout is marked ready only after a successful schema-marker close; startup stops on storage errors. Both file handles are closed on legacy-copy failures and originals are preserved. The V0.36 storage layout, K1T exit and installer authorization are unchanged. Feature freeze and regression review. Console acceptance not independently verified.",
       "channel": "Public release",
-      "sha256": "b0aeb16f6b1ca9e28ea855689f0193807650f407f1a7b6080e18a4b2e2d549d3"
+      "sha256": "4241037b9fd608733fe79bb778588cd5da82e2351af5d59657fb2de3ea382c1f"
     },
     {
       "id": "r3d_bo1_mp_zm_108",
@@ -105,6 +105,18 @@
       "title": "R3D K1T — Current private package",
       "summary": "Formerly R3D AC1D. V2.1 package present in private project archive; public download remains locked. Detailed version-specific changes not independently verified.",
       "project": "R3D K1T / R3D AC1D"
+    },
+    {
+      "project": "R3D ORB1S OS+",
+      "version": "1.00",
+      "title": "R3D ORB1S OS+ — Release candidate",
+      "summary": "Layout is marked ready only after a successful schema-marker close; startup stops on storage errors. File handles are closed on legacy-copy failures with originals preserved. V0.36 storage layout, K1T exit and installer authorization unchanged. Feature freeze and regression review; console acceptance not independently verified."
+    },
+    {
+      "project": "R3D ORB1S OS+",
+      "version": "0.36",
+      "title": "R3D ORB1S OS+ — Automatic storage layout repair",
+      "summary": "Startup checks a versioned folder layout and rebuilds missing required directories. Only known generated caches and unfinished temporary writes are removed on mismatch; conflicting entries move to /data/R3DOS+/recovery/ rather than erasing the app folder. Music, artwork, packages, compatible settings, unknown files and logs are preserved. Console runtime not independently verified."
     },
     {
       "project": "R3D ORB1S OS+",

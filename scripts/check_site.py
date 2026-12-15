@@ -38,7 +38,7 @@ for p in files:
             file=Path(p['url'])
             assert file.is_file() and file.name==p['filename'] and file.stat().st_size==p['bytes']
         elif p['host']=='github-release':
-            assert p['id']=='r3d-orb1s-os-plus-v033' and p['url']=="https://github.com/aztecyt2022/R3D-ORB1S-OS-/releases/download/R3D0RB1S0S%2B/R3D_ORB1S.V0.33.pkg" and p['bytes']==125960192
+            assert p['id']=='r3d-orb1s-os-plus-v100' and p['url']=="https://github.com/aztecyt2022/R3D-ORB1S-OS-/releases/download/R3D0RB1S0S%2B/R3D_ORB1S.V1.00.pkg" and p['bytes']==125960192
         else:
             u=urlsplit(p['url'])
             assert u.scheme=='https' and u.hostname=='www.dropbox.com' and not u.username and not u.password and re.fullmatch(r'/(?:scl/fi|s)/[^/]+/[^/]+',u.path)
@@ -118,8 +118,8 @@ for p in ['index.html','blog/posts.json','blog/sources.json','catalog.json','ass
 print('Disconnected social-source links and feed records removed.')
 
 assert all(p.get('channel') in ('Public release','Archived release set','Private test') for p in files)
-orb=next(p for p in files if p['id']=='r3d-orb1s-os-plus-v033')
-assert orb['sha256']=='b0aeb16f6b1ca9e28ea855689f0193807650f407f1a7b6080e18a4b2e2d549d3'
+orb=next(p for p in files if p['id']=='r3d-orb1s-os-plus-v100')
+assert orb['sha256']=='4241037b9fd608733fe79bb778588cd5da82e2351af5d59657fb2de3ea382c1f'
 for id in ['projects','compatibility-centre','lab','support','home-announcements','settings-advanced','download-project','download-channel','text-size','panel-density','wave-speed']:
     assert id in s.ids,id
 for js in [Path('assets/v2/ribbon.js').read_text(),console]:
