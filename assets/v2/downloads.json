@@ -84,26 +84,26 @@
       "channel": "Archived release set"
     },
     {
-      "id": "r3d-k1t-v21",
+      "id": "r3d-k1t-v224",
       "project": "R3D K1T",
-      "filename": "R3D_K1T_V2.1.pkg",
-      "kind": "PS4 mod loader / homebrew package · private build",
+      "filename": "R3D_K1T_V2.24.pkg",
+      "kind": "PS4 mod loader / homebrew package · public release",
       "bytes": 204668928,
-      "url": "",
-      "status": "locked",
-      "host": "dropbox",
-      "appVersion": "2.1",
-      "releaseVersion": "2.1",
-      "releaseNote": "Successor to R3D AC1D. V2.1 package confirmed in the private project archive. The exact V2.1 change list and physical console validation have not been independently verified. No public package link.",
-      "lockReason": "Private build — not released for public download.",
-      "channel": "Private test"
+      "url": "https://github.com/aztecyt2022/R3D-K1T/releases/download/v2.24/R3D_K1T_V2.24.pkg",
+      "status": "available",
+      "host": "github-release",
+      "appVersion": "2.24",
+      "releaseVersion": "2.24",
+      "releaseNote": "Successor to R3D AC1D. V2.24 — verify or replace an existing package. The V2.22–V2.24 changes (download reliability, protected FILES folders, package verify/replace) have not been independently verified on a physical console.",
+      "channel": "Public release",
+      "sha256": "d6cc8d6c2b872246ced64544fd01947dc26b9d1f3ec4fd9d6945754a9beea669"
     }
   ],
   "history": [
     {
-      "version": "2.1",
-      "title": "R3D K1T — Current private package",
-      "summary": "Formerly R3D AC1D. V2.1 package present in private project archive; public download remains locked. Detailed version-specific changes not independently verified.",
+      "version": "2.24",
+      "title": "R3D K1T — Public release",
+      "summary": "Formerly R3D AC1D. V2.24 published to the public GitHub Releases tab: verify or replace an existing package. The V2.22–V2.24 changes have not been independently verified on a physical console.",
       "project": "R3D K1T / R3D AC1D"
     },
     {

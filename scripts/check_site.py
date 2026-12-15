@@ -38,7 +38,7 @@ for p in files:
             file=Path(p['url'])
             assert file.is_file() and file.name==p['filename'] and file.stat().st_size==p['bytes']
         elif p['host']=='github-release':
-            assert p['id']=='r3d-orb1s-os-plus-v100' and p['url']=="https://github.com/aztecyt2022/R3D-ORB1S-OS-/releases/download/R3D0RB1S0S%2B/R3D_ORB1S.V1.00.pkg" and p['bytes']==125960192
+            assert (p['id']=='r3d-orb1s-os-plus-v100' and p['url']=="https://github.com/aztecyt2022/R3D-ORB1S-OS-/releases/download/R3D0RB1S0S%2B/R3D_ORB1S.V1.00.pkg" and p['bytes']==125960192) or (p['id']=='r3d-k1t-v224' and p['url']=="https://github.com/aztecyt2022/R3D-K1T/releases/download/v2.24/R3D_K1T_V2.24.pkg" and p['bytes']==204668928)
         else:
             u=urlsplit(p['url'])
             assert u.scheme=='https' and u.hostname=='www.dropbox.com' and not u.username and not u.password and re.fullmatch(r'/(?:scl/fi|s)/[^/]+/[^/]+',u.path)
@@ -60,10 +60,10 @@ assert cat['posts']==posts
 print('Ribbon catalogue and preview metadata validated.')
 
 assert not any(p['id'] in ('r3d-v183','r3d-v177') for p in files)
-k1t=next(p for p in files if p['id']=='r3d-k1t-v21')
-assert k1t['status']=='locked' and k1t['url']=='' and k1t['lockReason']
-assert k1t['appVersion']=='2.1' and k1t['filename']=='R3D_K1T_V2.1.pkg' and k1t['bytes']==204668928
-print('Current R3D K1T package remains locked; obsolete package listings removed.')
+k1t=next(p for p in files if p['id']=='r3d-k1t-v224')
+assert k1t['status']=='available' and k1t['url']=="https://github.com/aztecyt2022/R3D-K1T/releases/download/v2.24/R3D_K1T_V2.24.pkg"
+assert k1t['appVersion']=='2.24' and k1t['filename']=='R3D_K1T_V2.24.pkg' and k1t['bytes']==204668928
+print('R3D K1T V2.24 package published to public releases.')
 
 asset=Path('assets/v2/orbis-atlas-hd.webp').read_bytes()
 assert asset[:4]==b'RIFF' and asset[8:12]==b'WEBP'
