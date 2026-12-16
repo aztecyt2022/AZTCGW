@@ -34,11 +34,11 @@ for p in files:
     assert p['host'] in ('github','dropbox','github-release')
     if p['status']=='available':
         if p['host']=='github':
-            assert re.fullmatch(r'downloads/R3D_AC1D/V1\.76/R3D_BO[12]_MP_ZM_\d{3}\.prx',p['url'])
+            assert re.fullmatch(r'downloads/R3D_AC1D/V1\.76/R3D_BO1_MP_ZM_\d{3}\.prx',p['url'])
             file=Path(p['url'])
             assert file.is_file() and file.name==p['filename'] and file.stat().st_size==p['bytes']
         elif p['host']=='github-release':
-            assert (p['id']=='r3d-orb1s-os-plus-v100' and p['url']=="https://github.com/aztecyt2022/R3D-ORB1S-OS-/releases/download/R3D0RB1S0S%2B/R3D_ORB1S.V1.00.pkg" and p['bytes']==125960192) or (p['id']=='r3d-k1t-v224' and p['url']=="https://github.com/aztecyt2022/R3D-K1T/releases/download/v2.24/R3D_K1T_V2.24.pkg" and p['bytes']==204668928)
+            assert (p['id']=='r3d-orb1s-os-plus-v100' and p['url']=="https://github.com/aztecyt2022/R3D-ORB1S-OS-/releases/download/R3D0RB1S0S%2B/R3D_ORB1S.V1.00.pkg" and p['bytes']==125960192) or (p['id']=='r3d-k1t-v224' and p['url']=="https://github.com/aztecyt2022/R3D-K1T/releases/download/v2.24/R3D_K1T_V2.24.pkg" and p['bytes']==204668928 or (p['id']=='r3d_bo2_mp_zm_110' and p['url']=="https://github.com/aztecyt2022/Black-ops-2-mod-menu/releases/download/R3DAC1D_356_0852/R3D_BO2_MP_ZM_110.prx" and p['bytes']==306288) or (p['id']=='r3d_bo2_mp_zm_111' and p['url']=="https://github.com/aztecyt2022/Black-ops-2-mod-menu/releases/download/R3DAC1D_356_0852/R3D_BO2_MP_ZM_111.prx" and p['bytes']==306288))
         else:
             u=urlsplit(p['url'])
             assert u.scheme=='https' and u.hostname=='www.dropbox.com' and not u.username and not u.password and re.fullmatch(r'/(?:scl/fi|s)/[^/]+/[^/]+',u.path)
