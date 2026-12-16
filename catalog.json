@@ -20,34 +20,36 @@
       "project": "R3D AC1D — Black Ops I",
       "filename": "R3D_BO1_MP_ZM_108.prx",
       "kind": "PS4 combined Multiplayer + Zombies PRX",
-      "bytes": 398960,
+      "bytes": 415376,
       "url": "downloads/R3D_AC1D/V1.76/R3D_BO1_MP_ZM_108.prx",
       "status": "available",
       "host": "github",
-      "releaseVersion": "1.76",
+      "releaseVersion": "1.84",
       "gameVersion": "1.08",
-      "mpVersion": "0.85.2",
-      "zmVersion": "0.87",
+      "mpVersion": "0.85.3",
+      "zmVersion": "0.90",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "Game V1.08 · MP V0.85.2 · Zombies V0.87. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified.",
-      "channel": "Archived release set"
+      "versionNote": "Game V1.08 · MP V0.85.3 · Zombies V0.90. V1.84 release set, loader V1.25B04.2. Black Ops I Zombies menu text size and loading corrected (Zombies V0.90). Verify your exact game version before use.",
+      "channel": "Public release",
+      "sha256": "1a5c8ad563cf3785204544a3152e1107585b53f86584558ef14f1d64b67f03b1"
     },
     {
       "id": "r3d_bo1_mp_zm_109",
       "project": "R3D AC1D — Black Ops I",
       "filename": "R3D_BO1_MP_ZM_109.prx",
       "kind": "PS4 combined Multiplayer + Zombies PRX",
-      "bytes": 398960,
+      "bytes": 415376,
       "url": "downloads/R3D_AC1D/V1.76/R3D_BO1_MP_ZM_109.prx",
       "status": "available",
       "host": "github",
-      "releaseVersion": "1.76",
+      "releaseVersion": "1.84",
       "gameVersion": "1.09",
-      "mpVersion": "0.85.2",
-      "zmVersion": "0.87",
+      "mpVersion": "0.85.3",
+      "zmVersion": "0.90",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "Game V1.09 · MP V0.85.2 · Zombies V0.87. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified.",
-      "channel": "Archived release set"
+      "versionNote": "Game V1.09 · MP V0.85.3 · Zombies V0.90. V1.84 release set, loader V1.25B04.2. Black Ops I Zombies menu text size and loading corrected (Zombies V0.90). Verify your exact game version before use.",
+      "channel": "Public release",
+      "sha256": "f547da9b35940b88eceb08d72de65c89f6be25fb660a5f154854d26802dc7b63"
     },
     {
       "id": "r3d_bo2_mp_zm_110",
@@ -58,13 +60,14 @@
       "url": "downloads/R3D_AC1D/V1.76/R3D_BO2_MP_ZM_110.prx",
       "status": "available",
       "host": "github",
-      "releaseVersion": "1.76",
+      "releaseVersion": "1.84",
       "gameVersion": "1.10",
       "mpVersion": "3.56B",
       "zmVersion": "0.84B2",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "Game V1.10 · MP V3.56B · Zombies V0.84B2. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified.",
-      "channel": "Archived release set"
+      "versionNote": "Game V1.10 · MP V3.56B · Zombies V0.84B2. V1.84 release set, loader V1.25B04.2. Black Ops II Zombies menu text size corrected (menu text no longer oversized). Verify your exact game version before use.",
+      "channel": "Public release",
+      "sha256": "76e88b60077051c56a70b1a874138877f6c7b871c64d0a295316b44b5f0364f2"
     },
     {
       "id": "r3d_bo2_mp_zm_111",
@@ -75,13 +78,14 @@
       "url": "downloads/R3D_AC1D/V1.76/R3D_BO2_MP_ZM_111.prx",
       "status": "available",
       "host": "github",
-      "releaseVersion": "1.76",
+      "releaseVersion": "1.84",
       "gameVersion": "1.11",
       "mpVersion": "3.56B",
       "zmVersion": "0.84B2",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "Game V1.11 · MP V3.56B · Zombies V0.84B2. Listed binary belongs to the V1.76 release set, loader V1.25B04.2. Versions are from the build report; binary hash match and physical console stability have not been independently verified.",
-      "channel": "Archived release set"
+      "versionNote": "Game V1.11 · MP V3.56B · Zombies V0.84B2. V1.84 release set, loader V1.25B04.2. Black Ops II Zombies menu text size corrected (menu text no longer oversized). Verify your exact game version before use.",
+      "channel": "Public release",
+      "sha256": "4c6b229147dbef0d9e900bcdad71422ee24bf9d7d4fb3bca80278137666d8d58"
     },
     {
       "id": "r3d-k1t-v224",
@@ -192,9 +196,21 @@
     },
     {
       "project": "R3D AC1D — Black Ops I",
+      "version": "1.84",
+      "title": "MP V0.85.3 / ZM V0.90",
+      "summary": "Black Ops I Zombies menu text size and map-load issue corrected; Zombies updated to V0.90, Multiplayer to V0.85.3. Game versions 1.08 and 1.09; loader V1.25B04.2."
+    },
+    {
+      "project": "R3D AC1D — Black Ops I",
       "version": "1.76",
       "title": "MP V0.85.2 / ZM V0.87",
       "summary": "Active Mods HUD layout revised in the documented V1.76 release set. Game versions 1.08 and 1.09; loader V1.25B04.2. Physical console stability not independently verified."
+    },
+    {
+      "project": "R3D AC1D — Black Ops II",
+      "version": "1.84",
+      "title": "Zombies menu text size fix",
+      "summary": "Black Ops II Zombies menu font size corrected (menu text no longer oversized). Multiplayer V3.56B / Zombies V0.84B2 retained. Game versions 1.10 and 1.11; loader V1.25B04.2."
     },
     {
       "project": "R3D AC1D — Black Ops II",
