@@ -101,9 +101,30 @@
       "releaseNote": "Successor to R3D AC1D. V2.24 — verify or replace an existing package. The V2.22–V2.24 changes (download reliability, protected FILES folders, package verify/replace) have not been independently verified on a physical console.",
       "channel": "Public release",
       "sha256": "d6cc8d6c2b872246ced64544fd01947dc26b9d1f3ec4fd9d6945754a9beea669"
+    },
+    {
+      "id": "ps4-aub-v122",
+      "project": "PS4 A.U.B",
+      "filename": "PS4AUB.bin",
+      "kind": "PS4 payload (BIN) · auto update blocker · public release",
+      "bytes": 195801,
+      "url": "https://github.com/aztecyt2022/PS4-Auto-Blocker/releases/download/v1.22/PS4AUB.bin",
+      "status": "available",
+      "host": "github-release",
+      "appVersion": "1.22",
+      "releaseVersion": "1.22",
+      "releaseNote": "Auto Update Blocker payload for jailbroken PS4 consoles. Blocks game update (patch) and system firmware downloads in the background; each part can be switched on or off in /data/PS4AUB/config.ini, and individual games can be allowed in updates.ini. Load with GoldHEN Payloader (Launchpad or Autorun) or a BIN loader (usually port 9090). Developer-tested on firmware 14.02 with GoldHEN; earlier builds with the same blocking code on 9.00 with nexHEN.",
+      "channel": "Public release",
+      "sha256": "b96af941f33ea08f8aa9cedc67c122f628e6a14f04be71b49f40121475ea184e"
     }
   ],
   "history": [
+    {
+      "project": "PS4 A.U.B",
+      "version": "1.22",
+      "title": "PS4 A.U.B — Auto Update Blocker public release",
+      "summary": "New payload. Cancels active firmware and game patch downloads every few seconds and keeps the /update firmware file paths as folders. Settings in /data/PS4AUB/config.ini (block_firmware, block_patches, notify, interval) apply without a restart; per-game exceptions in updates.ini; blocked downloads logged to blocked.log. Developer-tested on 14.02 with GoldHEN; not independently verified."
+    },
     {
       "version": "2.24",
       "title": "R3D K1T — Public release",

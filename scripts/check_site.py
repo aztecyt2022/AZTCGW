@@ -38,7 +38,7 @@ for p in files:
             file=Path(p['url'])
             assert file.is_file() and file.name==p['filename'] and file.stat().st_size==p['bytes']
         elif p['host']=='github-release':
-            assert (p['id']=='r3d-orb1s-os-plus-v100' and p['url']=="https://github.com/aztecyt2022/R3D-ORB1S-OS-/releases/download/R3D0RB1S0S%2B/R3D_ORB1S.V1.00.pkg" and p['bytes']==125960192) or (p['id']=='r3d-k1t-v224' and p['url']=="https://github.com/aztecyt2022/R3D-K1T/releases/download/v2.24/R3D_K1T_V2.24.pkg" and p['bytes']==204668928 or (p['id']=='r3d_bo2_mp_zm_110' and p['url']=="https://github.com/aztecyt2022/Black-ops-2-mod-menu/releases/download/R3DAC1D_356_0852/R3D_BO2_MP_ZM_110.prx" and p['bytes']==306288) or (p['id']=='r3d_bo2_mp_zm_111' and p['url']=="https://github.com/aztecyt2022/Black-ops-2-mod-menu/releases/download/R3DAC1D_356_0852/R3D_BO2_MP_ZM_111.prx" and p['bytes']==306288))
+            assert (p['id']=='ps4-aub-v122' and p['url']=="https://github.com/aztecyt2022/PS4-Auto-Blocker/releases/download/v1.22/PS4AUB.bin" and p['bytes']==195801) or (p['id']=='r3d-orb1s-os-plus-v100' and p['url']=="https://github.com/aztecyt2022/R3D-ORB1S-OS-/releases/download/R3D0RB1S0S%2B/R3D_ORB1S.V1.00.pkg" and p['bytes']==125960192) or (p['id']=='r3d-k1t-v224' and p['url']=="https://github.com/aztecyt2022/R3D-K1T/releases/download/v2.24/R3D_K1T_V2.24.pkg" and p['bytes']==204668928 or (p['id']=='r3d_bo2_mp_zm_110' and p['url']=="https://github.com/aztecyt2022/Black-ops-2-mod-menu/releases/download/R3DAC1D_356_0852/R3D_BO2_MP_ZM_110.prx" and p['bytes']==306288) or (p['id']=='r3d_bo2_mp_zm_111' and p['url']=="https://github.com/aztecyt2022/Black-ops-2-mod-menu/releases/download/R3DAC1D_356_0852/R3D_BO2_MP_ZM_111.prx" and p['bytes']==306288))
         else:
             u=urlsplit(p['url'])
             assert u.scheme=='https' and u.hostname=='www.dropbox.com' and not u.username and not u.password and re.fullmatch(r'/(?:scl/fi|s)/[^/]+/[^/]+',u.path)
@@ -101,7 +101,7 @@ print('Eight-tab navigation and synchronized release history validated.')
 
 assert 'id="download-files-view"' in html and 'id="download-history-view" hidden' in html
 assert '#downloads-history' in console and '#downloads-history' in Path('assets/v2/ribbon.js').read_text()
-assert set(p['project'] for p in cat['history'])==set(["R3D ORB1S OS+","R3D K1T / R3D AC1D","R3D AC1D — Black Ops I","R3D AC1D — Black Ops II"])
+assert set(p['project'] for p in cat['history'])==set(["R3D ORB1S OS+","R3D K1T / R3D AC1D","PS4 A.U.B","R3D AC1D — Black Ops I","R3D AC1D — Black Ops II"])
 print('Separate history view and project changelog groups validated.')
 
 assert all(p['source']!='github' and (p['source']!='development' or len(p.get('body',[]))>=2) for p in posts)
