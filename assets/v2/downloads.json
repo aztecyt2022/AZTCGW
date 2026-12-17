@@ -62,10 +62,10 @@
       "host": "github-release",
       "releaseVersion": "1.84",
       "gameVersion": "1.10",
-      "mpVersion": "3.56",
-      "zmVersion": "0.85.2",
+      "mpVersion": "3.56B2",
+      "zmVersion": "0.90",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "Game V1.10 · MP V3.56 · Zombies V0.85.2. Published on GitHub (Black-ops-2-mod-menu release R3DAC1D_356_0852). Zombies menu text size corrected. The release also includes the RGH/CFW Xbox 360 build. Verify your exact game version before use.",
+      "versionNote": "Game V1.10 · MP V3.56B2 · Zombies V0.90. Published on GitHub (Black-ops-2-mod-menu release R3DAC1D_356_0852). Zombies menu text size corrected. The release also includes the RGH/CFW Xbox 360 build. Verify your exact game version before use.",
       "channel": "Public release",
       "sha256": "76e88b60077051c56a70b1a874138877f6c7b871c64d0a295316b44b5f0364f2"
     },
@@ -80,10 +80,10 @@
       "host": "github-release",
       "releaseVersion": "1.84",
       "gameVersion": "1.11",
-      "mpVersion": "3.56",
-      "zmVersion": "0.85.2",
+      "mpVersion": "3.56B2",
+      "zmVersion": "0.90",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "Game V1.11 · MP V3.56 · Zombies V0.85.2. Published on GitHub (Black-ops-2-mod-menu release R3DAC1D_356_0852). Zombies menu text size corrected. The release also includes the RGH/CFW Xbox 360 build. Verify your exact game version before use.",
+      "versionNote": "Game V1.11 · MP V3.56B2 · Zombies V0.90. Published on GitHub (Black-ops-2-mod-menu release R3DAC1D_356_0852). Zombies menu text size corrected. The release also includes the RGH/CFW Xbox 360 build. Verify your exact game version before use.",
       "channel": "Public release",
       "sha256": "4c6b229147dbef0d9e900bcdad71422ee24bf9d7d4fb3bca80278137666d8d58"
     },
@@ -210,7 +210,7 @@
       "project": "R3D AC1D — Black Ops II",
       "version": "1.84",
       "title": "Zombies menu text size fix",
-      "summary": "Black Ops II Zombies menu font size corrected (menu text no longer oversized). Multiplayer V3.56B / Zombies V0.84B2 retained. Game versions 1.10 and 1.11; loader V1.25B04.2."
+      "summary": "Black Ops II Zombies menu font size corrected (menu text no longer oversized). Multiplayer V3.56B2 / Zombies V0.90 (per the public release notes). Game versions 1.10 and 1.11; loader V1.25B04.2."
     },
     {
       "project": "R3D AC1D — Black Ops II",
