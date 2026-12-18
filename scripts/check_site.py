@@ -38,7 +38,7 @@ for p in files:
             file=Path(p['url'])
             assert file.is_file() and file.name==p['filename'] and file.stat().st_size==p['bytes']
         elif p['host']=='github-release':
-            assert (p['id']=='ps4-aub-v122' and p['url']=="https://github.com/aztecyt2022/PS4-Auto-Blocker/releases/download/v1.22/PS4AUB.bin" and p['bytes']==195801) or (p['id']=='r3d-orb1s-os-plus-v100' and p['url']=="https://github.com/aztecyt2022/R3D-ORB1S-OS-/releases/download/R3D0RB1S0S%2B/R3D_ORB1S.V1.00.pkg" and p['bytes']==125960192) or (p['id']=='r3d-k1t-v224' and p['url']=="https://github.com/aztecyt2022/R3D-K1T/releases/download/v2.24/R3D_K1T_V2.24.pkg" and p['bytes']==204668928 or (p['id']=='r3d_bo2_mp_zm_110' and p['url']=="https://github.com/aztecyt2022/Black-ops-2-mod-menu/releases/download/R3DAC1D_356_0852/R3D_BO2_MP_ZM_110.prx" and p['bytes']==306288) or (p['id']=='r3d_bo2_mp_zm_111' and p['url']=="https://github.com/aztecyt2022/Black-ops-2-mod-menu/releases/download/R3DAC1D_356_0852/R3D_BO2_MP_ZM_111.prx" and p['bytes']==306288))
+            assert (p['id']=='vsh-ps4-v25b4' and p['url']=="https://github.com/aztecyt2022/VHS-PS4/releases/download/VSH_PS4/VSH_PS4_V2.5B4.bin" and p['bytes']==240221) or (p['id']=='r3d-orb1s-os-plus-v100' and p['url']=="https://github.com/aztecyt2022/R3D-ORB1S-OS-/releases/download/R3D0RB1S0S%2B/R3D_ORB1S.V1.00.pkg" and p['bytes']==125960192) or (p['id']=='r3d-k1t-v227' and p['url']=="https://github.com/aztecyt2022/R3D-K1T/releases/download/V2.27/R3D_K1T_V2.27.pkg" and p['bytes']==205258752 or (p['id']=='r3d_bo2_mp_zm_110' and p['url']=="https://github.com/aztecyt2022/Black-ops-2-mod-menu/releases/download/R3DAC1D_356_0852/R3D_BO2_MP_ZM_110.prx" and p['bytes']==306288) or (p['id']=='r3d_bo2_mp_zm_111' and p['url']=="https://github.com/aztecyt2022/Black-ops-2-mod-menu/releases/download/R3DAC1D_356_0852/R3D_BO2_MP_ZM_111.prx" and p['bytes']==306288))
         else:
             u=urlsplit(p['url'])
             assert u.scheme=='https' and u.hostname=='www.dropbox.com' and not u.username and not u.password and re.fullmatch(r'/(?:scl/fi|s)/[^/]+/[^/]+',u.path)
@@ -60,10 +60,14 @@ assert cat['posts']==posts
 print('Ribbon catalogue and preview metadata validated.')
 
 assert not any(p['id'] in ('r3d-v183','r3d-v177') for p in files)
-k1t=next(p for p in files if p['id']=='r3d-k1t-v224')
-assert k1t['status']=='available' and k1t['url']=="https://github.com/aztecyt2022/R3D-K1T/releases/download/v2.24/R3D_K1T_V2.24.pkg"
-assert k1t['appVersion']=='2.24' and k1t['filename']=='R3D_K1T_V2.24.pkg' and k1t['bytes']==204668928
-print('R3D K1T V2.24 package published to public releases.')
+k1t=next(p for p in files if p['id']=='r3d-k1t-v227')
+assert k1t['status']=='available' and k1t['url']=="https://github.com/aztecyt2022/R3D-K1T/releases/download/V2.27/R3D_K1T_V2.27.pkg"
+assert k1t['appVersion']=='2.27' and k1t['filename']=='R3D_K1T_V2.27.pkg' and k1t['bytes']==205258752
+vsh=next(p for p in files if p['id']=='vsh-ps4-v25b4')
+assert vsh['status']=='available' and vsh['bytes']==240221 and vsh['filename']=='VSH_PS4_V2.5B4.bin'
+aub=next(p for p in files if p['id']=='ps4-aub-v122')
+assert aub['status']=='pending' and not aub['url']
+print('R3D K1T V2.27 and VSH PS4 V2.5B4 published; PS4 A.U.B V1.22 withdrawn.')
 
 asset=Path('assets/v2/orbis-atlas-hd.webp').read_bytes()
 assert asset[:4]==b'RIFF' and asset[8:12]==b'WEBP'
@@ -101,7 +105,7 @@ print('Eight-tab navigation and synchronized release history validated.')
 
 assert 'id="download-files-view"' in html and 'id="download-history-view" hidden' in html
 assert '#downloads-history' in console and '#downloads-history' in Path('assets/v2/ribbon.js').read_text()
-assert set(p['project'] for p in cat['history'])==set(["R3D ORB1S OS+","R3D K1T / R3D AC1D","PS4 A.U.B","R3D AC1D — Black Ops I","R3D AC1D — Black Ops II"])
+assert set(p['project'] for p in cat['history'])==set(["R3D ORB1S OS+","R3D K1T / R3D AC1D","VSH PS4","PS4 A.U.B","R3D AC1D — Black Ops I","R3D AC1D — Black Ops II"])
 print('Separate history view and project changelog groups validated.')
 
 assert all(p['source']!='github' and (p['source']!='development' or len(p.get('body',[]))>=2) for p in posts)

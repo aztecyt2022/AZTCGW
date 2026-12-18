@@ -88,37 +88,75 @@
       "sha256": "4c6b229147dbef0d9e900bcdad71422ee24bf9d7d4fb3bca80278137666d8d58"
     },
     {
-      "id": "r3d-k1t-v224",
+      "id": "r3d-k1t-v227",
       "project": "R3D K1T",
-      "filename": "R3D_K1T_V2.24.pkg",
+      "filename": "R3D_K1T_V2.27.pkg",
       "kind": "PS4 mod loader / homebrew package · public release",
-      "bytes": 204668928,
-      "url": "https://github.com/aztecyt2022/R3D-K1T/releases/download/v2.24/R3D_K1T_V2.24.pkg",
+      "bytes": 205258752,
+      "url": "https://github.com/aztecyt2022/R3D-K1T/releases/download/V2.27/R3D_K1T_V2.27.pkg",
       "status": "available",
       "host": "github-release",
-      "appVersion": "2.24",
-      "releaseVersion": "2.24",
-      "releaseNote": "Successor to R3D AC1D. V2.24 — verify or replace an existing package. The V2.22–V2.24 changes (download reliability, protected FILES folders, package verify/replace) have not been independently verified on a physical console.",
+      "appVersion": "2.27",
+      "releaseVersion": "2.27",
+      "releaseNote": "V2.27 adds a VSH PS4 MENU category to Mod Manager: install the bundled VSH PS4 V2.5B4 payload to /data/payloads and start it through GoldHEN's BinLoader. The V2.22–V2.27 changes have not been independently verified on a physical console.",
       "channel": "Public release",
-      "sha256": "d6cc8d6c2b872246ced64544fd01947dc26b9d1f3ec4fd9d6945754a9beea669"
+      "sha256": "4ce39710d71e438ecb5d4fcc856aa6f21639487f96267a507d2503147cbf9c9f"
+    },
+    {
+      "id": "vsh-ps4-v25b4",
+      "project": "VSH PS4",
+      "filename": "VSH_PS4_V2.5B4.bin",
+      "kind": "PS4 payload (BIN) · home screen menu · pre-release",
+      "bytes": 240221,
+      "url": "https://github.com/aztecyt2022/VHS-PS4/releases/download/VSH_PS4/VSH_PS4_V2.5B4.bin",
+      "status": "available",
+      "host": "github-release",
+      "appVersion": "2.5B4",
+      "releaseVersion": "2.5B4",
+      "releaseNote": "PS3-style menu for the PS4 home screen (L3+R3). Quick payloads, PS4 A.U.B / R3DLog / R3DCtl controls, games and homebrew launcher with favorites, recently played and game info, GoldHEN plugins and cheats, system shortcuts, tools (save backup to USB, storage by game, log viewer, restart ShellUI), menu settings (theme, position, size, open button) and power options. Load with GoldHEN Payloads or Autorun. Developer-tested on firmware 9.00 and 14.02 with GoldHEN.",
+      "channel": "Public release",
+      "sha256": "3d3f43a2a996323db389a550e4331515c1128700487c572994a8693221f797fd"
     },
     {
       "id": "ps4-aub-v122",
       "project": "PS4 A.U.B",
       "filename": "PS4AUB.bin",
-      "kind": "PS4 payload (BIN) · auto update blocker · public release",
+      "kind": "PS4 payload (BIN) · auto update blocker · release withdrawn",
       "bytes": 195801,
-      "url": "https://github.com/aztecyt2022/PS4-Auto-Blocker/releases/download/v1.22/PS4AUB.bin",
-      "status": "available",
+      "url": "",
+      "status": "pending",
       "host": "github-release",
       "appVersion": "1.22",
       "releaseVersion": "1.22",
-      "releaseNote": "Auto Update Blocker payload for jailbroken PS4 consoles. Blocks game update (patch) and system firmware downloads in the background; each part can be switched on or off in /data/PS4AUB/config.ini, and individual games can be allowed in updates.ini. Load with GoldHEN Payloader (Launchpad or Autorun) or a BIN loader (usually port 9090). Developer-tested on firmware 14.02 with GoldHEN; earlier builds with the same blocking code on 9.00 with nexHEN.",
-      "channel": "Public release",
-      "sha256": "b96af941f33ea08f8aa9cedc67c122f628e6a14f04be71b49f40121475ea184e"
+      "releaseNote": "The V1.22 public release has been withdrawn. A new version is being prepared.",
+      "channel": "Public release"
     }
   ],
   "history": [
+    {
+      "project": "VSH PS4",
+      "version": "2.5B4",
+      "title": "VSH PS4 — First public build",
+      "summary": "New payload: PS3-style menu inside the PS4 home screen. Adds menu settings (theme, position, size, open button, clock, CPU temperature warning), favorites, recently played and game info in the game list, and Tools: recent payloads, storage by game, save backup and restore via USB, log viewer and Restart ShellUI. Fixes an in-game ShellUI crash, the menu appearing twice and the menu sticking on screen. Save backup and recently played for home-screen launches are not yet console-tested."
+    },
+    {
+      "project": "R3D K1T / R3D AC1D",
+      "version": "2.27",
+      "title": "R3D K1T — VSH PS4 menu",
+      "summary": "Mod Manager gains a VSH PS4 MENU category. Install + start copies VSH_PS4.bin to /data/payloads and sends it to GoldHEN's BinLoader; Install only copies the payload. Not independently verified on a physical console."
+    },
+    {
+      "project": "R3D K1T / R3D AC1D",
+      "version": "2.26",
+      "title": "R3D K1T — More downloads and text editing",
+      "summary": "HOMEBREW: one download button per app and user-added GitHub release links (Settings/homebrew_sources.txt). FILES: edit text files up to 16 KiB in-app, CRLF accepted. Expanded on-screen keyboard."
+    },
+    {
+      "project": "R3D K1T / R3D AC1D",
+      "version": "2.25",
+      "title": "R3D K1T — Download retry",
+      "summary": "A download stream that drops mid-transfer now retries its own remaining range (up to 5 times, with backoff) instead of failing the whole download."
+    },
     {
       "project": "PS4 A.U.B",
       "version": "1.22",
