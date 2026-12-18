@@ -103,19 +103,19 @@
       "sha256": "4ce39710d71e438ecb5d4fcc856aa6f21639487f96267a507d2503147cbf9c9f"
     },
     {
-      "id": "vsh-ps4-v25b4",
+      "id": "vsh-ps4-v28b3",
       "project": "VSH PS4",
-      "filename": "VSH_PS4_V2.5B4.bin",
-      "kind": "PS4 payload (BIN) · home screen menu · pre-release",
-      "bytes": 240221,
-      "url": "https://github.com/aztecyt2022/VHS-PS4/releases/download/VSH_PS4/VSH_PS4_V2.5B4.bin",
+      "filename": "VSH_PS4_V2.8B3.bin",
+      "kind": "PS4 payload (BIN) · home screen menu · public release",
+      "bytes": 661221,
+      "url": "https://github.com/aztecyt2022/VHS-PS4/releases/download/VSH_PS4_3/VSH_PS4_V2.8B3.bin",
       "status": "available",
       "host": "github-release",
-      "appVersion": "2.5B4",
-      "releaseVersion": "2.5B4",
-      "releaseNote": "PS3-style menu for the PS4 home screen (L3+R3). Quick payloads, PS4 A.U.B / R3DLog / R3DCtl controls, games and homebrew launcher with favorites, recently played and game info, GoldHEN plugins and cheats, system shortcuts, tools (save backup to USB, storage by game, log viewer, restart ShellUI), menu settings (theme, position, size, open button) and power options. Load with GoldHEN Payloads or Autorun. Developer-tested on firmware 9.00 and 14.02 with GoldHEN.",
+      "appVersion": "2.8B3",
+      "releaseVersion": "2.8B3",
+      "releaseNote": "PS3-style menu for the PS4 home screen (L3+R3). Quick payloads, built-in PS4 A.U.B 1.36 (game / firmware update blocking) and web panel controls, games and homebrew launcher with favorites, recently played and game info, GoldHEN plugins and cheats, system shortcuts, tools (save backup to USB, storage by game, log viewer, restart ShellUI), menu settings and power options. V2.8B3 saves settings crash-safe with a settings.ini.bak backup. Load with GoldHEN Payloads or Autorun. Developer-tested on firmware 9.00 and 14.02 with GoldHEN.",
       "channel": "Public release",
-      "sha256": "3d3f43a2a996323db389a550e4331515c1128700487c572994a8693221f797fd"
+      "sha256": "5631fd722c1391dec80454dd18ddba568ba898d2b281e2c4ab02b2f0aba05427"
     },
     {
       "id": "ps4-aub-v122",
@@ -128,11 +128,23 @@
       "host": "github-release",
       "appVersion": "1.22",
       "releaseVersion": "1.22",
-      "releaseNote": "The V1.22 public release has been withdrawn. A new version is being prepared.",
+      "releaseNote": "The standalone V1.22 public release has been withdrawn. PS4 A.U.B 1.36 is included in VSH PS4 V2.7B3 and later (see VSH PS4).",
       "channel": "Public release"
     }
   ],
   "history": [
+    {
+      "project": "VSH PS4",
+      "version": "2.8B3",
+      "title": "VSH PS4 — Crash-safe settings",
+      "summary": "Settings (theme, position, size, combo, clock, temperature warning, web panel, fan) are written to a new file and swapped in, with a backup (settings.ini.bak). If settings.ini is missing or cut short, the menu loads the backup instead of falling back to the defaults. Not independently verified on a physical console."
+    },
+    {
+      "project": "VSH PS4",
+      "version": "2.7B3",
+      "title": "VSH PS4 — PS4 A.U.B built in",
+      "summary": "Carries PS4 A.U.B 1.36 and keeps /data/payloads/PS4AUB.bin up to date, so the menu's PS4 A.U.B start / stop, game / firmware update blocking and web panel options work without separate installs. Published as release notes only; the V2.7B3 file is not offered separately."
+    },
     {
       "project": "VSH PS4",
       "version": "2.5B4",
