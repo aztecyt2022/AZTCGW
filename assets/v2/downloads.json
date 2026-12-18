@@ -103,19 +103,19 @@
       "sha256": "4ce39710d71e438ecb5d4fcc856aa6f21639487f96267a507d2503147cbf9c9f"
     },
     {
-      "id": "vsh-ps4-v293",
+      "id": "vsh-ps4-v295",
       "project": "VSH PS4",
-      "filename": "VSH_PS4_V2.9.3.bin",
+      "filename": "VSH_PS4_V2.9.5.bin",
       "kind": "PS4 payload (BIN) · home screen menu · public release",
       "bytes": 661861,
-      "url": "https://github.com/aztecyt2022/VHS-PS4/releases/download/VSH_PS4_4/VSH_PS4_V2.9.3.bin",
+      "url": "https://github.com/aztecyt2022/VHS-PS4/releases/download/VSH_PS4_4/VSH_PS4_V2.9.5.bin",
       "status": "available",
       "host": "github-release",
-      "appVersion": "2.9.3",
-      "releaseVersion": "2.9.3",
+      "appVersion": "2.9.5",
+      "releaseVersion": "2.9.5",
       "releaseNote": "PS3-style menu for the PS4 home screen (L3+R3). Quick payloads; VSH Control (PS4 A.U.B 1.36 game / firmware update blocking, fan settings, web panel, kernel dump); games and homebrew launcher with favorites, recently played and game info; GoldHEN plugins and cheats; system shortcuts; tools (network info, save backup to USB, storage by game, log viewer, restart ShellUI); themes with a 19-color palette and power options. Load with GoldHEN Payloads or Autorun. Loader 3.4. Developer-tested on firmware 9.00 and 14.02 with GoldHEN.",
       "channel": "Public release",
-      "sha256": "4a51f696032b594da48c98995883dc3c1f630972ebf2e561c154bf12a5716124"
+      "sha256": "0ac50c3ce31ddec9b63ff1bcdaf45edebff41c137ed5ca011e7f1434ac384b5d"
     },
     {
       "id": "ps4-aub-v122",
@@ -133,6 +133,12 @@
     }
   ],
   "history": [
+    {
+      "project": "VSH PS4",
+      "version": "2.9.5",
+      "title": "VSH PS4 — Cleanup",
+      "summary": "Removed dead code left over from the retired R3DLog / R3DCtl (unused menu entries, actions, state and macros); no feature change. The header status refresh no longer checks two extra files and parses log= / ctl= every cycle."
+    },
     {
       "project": "VSH PS4",
       "version": "2.9.3",
