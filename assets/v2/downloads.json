@@ -141,9 +141,21 @@
     },
     {
       "project": "VSH PS4",
+      "version": "2.9.4",
+      "title": "VSH PS4 — GoldHEN plugins fix",
+      "summary": "Fix: editing GoldHEN plugins no longer flattens plugins.ini. Comments, blank lines and per-title [CUSAxxxxx] sections are kept exactly as they are; only the [default] section is replaced with the plugins turned on for all games, and a [default] section is appended if the file has none."
+    },
+    {
+      "project": "VSH PS4",
       "version": "2.9.3",
       "title": "VSH PS4 — Network info",
       "summary": "New Tools > Network info: IP, subnet, gateway, primary/secondary DNS, MAC, MTU, connection type and, on Wi-Fi, SSID and signal. X refreshes. Not independently verified on a physical console."
+    },
+    {
+      "project": "VSH PS4",
+      "version": "2.9.2",
+      "title": "VSH PS4 — Kernel dumper removed",
+      "summary": "Removed the kernel dumper (VSH Control > Dump kernel) and its loader code. The standalone PC tool (tools/ps4_kdump.py) is unaffected."
     },
     {
       "project": "VSH PS4",
