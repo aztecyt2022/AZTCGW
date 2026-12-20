@@ -5,7 +5,7 @@ window.AZTEC = {
   releaseRepo: 'aztecyt2022/AZTCGW',
   socials: [
     { name: 'GitHub', url: 'https://github.com/aztecyt2022' },
-    { name: 'YouTube', url: 'https://youtube.com/@aztecyt2026' },
+    { name: 'YouTube', url: 'https://www.youtube.com/@AztecModding2026/videos' },
     { name: 'Discord', url: 'https://discord.gg/RK2Ba2Mfbj' }
   ],
   updates: [
