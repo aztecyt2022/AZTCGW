@@ -50,7 +50,7 @@ Only projects in the active catalogue appear in the download centre and history.
 | R3D ORB1S OS+ | 1.00 | `aztecyt2022/R3D-ORB1S-OS-` |
 | R3D K1T | 2.27 | `aztecyt2022/R3D-K1T` |
 | VSH PS4 | 3.9.2 | `aztecyt2022/VHS-PS4` |
-| R3D AC1D — Black Ops I | 1.84 | bundled in this repo (`downloads/…`) |
+| R3D AC1D — Black Ops I | 1.84 | `aztecyt2022/Black-Ops-1-Mod-menu` |
 | R3D AC1D — Black Ops II | 1.84 | `aztecyt2022/Black-ops-2-mod-menu` |
 | PS4 A.U.B | 1.22 | pending — no standalone public file (built into VSH PS4) |
 
@@ -64,7 +64,7 @@ Social links (GitHub, YouTube, Discord) live in `index.html`. The site links dir
 
 ## Preview and edit
 
-Run `python3 -m http.server 8000` here and open http://localhost:8000. Edit `assets/v2/*.css` for themes, `assets/v2/downloads.json` for the catalogue and history, `blog/*.json` for news, and `index.html` for layout; the entry script is `assets/v2/boot-451.js`. The workflow checks JavaScript and JSON and deploys only site files. No release binaries are stored in the repository except the bundled Black Ops files under `downloads/`.
+Run `python3 -m http.server 8000` here and open http://localhost:8000. Edit `assets/v2/*.css` for themes, `assets/v2/downloads.json` for the catalogue and history, `blog/*.json` for news, and `index.html` for layout; the entry script is `assets/v2/boot-451.js`. The workflow checks JavaScript and JSON and deploys only site files. No release binaries are stored in the repository; downloads are served from each project's GitHub Releases (or Dropbox).
 
 ## R3D appearance gallery
 
