@@ -103,19 +103,19 @@
       "sha256": "4ce39710d71e438ecb5d4fcc856aa6f21639487f96267a507d2503147cbf9c9f"
     },
     {
-      "id": "vsh-ps4-v295",
+      "id": "vsh-ps4-v392",
       "project": "VSH PS4",
-      "filename": "VSH_PS4_V2.9.5.bin",
+      "filename": "VSH_PS4_V3.9.2.bin",
       "kind": "PS4 payload (BIN) · home screen menu · public release",
-      "bytes": 661861,
-      "url": "https://github.com/aztecyt2022/VHS-PS4/releases/download/VSH_PS4_4/VSH_PS4_V2.9.5.bin",
+      "bytes": 8319685,
+      "url": "https://github.com/aztecyt2022/VHS-PS4/releases/download/VSH_PS4_6/VSH_PS4_V3.9.2.bin",
       "status": "available",
       "host": "github-release",
-      "appVersion": "2.9.5",
-      "releaseVersion": "2.9.5",
-      "releaseNote": "PS3-style menu for the PS4 home screen (L3+R3). Quick payloads; VSH Control (PS4 A.U.B 1.36 game / firmware update blocking, fan settings, web panel, kernel dump); games and homebrew launcher with favorites, recently played and game info; GoldHEN plugins and cheats; system shortcuts; tools (network info, save backup to USB, storage by game, log viewer, restart ShellUI); themes with a 19-color palette and power options. Load with GoldHEN Payloads or Autorun. Loader 3.4. Developer-tested on firmware 8.00 and 14.04 with GoldHEN.",
+      "appVersion": "3.9.2",
+      "releaseVersion": "3.9.2",
+      "releaseNote": "PS3-style menu for the PS4 home screen (L3+R3). Quick payloads; VSH Control (PS4 A.U.B 1.36 game / firmware update blocking, fan settings, web panel); games and homebrew launcher with favorites, recently played and game info; GoldHEN plugins and cheats with baked-in game menus (R3D AC1D Black Ops I/II, GTA V, Red Dead 2); system shortcuts; tools (XMB klog box, network info, save backup to USB, storage by game, log viewer, restart ShellUI); dynamic fan control; themes with a 19-color palette and power options. Load with GoldHEN Payloads or Autorun. Loader 3.12. Developer-tested on firmware 8.00 and 14.04 with GoldHEN.",
       "channel": "Public release",
-      "sha256": "0ac50c3ce31ddec9b63ff1bcdaf45edebff41c137ed5ca011e7f1434ac384b5d"
+      "sha256": "bb7bba2aaf1a8181135b3e57fc4a07e3445b3038f65154b0ad7d2e5a3a95ddb2"
     },
     {
       "id": "ps4-aub-v122",
@@ -133,6 +133,18 @@
     }
   ],
   "history": [
+    {
+      "project": "VSH PS4",
+      "version": "3.9.2",
+      "title": "VSH PS4 — XMB klog box & baked-in menus",
+      "summary": "New Tools > XMB klog box (On/Off): a translucent top-left box shows the last ~14 klog lines live, even with the menu closed; it hides over a running game and is remembered across restarts. GoldHEN > Baked in now groups menus into game folders: Black Ops 1 & 2 (R3D AC1D), GTA V (Beach, Explosive, Xlester v2) and Red Dead 2 (Havana, Ace-High, North). Loader 3.12 installs all plugins and creates the support folders they expect."
+    },
+    {
+      "project": "VSH PS4",
+      "version": "3.1.1",
+      "title": "VSH PS4 — Dynamic fan & loader fixes",
+      "summary": "Fan settings becomes a dynamic fan system: a governor biases the threshold setpoint about every 5 s to hold a target, with Quiet / Balanced / Cool / Max cooling / Custom profiles and a custom 45-74 C target, hard-capped at 74 C. Games submenu refactored to Launch / Close / Reload / Running game info, with loader 3.5 apptitle and reload commands. Fix: back navigation out of System shortcuts after opening the Themes screen; Restart ShellUI moved to Power settings."
+    },
     {
       "project": "VSH PS4",
       "version": "2.9.5",
