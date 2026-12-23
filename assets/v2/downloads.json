@@ -56,36 +56,36 @@
       "project": "R3D AC1D — Black Ops II",
       "filename": "R3D_BO2_MP_ZM_110.prx",
       "kind": "PS4 combined Multiplayer + Zombies PRX",
-      "bytes": 306288,
-      "url": "https://github.com/aztecyt2022/Black-ops-2-mod-menu/releases/download/R3DAC1D_356_0852/R3D_BO2_MP_ZM_110.prx",
+      "bytes": 339120,
+      "url": "https://github.com/aztecyt2022/Black-ops-2-mod-menu/releases/download/BO2_V379/R3D_BO2_MP_ZM_110.prx",
       "status": "available",
       "host": "github-release",
-      "releaseVersion": "1.84",
+      "releaseVersion": "3.79",
       "gameVersion": "1.10",
-      "mpVersion": "3.56B2",
-      "zmVersion": "0.90",
+      "mpVersion": "3.79",
+      "zmVersion": "1.12",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "Game V1.10 · MP V3.56B2 · Zombies V0.90. Published on GitHub (Black-ops-2-mod-menu release R3DAC1D_356_0852). Zombies menu text size corrected. The release also includes the RGH/CFW Xbox 360 build. Verify your exact game version before use.",
+      "versionNote": "Game V1.10 · MP V3.79 · Zombies V1.12. Published on GitHub (Black-ops-2-mod-menu release BO2_V379). Fixes the Zombies aimbot and dual-wield Infinite Ammo. Install: copy to /data/GoldHEN/plugins/ and register under the game's [CUSA57548] section in plugins.ini. Verify your exact game version before use.",
       "channel": "Public release",
-      "sha256": "76e88b60077051c56a70b1a874138877f6c7b871c64d0a295316b44b5f0364f2"
+      "sha256": "8268ff21968525a91036d71d2f3ac532d6423dbe292ef7b18f4454896b35e23e"
     },
     {
       "id": "r3d_bo2_mp_zm_111",
       "project": "R3D AC1D — Black Ops II",
       "filename": "R3D_BO2_MP_ZM_111.prx",
       "kind": "PS4 combined Multiplayer + Zombies PRX",
-      "bytes": 306288,
-      "url": "https://github.com/aztecyt2022/Black-ops-2-mod-menu/releases/download/R3DAC1D_356_0852/R3D_BO2_MP_ZM_111.prx",
+      "bytes": 339120,
+      "url": "https://github.com/aztecyt2022/Black-ops-2-mod-menu/releases/download/BO2_V379/R3D_BO2_MP_ZM_111.prx",
       "status": "available",
       "host": "github-release",
-      "releaseVersion": "1.84",
+      "releaseVersion": "3.79",
       "gameVersion": "1.11",
-      "mpVersion": "3.56B2",
-      "zmVersion": "0.90",
+      "mpVersion": "3.79",
+      "zmVersion": "1.12",
       "loaderVersion": "1.25B04.2",
-      "versionNote": "Game V1.11 · MP V3.56B2 · Zombies V0.90. Published on GitHub (Black-ops-2-mod-menu release R3DAC1D_356_0852). Zombies menu text size corrected. The release also includes the RGH/CFW Xbox 360 build. Verify your exact game version before use.",
+      "versionNote": "Game V1.11 · MP V3.79 · Zombies V1.12. Published on GitHub (Black-ops-2-mod-menu release BO2_V379). Fixes the Zombies aimbot and dual-wield Infinite Ammo. Install: copy to /data/GoldHEN/plugins/ and register under the game's [CUSA57548] section in plugins.ini. Verify your exact game version before use.",
       "channel": "Public release",
-      "sha256": "4c6b229147dbef0d9e900bcdad71422ee24bf9d7d4fb3bca80278137666d8d58"
+      "sha256": "5ece495dafb8c995f62d1111bb8d686c0f7cc756879f6e4c5f0af9eda5361546"
     },
     {
       "id": "r3d-k1t-v227",
@@ -324,6 +324,18 @@
       "version": "1.76",
       "title": "MP V0.85.2 / ZM V0.87",
       "summary": "Active Mods HUD layout revised in the documented V1.76 release set. Game versions 1.08 and 1.09; loader V1.25B04.2. Physical console stability not independently verified."
+    },
+    {
+      "project": "R3D AC1D — Black Ops II",
+      "version": "3.79",
+      "title": "MP V3.79 / ZM V1.12",
+      "summary": "Zombies aimbot now acquires targets on every map and boss round (targets any live zombie AI). Akimbo / dual-wield Infinite Ammo refills both clips in MP and Zombies. PS4 system notifications carry R3D AC1D branding. Version scheme drops the B (beta) suffix. Game versions 1.10 and 1.11. Not independently verified on a physical console."
+    },
+    {
+      "project": "R3D AC1D — Black Ops II",
+      "version": "3.72B",
+      "title": "MP V3.72B / ZM V1.05B1",
+      "summary": "Aimbots now target real players as well as bots, and the Legit, Legit no aim, TS, Super and Knife modes behave differently. Players menu split into Verification, Teleport, Player Options and Toxic, with a session Ban. MP and ZM save profiles unified; quick-restart window extended to 60 s. Not independently verified on a physical console."
     },
     {
       "project": "R3D AC1D — Black Ops II",
