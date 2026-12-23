@@ -1,44 +1,79 @@
-# AZTEC MODDING — Website V1.32
+# AZTEC MODDING — Website
 
-Static GitHub Pages site, upgraded from V1.31. The main site does not require a backend; secure giveaways require the separately deployed Worker and D1 database.
+Static GitHub Pages site for R3D AC1D, PS4 homebrew and project news. The main site needs no backend; only the optional secure giveaways require the separately deployed Cloudflare Worker and D1 database.
+
+The page shell is `index.html`, which loads a single entry script, `assets/v2/boot-451.js`. That boot script pulls in the live modules: `assets/v2/site.js`, `downloads.js`, `console-451.js` and `ribbon.js`. Styles live in `assets/v2/*.css`. All download, history and news data the page shows comes from one file it fetches at runtime, `catalog.json` — the site does **not** call the GitHub release API in the browser.
+
+## Data model and build
+
+`catalog.json` is generated during deployment, not hand-authored. The source files are:
+
+- `assets/v2/downloads.json` — the download manifest: the `files` list (every download) and the `history` list (version changelog).
+- `blog/posts.json` and `blog/sources.json` — approved articles and public feed sources, turned into a news feed by `scripts/build_blog.py`.
+- `catalog.json` `previews` — the application preview images under `assets/r3d/app-previews/`.
+
+`scripts/build_catalog.py` merges the manifest, the generated feed and the previews into the final `catalog.json`. The committed `catalog.json` is kept in sync with `assets/v2/downloads.json` so that local preview works; the deploy workflow rebuilds it regardless.
+
+> Note: `assets/projects.js` is legacy and is no longer loaded by the site. Do not edit it to change the catalogue or news.
 
 ## Publish and automatically deploy
-1. Use the existing public GitHub repository `aztecyt2022/AZTCGW`. The configured release repository is the same repository.
-2. Extract the ZIP and commit all contents to `main`, including hidden `.github/workflows/pages.yml` and `.nojekyll`. Git command line or GitHub Desktop is recommended so hidden files are included.
-3. In **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**.
-4. Under **Actions**, select **Deploy Aztec Modding → Run workflow**, choosing `main`. Future pushes to `main` automatically deploy. The deployment URL appears in the workflow and Pages settings.
-5. Expected address for the suggested repository: https://aztecyt2022.github.io/AZTCGW/ (after Pages deployment succeeds).
+
+1. The repository is the public `aztecyt2022/AZTCGW`.
+2. Commit changes to `main`, including the hidden `.github/workflows/pages.yml` and `.nojekyll`.
+3. In **Settings → Pages → Build and deployment → Source**, select **GitHub Actions** (one-time).
+4. The **Deploy Aztec Modding** workflow runs on every push to `main`: it validates with `scripts/check_site.py`, rebuilds the console previews, the blog feed and `catalog.json`, then deploys to Pages. The deployment URL appears in the workflow and in Pages settings.
+5. Live address: https://aztecyt2022.github.io/AZTCGW/ (after the first Pages deployment succeeds).
 
 Docs: https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
 
 ## Publish a download
-In the configured public release repository, open Releases → Draft a new release. Create a tag from the project ID, `-v`, and its version, e.g. `bo2-mp-v3.57`. Attach only approved distributable files, enter release notes and publish. The website reads the public release API on load and on Refresh releases. The newest matching release is selected by publication date, including explicitly labelled prereleases; older releases appear in the expanded history. The website shows uploaded assets, names, sizes, notes and dates; GitHub auto-generated source archives are not included. Up to 300 recent repository releases are read per sync. No API token is stored or required. If the API is unavailable, configured versions and manual links remain available (or previously loaded release data in the current page session). Release data is not proof of compatibility.
 
-| Project ID | Example tag |
-|---|---|
-| r3d-loader | r3d-loader-v1.13 |
-| bo2-mp | bo2-mp-v3.57 |
-| bo2-zm | bo2-zm-v0.82 |
-| bo1-mp | bo1-mp-v0.84 |
-| bo1-zm | bo1-zm-v0.86 |
-| orbiz | orbiz-v1.09 |
-| fan | fan-v1.0 |
+Edit the `files` list in `assets/v2/downloads.json`, then mirror the same change into `catalog.json` (or rerun the build) so local preview matches. Each entry carries:
 
-Only projects in the active catalogue appear in the public release feed and download centre. Tags for removed projects are ignored. Tags are examples, not confirmations of release availability or version numbers. To add a manual download without using GitHub Releases, set the project's `url` and `version` in `assets/projects.js`. Empty URLs deliberately show as unavailable. Where a GitHub release exists, its details are authoritative and a manual link is only used when no matching release exists.
+- `id` (unique), `project`, `filename`, `kind`, `bytes`, `sha256`.
+- `status`: `available`, `pending` or `locked`. Only `available` files expose a link; `pending`/`locked` deliberately show as unavailable and must have an empty `url`.
+- `host`: `github-release` (a GitHub Releases asset), `github` (a file bundled in this repo under `downloads/…`) or `dropbox`.
+- `channel`: e.g. `Public release`, `Archived release set`, `Private test`.
+- Version labels: `appVersion` / `releaseVersion` for app and menu builds; `.prx` menu files also need `gameVersion`, `mpVersion`, `zmVersion`, `loaderVersion` and `versionNote`.
+- `releaseNote`: plain text, rendered as text, not HTML.
+
+For a `github-release` file the `url` must be
+`https://github.com/aztecyt2022/<repo>/releases/download/<tag>/<filename>`.
+Add a matching entry to the `history` list (`project`, `version`, `title`, `summary`) so the change appears in Downloads → History. Run `python3 scripts/check_site.py` before committing — it verifies IDs, sizes, checksums, links and history.
+
+## Active projects and release repositories
+
+Only projects in the active catalogue appear in the download centre and history. Release assets are hosted in the per-project repositories below (or bundled in this repo); there is no single release repository.
+
+| Project | Current version | Release source |
+|---|---|---|
+| R3D ORB1S OS+ | 1.00 | `aztecyt2022/R3D-ORB1S-OS-` |
+| R3D K1T | 2.27 | `aztecyt2022/R3D-K1T` |
+| VSH PS4 | 3.9.2 | `aztecyt2022/VHS-PS4` |
+| R3D AC1D — Black Ops I | 1.84 | bundled in this repo (`downloads/…`) |
+| R3D AC1D — Black Ops II | 1.84 | `aztecyt2022/Black-ops-2-mod-menu` |
+| PS4 A.U.B | 1.22 | pending — no standalone public file (built into VSH PS4) |
+
+Version numbers and tags are examples, not confirmations of availability or compatibility.
 
 ## News and community
-Edit `updates` in `assets/projects.js`. Each entry has `type` (`announcement`, `changelog` or `development`), ISO `date`, `title`, `text`, and optional `pinned:true`. The first pinned item appears above the news filter. Public release notes also automatically appear under Releases. Notes are rendered as plain text, not executable HTML.
 
-The social links use the previously supplied GitHub account, YouTube handle and Gaming Dome Discord invite. Verify or replace them before publishing. The site links directly to these platforms; it does not embed a live Discord chat or automatically retrieve YouTube videos.
+Edit `blog/posts.json` for articles and `blog/sources.json` for public feed sources; `scripts/build_blog.py` generates the feed that is merged into `catalog.json` at deploy time. Public release notes also appear under Releases. Notes are rendered as plain text, not executable HTML.
+
+Social links (GitHub, YouTube, Discord) live in `index.html`. The site links directly to these platforms; it does not embed a live Discord chat or automatically retrieve YouTube videos. Verify the links before publishing.
 
 ## Preview and edit
-Open `index.html` or run `python3 -m http.server 8000` here and visit http://localhost:8000. Edit `assets/style.css` for themes, `assets/projects.js` for catalogue and news, and `index.html` for layout. The workflow checks JavaScript syntax and deploys only site files. No release binaries are included.
+
+Run `python3 -m http.server 8000` here and open http://localhost:8000. Edit `assets/v2/*.css` for themes, `assets/v2/downloads.json` for the catalogue and history, `blog/*.json` for news, and `index.html` for layout; the entry script is `assets/v2/boot-451.js`. The workflow checks JavaScript and JSON and deploys only site files. No release binaries are stored in the repository except the bundled Black Ops files under `downloads/`.
 
 ## R3D appearance gallery
-The supplied R3D AC1D UI concept archive is preserved under `assets/r3d/` in PNG and SVG formats. The gallery displays ten presets with full-size images and colour palettes, three logo previews and an appearance settings mockup. These are concept images, not installable themes or game assets. The website theme selector is independent. Use `assets/gallery.js` and the gallery markup in `index.html` to modify the preview interaction.
 
-## Giveaways (V1.30)
-The website lists published campaigns from a separate Cloudflare Worker. No database credentials or recovery secret belong in GitHub. The entry service is disabled until configured. See [giveaway setup](giveaway-backend/SETUP.md) for all four methods, receipts, deployment, owner commands and tests.
+The R3D AC1D UI concept archive is preserved under `assets/r3d/` in PNG and SVG. The gallery displays ten presets with full-size images and colour palettes, three logo previews and an appearance settings mockup. These are concept images, not installable themes or game assets; the website theme selector is independent. Use `assets/gallery.js` and the gallery markup in `index.html` to modify the preview interaction.
 
-## V1.32 application previews
-Three archived V1.60 / loader V1.24.46 interface previews are stored under `assets/r3d/app-previews/`. These are design previews, not verified current console screenshots. Original appearance concepts remain available.
+## Giveaways
+
+The site can list published campaigns from a separate Cloudflare Worker. No database credentials or recovery secret belong in GitHub, and the entry service stays disabled until configured. See [giveaway setup](giveaway-backend/SETUP.md) for the entry methods, receipts, deployment, owner commands and tests.
+
+## Application previews
+
+Archived interface previews are stored under `assets/r3d/app-previews/` and listed in `catalog.json` `previews`. These are design previews, not verified current console screenshots.
